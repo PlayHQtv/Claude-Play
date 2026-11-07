@@ -1,0 +1,6 @@
+{
+  "name": "__BRx08__-remotion-anatomy",
+  "private": true,
+  "scripts": {"render": "remotion render src/index.ts Anatomy"},
+  "dependencies": {}
+}
