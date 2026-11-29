@@ -1,0 +1,4 @@
+# regex per line, matched against image basenames in a data JSON (bin/prep.sh stops on a hit)
+# 28.11.2026: official screenshots with a baked-in MW4/DMZ logo in the corner
+^mv_
+^gfx_x01
