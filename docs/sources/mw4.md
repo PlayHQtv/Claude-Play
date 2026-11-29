@@ -45,3 +45,4 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 25.11.2026: candidates added (GameSpot settings, AllThingsHow, mw4.gg, Game8/Dot Esports builds). Rejected as source: aim-assist 'plus' tool / boosting vendor sites.
 - 26.11.2026: candidates added (wzstats KG-7, allthings.how/Playhub/Beebom movement menus, timesaver patch tracker). Note: Dexerto movement settings disagree with the majority (Sprint Assist On, Grounded Mantle On).
 - 28.11.2026: candidates added (Mobalytics/mw4intel/metaradar tier lists; CaC launch blog as Tier 1 equipment reference).
+- 29.11.2026: hardcoresnd.com news – exact summary of Infinity Ward X fix posts, flags what is only on X vs in the official patch notes (cross-check only)
