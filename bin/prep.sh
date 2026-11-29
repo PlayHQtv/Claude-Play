@@ -5,6 +5,8 @@ set -e
 cd "$(dirname "$0")/../templates/meta-carousel"; R=$1; D=$2; T=$3; S=${4:-}
 O=/tmp/out_$T; U=/tmp/up_$T; rm -rf $O $U; mkdir -p $U
 python3 -c "import spellchecker, cv2" 2>/dev/null || pip install -q --break-system-packages pyspellchecker opencv-python-headless >/dev/null 2>&1
+# images with baked-in logos/watermarks never go on a slide (incident 28.11.; list in img_blocklist.txt)
+B=$(grep -oE '"[^"]*\.(png|jpe?g|webp)"' $D | tr -d '"' | xargs -r -n1 basename | grep -Ef <(grep -v '^#' img_blocklist.txt) || true); [ -z "$B" ] || { echo "BLOCKED IMAGE (baked-in logo): $B - stop"; exit 1; }
 python3 topic_check.py $D || { echo "TOPIC OVERLAP - stop"; exit 1; }
 python3 dupcheck.py $D | sed 's/^/dup: /' || echo "dup: WARNING - cover hero image was already used in an earlier post (pick another unless intended)"
 python3 $R.py $D $O >/dev/null 2>&1

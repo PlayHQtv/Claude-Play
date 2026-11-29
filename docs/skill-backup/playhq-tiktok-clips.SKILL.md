@@ -480,7 +480,13 @@ Caption = ~350–500 characters, natural English, no keyword spam. TikTok shows 
 2. 1–2 sentences with related keywords: weapon/topic name again, "Modern Warfare 4", mode (multiplayer / Warzone / DMZ), the #1 build code, 2–3 attachment or Apex names, patch context ("after the Nov 19 buff"). Rankings: 1️⃣ 2️⃣ 3️⃣ with one short reason each. Only facts that are on the verified slides.
 3. "Which <X> class do you run? Comment 1, 2 or 3 👇 Save this for your next match & send it to your squad!"
 4. Line break + exactly 5 hashtags.
-firstCommentText stays ONE short question. TikTok title = search term. Spell check with `python3 templates/meta-carousel/qa.py --caption "<text>"`.
+firstCommentText stays ONE short question. TikTok title = search term. Spell check + lint with `python3 templates/meta-carousel/qa.py --caption "<text>"`.
+
+### WARZONE TARGETING on build posts (weekly reach change 29.11.2026 – TEST until 13.12., see docs/reach-log.md)
+- A build post whose VERIFIED slides contain a Warzone build targets Warzone search too: TikTok title "Best <gun> build MW4 + Warzone: 3 loadouts + codes", caption line 1 "Best <gun> build MW4 + Warzone 🔥", hashtags `#mw4 #<gun> #mw4loadout #warzoneloadout #warzone`.
+- No Warzone build on the slides -> keep "Best <gun> build MW4" + MP tags (never promise Warzone content the post doesn't have).
+- Reason: Warzone-targeted builds (VEL 46, ISO Nightshade, Mosin) ~1,085 views at day 3 vs MP-only builds ~545; CSI "meta warzone mw4" 1.03M. Measured 06.12./13.12.: keep if day-3 median ≥ +20 % and search share ≥ MP-only median, else roll back.
+- `qa.py --caption` now also fails on: not exactly 5 hashtags, broad tags (#callofduty, #fyp, #gaming …), duplicate tags, caption body outside 250–650 characters.
 
 ## REACH OPTIMIZATION – CONTINUOUS (user 24.11.2026: "Verbessere dich auch kontinuierlich selbstständig was die Reichweiten Optimierung angeht")
 - Weekly scheduled task "Reichweiten-Optimierung" (Sunday evening) + a quick check in every autopilot run.
@@ -550,6 +556,11 @@ SEO stays strong without long text: search term in TikTok title, caption line 1,
 - Visual duplicate check `dupcheck.py <data.json>`: finds re-used screenshots (even re-graded/cropped); never re-use the same cover hero image.
 - Face check (YuNet): text must never cover a face of the artwork.
 - Not adopted (no real benefit): AI upscaling, extra OCR engines, automatic palettes / LUT looks, 3D/animation libraries for static carousels.
+
+## Automatic checks added 29.11.2026 (weekly quality review – repeated mistakes)
+- qa.py: ERROR when _build/<slide>.html is newer than the slide jpg (another render overwrote it -> re-run the full bin/prep.sh).
+- bin/prep.sh: stops when the data JSON references an image listed in templates/meta-carousel/img_blocklist.txt (baked-in logos: mv_*, gfx_x01). Add new bad images there instead of only writing a note.
+- qa.py --caption: hashtag/length lint (see WARZONE TARGETING).
 
 ## Scheduled tasks (as of 11.11.2026)
 - "MW4 + GTA 6 News-Radar" daily 07:45 Berlin (autopilot, fills 12:00 + 18:00 for 3 days).

@@ -85,6 +85,9 @@ def spell(texts, warns, nm):
     if bad: warns.append(f'{nm}: unknown words (typo?) {", ".join(bad[:12])} - fix or add to qa_words.txt')
 
 
+BROAD_TAGS = {'#fyp', '#foryou', '#foryoupage', '#viral', '#gaming', '#gamingontiktok', '#gamingtips', '#funnygaming', '#callofduty', '#gamer', '#games'}
+
+
 def check(out_dir):
     import pytesseract
     from PIL import Image, ImageDraw
@@ -99,6 +102,9 @@ def check(out_dir):
             html = os.path.join(R.HERE, '_build', nm + '.html')
             if not os.path.exists(html):
                 warns.append(f'{nm}: no html, DOM checks skipped'); continue
+            # stale build (incident 28.11.): another render overwrote _build/<slide>.html after this slide was made
+            if os.path.getmtime(html) > os.path.getmtime(f) + 5:
+                errs.append(f'{nm}: _build html is newer than the slide (another render overwrote it) - re-run the full bin/prep.sh for this post'); continue
             pg.goto(f'http://127.0.0.1:{port}/_build/{nm}.html'); pg.wait_for_selector('body[data-ready]'); pg.wait_for_timeout(300)
             d = pg.evaluate(JS)
             for u in d['bgs']:
@@ -272,5 +278,14 @@ def check(out_dir):
 
 if __name__ == '__main__':
     if sys.argv[1] == '--caption':  # spell check a TikTok caption / title / first comment: qa.py --caption "text"
-        w = []; spell([{'t': re.sub(r'[#@]\w+', '', ' '.join(sys.argv[2:]))}], w, 'caption'); print('\n'.join(w) or 'caption OK'); sys.exit(1 if w else 0)
+        txt = ' '.join(sys.argv[2:]); w = []; spell([{'t': re.sub(r'[#@]\w+', '', txt)}], w, 'caption')
+        tags = re.findall(r'#\w+', txt)
+        if tags:  # full caption: HASHTAGS v3 + SEO CAPTIONS v2 lint (repeated: #callofduty / broad tags slipped in again 28.11.)
+            bad = [t for t in tags if t.lower() in BROAD_TAGS]
+            if len(tags) != 5: w.append(f'caption: {len(tags)} hashtags, need exactly 5')
+            if bad: w.append(f'caption: too broad hashtags {" ".join(bad)} (HASHTAGS v3)')
+            if len(set(t.lower() for t in tags)) != len(tags): w.append('caption: duplicate hashtag')
+            n = len(re.sub(r'#\w+', '', txt).strip())
+            if not 250 <= n <= 650: w.append(f'caption: {n} characters before hashtags, SEO CAPTIONS v2 wants ~350-500')
+        print('\n'.join(w) or 'caption OK'); sys.exit(1 if w else 0)
     sys.exit(0 if check(sys.argv[1]) else 1)
