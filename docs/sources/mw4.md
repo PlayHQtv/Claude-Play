@@ -20,6 +20,7 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - MW4 Intel – tier lists
 - Digital Foundry – graphics/performance only
 - Creator builds (only with credit, cross-checked): JustHazzardous, Astroboost
+- GameSpot – settings menus + guides (promoted 29.11.2026: 5+ correct uses that matched official menus / other Tier 2: Warzone settings, color settings, aim assist, movement settings, tips & tricks, KG-7 build)
 
 ## Candidates (evaluate, do not use alone)
 - Stat/TTK databases (e.g. sym.gg, TrueGameData) – for damage/TTK numbers, check MW4 coverage first
@@ -27,7 +28,6 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - Fandom/CoD wiki pages for MW4 – weapon unlock levels, names (cross-check)
 - TikTok Creator Search Insights (user screenshots in docs/trends/) – topic demand, not facts
 
-- 25.11.2026: GameSpot "Best settings for Modern Warfare 4" – full controller menu list (aim assist = Target Aim Assist only)
 - 25.11.2026: AllThingsHow MW4 controller settings – menu defaults + paths (Settings > Controller > Aiming, Test Stick Deadzone)
 - 25.11.2026: mw4.gg news – fast, accurate summaries of the official MW4/Warzone patch notes (cross-check only)
 - 25.11.2026: Game8 / Dot Esports weapon build pages – build cross-check (Type 73)
@@ -37,8 +37,13 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 28.11.2026: Mobalytics MW4 tier list + mw4intel tier list + metaradar (cross-check of tier/meta status for Nyx, MAR-9, CSG-35, Warlord; all agreed with codmunity C/B tiers).
 - 28.11.2026: official callofduty.com Create-a-Class launch blog (19.10.2026) = Tier 1 reference for equipment/Field Upgrade facts (Trip Wire network, Trophy System 3 projectiles, recharge).
 
+- 29.11.2026: codmunity.gg/ttk/mw4 + /weapon-stats/mw4 – MW4 TTK ranking + stats comparator (damage, TTK by range); good for TTK rankings / head-to-head posts; cross-check with patch notes
+- 29.11.2026: wzstats.gg MW4 multiplayer stats page – second TTK/stat source (cross-check of codmunity numbers); wzstats now at 2 correct uses (KG-7, Warlord) -> 1 more for Tier 2
+- 29.11.2026: codmunity.gg/warzone – Warzone meta builds with pick rates (main source for the new "MW4 + Warzone" build targeting; Warzone builds still need a 2nd source: wzstats / warzoneloadout)
+- Status 29.11.: AllThingsHow 2 uses, timesaver 2 uses, Playhub/Beebom 1 use, Mobalytics 1 use, mw4.gg / hardcoresnd / metaradar 0 documented uses -> stay candidates. No clear error found this week -> nothing dropped (Dexerto movement-settings disagreement 26.11. = different defaults, not a proven error; keep watching).
+
 ## Never
-- Leak/datamine accounts, reWASD/cheat sites, re-upload channels, AI-generated "news" sites, sources with watermarks we would show.
+- Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, AI-generated "news" sites, sources with watermarks we would show.
 
 ## Log
 - 24.11.2026: file created from the sources used 02.–24.11.
@@ -46,3 +51,4 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 26.11.2026: candidates added (wzstats KG-7, allthings.how/Playhub/Beebom movement menus, timesaver patch tracker). Note: Dexerto movement settings disagree with the majority (Sprint Assist On, Grounded Mantle On).
 - 28.11.2026: candidates added (Mobalytics/mw4intel/metaradar tier lists; CaC launch blog as Tier 1 equipment reference).
 - 29.11.2026: hardcoresnd.com news – exact summary of Infinity Ward X fix posts, flags what is only on X vs in the official patch notes (cross-check only)
+- 29.11.2026 (weekly): GameSpot promoted to Tier 2; candidates added (codmunity TTK + stats comparator, wzstats MW4 stats, codmunity Warzone meta); vendor/leak Reloaded sites added to Never.
