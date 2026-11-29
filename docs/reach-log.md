@@ -37,3 +37,11 @@
 - Topic choice: all high-search meta guns are already posted -> remaining unposted guns ranked by meta data (codmunity pick rate/tier): CSG-35 (#12, free S1 SMG), X-58 Nyx, MAR-9 (B tier). Warlord skipped (weakest, stale codmunity page). Non-build slots: CSI 'Mw4 tips and tricks' 286K (+1000 %) and 'rewasd mw4' 30.1K (+1000 %).
 - Process rule (new): hero/cover images must not carry baked-in logos -> mv_* screenshots and gfx_x01 (MW4/DMZ logo in the corner) are excluded; clean official screenshots: gfx_backstab/canyon/lithium/mumbai/nyc/reactor/sentry/shoothouse.
 - Process note: qa.py re-opens _build/*.html, so a QA re-run after another prep.sh render checks the wrong slides -> always re-run the full prep.sh for that post.
+
+## 2026-11-29 – autopilot run (search-share alarm, no post change)
+- Slots: all filled through 02.12. (29.11. tips & tricks 10:00 + MAR-9 build 18:00, 30.11. CSG-35 + reWASD, 01.12. Warlord + GTA money guide, 02.12. prestige + .50 GS); 03.12. reserved for the Reloaded watcher. Nothing new scheduled.
+- ALARM (search-share criterion only): last 3 CoD posts X-58 Nyx 21 % (age 1), weapon XP 39 %, perks 35 % search vs 70–97 % on early-Nov builds. Views are NOT weak: X-58 475 at age 1 (age-1 median 368), perks 878 / weapon XP 423 at age 2 (median 419), Oden 837 + Mosin 1,085 at age 3 (median 475) = best values at their age in the file. No post near 0 views.
+- Cause: 2 of the 3 are explainer topics (For You heavy: 57–63 %), X-58 is a niche gun with low search demand and only 1 day old (search share builds over days). No caption/status problem (all SEO v2, all published).
+- Fix: none needed on scheduled posts (v2 captions, 1 build post per day already). Topic rule reinforced: after Reloaded prefer new Reloaded guns (status NEW in docs/trends) over remaining niche guns once reliable build data exists.
+- GTA: all 61 cheat codes 804 views at <1 day (49 % search) – strongest young post this week.
+- News check: no weapon tuning since 23.11. (IW 26.11. holiday fixes = bug fixes only, Double XP until 30.11. 19:00 CET); scheduled facts still current. No official Reloaded blog yet (watcher 07:14).
