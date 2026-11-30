@@ -30,6 +30,28 @@ JS = r"""() => {
 }"""
 
 
+EMPTY_JS = r"""() => { const fr = e => e.closest('.top,.logo,.corner,.topo,.bg,.vign,.streak,.foot'); const R = [];
+ for (const e of document.querySelectorAll('body *')) { if (fr(e)) continue; const cs = getComputedStyle(e);
+  if (cs.visibility === 'hidden' || cs.display === 'none' || +cs.opacity === 0) continue;
+  const r = e.getBoundingClientRect(); if (r.width < 40 || r.height < 16 || r.height > 1000) continue;
+  const img = e.tagName === 'IMG' || /url\(/.test(cs.backgroundImage);
+  const txt = [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim());
+  if (img || txt || e.classList.contains('hud')) R.push([r.top, r.bottom]); }
+ return R; }"""
+EMPTY_TOP, EMPTY_BOTTOM, EMPTY_MAX = 150, 1320, 260  # content zone (below logo row, above the TikTok caption); max allowed empty band in px
+
+
+def empty_gap(spans):
+    """Largest vertical gap (px, from, to) inside the content zone that no content element covers."""
+    iv = sorted((max(EMPTY_TOP, a), min(EMPTY_BOTTOM, b)) for a, b in spans if b > EMPTY_TOP and a < EMPTY_BOTTOM)
+    best, cur, ga = (0, 0, 0), EMPTY_TOP, EMPTY_TOP
+    for a, b in iv:
+        if a - cur > best[0]: best = (int(a - cur), int(cur), int(a))
+        cur = max(cur, b)
+    if EMPTY_BOTTOM - cur > best[0]: best = (int(EMPTY_BOTTOM - cur), int(cur), EMPTY_BOTTOM)
+    return best
+
+
 def _lum(px):
     import numpy as np
     c = px / 255.0; c = np.where(c <= 0.03928, c / 12.92, ((c + 0.055) / 1.055) ** 2.4)
@@ -112,6 +134,12 @@ def check(out_dir):
             errs += [f'{nm}: font not loaded {x}' for x in d['fonts']] + [f'{nm}: image not loaded {x}' for x in d['imgs']]
             errs += [f'{nm}: {x}' for x in d['issues']]
             spell(d['text'], warns, nm)
+            # EMPTY AREA (user 30.11.2026: "Relativ leere Folien müssen besser gefüllt werden auf logische Art"):
+            # largest vertical band in the content zone (below the header, above the TikTok caption) with no text, image or glass box
+            spans = pg.evaluate(EMPTY_JS)
+            gap, ga, gb = empty_gap(spans)
+            if gap > EMPTY_MAX:
+                warns.append(f'{nm}: empty area y {ga}-{gb} ({gap}px) - fill it with useful content (extra fact row, image, stat, tip) or enlarge the layout')
             for t in d['text']:
                 if t['x0'] < 40 or t['x1'] > 1040 or t['y1'] > 1420:
                     errs.append(f'{nm}: outside safe margin: "{t["t"][:40]}"')

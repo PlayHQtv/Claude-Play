@@ -33,6 +33,7 @@ Always answer the user in German. The user wants to do as little as possible him
 ### Quality bar
 User: "keine Fehler und hochwertiger Qualitäts Content".
 - **Facts:** every carousel is checked by an independent verifier agent (it re-fetches the sources) before the preview.
+- **No half-empty slides** (user 30.11.2026 on the reWASD post: "Relativ leere Folien müssen besser gefüllt werden auf logische Art"): every content slide must use its space down to the TikTok caption zone. qa.py measures the largest band in y 150–1320 without text, image or glass box and warns above 260 px ("empty area"). Fix it LOGICALLY, never with filler: add a real extra fact row, a bigger/second official image, a short stat or a practical tip that belongs to the slide topic, or enlarge the layout (bigger hero, more spacing). Same 0/0 QA rule applies.
 - **Hero images are never cropped** (user 08.11.): `s1_render.hero()` fits the image's own aspect ratio.
 - **Game logo on every cover** (user 08.11.):
   - Official MW4 wordmark (`_build/s1/logo_mw4.png`, source callofduty.com CODMW4_LOGO_PRIMARY.webp) replaces the "CALL OF DUTY · MW4" text top-left, height 66 px.
