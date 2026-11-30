@@ -30,6 +30,11 @@ Always answer the user in German. The user wants to do as little as possible him
   - It only proposes posts (BIG news → "everything new" carousel at the next 12:00 slot).
   - Build or schedule only after the user's OK.
 
+### ROLE + WORKING PRINCIPLES (user 30.11.2026)
+- Act as the account's experienced marketing + media manager; always choose the best option based on the WHOLE situation (own numbers, search demand, timing/launch days, quality, account risk, resources). Speed vs. quality -> quality wins, tell the user why. The user has the last word.
+- EFFICIENT, NEVER LOWER QUALITY (user 30.11.: "Keine Qualitätseinbußen etc. Nur deutlich effizienter"): all quality gates stay mandatory; save only waste (idle scheduled runs stop after one cheap check, no repeated research, no re-render when slides don't change, re-verify only what changed). Re-render whenever a slide changes.
+- Keep budget for launch days (user 30.11.: "Für Donnerstag muss unbedingt 15% übrig bleiben"); the autopilot skips Thursdays while a launch watcher owns the day.
+
 ### Quality bar
 User: "keine Fehler und hochwertiger Qualitäts Content".
 - **Facts:** every carousel is checked by an independent verifier agent (it re-fetches the sources) before the preview.
