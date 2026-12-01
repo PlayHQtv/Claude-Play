@@ -1,5 +1,5 @@
 {
- "DRAFT": "DRAFT – not verified. Rebuilt 27.11.2026 14:15 Berlin in the structure of the approved design template example-mw4-s1-reloaded-v2.json (s1_render; cover → one slide per map → one per mode → one per weapon → attachments → META SHAKE-UP tuning → Warzone → DMZ → events → BP skins → CTA; NO overview slide). Only officially confirmed items (callofduty.com Season 1 blog 28.10.2026) are filled; everything else is a TODO slot. Every image with \"sample\": 1 is a STAND-IN and must be replaced by an official Activision/CoD image (see img_todo) and the sample flag removed before posting. The tuning values are PLACEHOLDERS from the 13.11. patch (NOT Reloaded) and must be replaced by the official Reloaded patch notes. Do NOT schedule until verified. Design: style glass + fade_right true (FADE_RIGHT standard), official wallpaper.",
+ "DRAFT": "DRAFT – facts updated from the official Reloaded blog 01.12.2026 23:15 Berlin; NOT rendered/verified. Open: official images (img_todo), tuning slide from Reloaded patch notes, layout fill check, verifier. ONE post only (user 01.12.).",
  "game": "CALL OF DUTY · MW4",
  "badge": "RELOADED",
  "topic_keys": [
@@ -37,107 +37,147 @@
    "title": "MINISTRY",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "shot": "gfx_nyc.jpg",
    "sample": 1,
    "rules": [
     [
      "SETTING",
-     "An embassy during the Global Peace Summit."
+     "Paris embassy + plaza (medium size)."
     ],
     [
      "FIGHT",
-     "In and around the damaged embassy building."
+     "Around parked cars, a statue + a fountain."
     ]
    ],
-   "img_todo": "official Ministry map image (Reloaded blog / press site)"
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "shot": "gfx_nyc.jpg",
+   "img_todo": "official Ministry image from the Reloaded blog; re-check wording vs blog map text"
   },
   {
    "sec": "NEW MAP · 6V6",
    "title": "OVERFLOW",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "shot": "gfx_lithium.jpg",
    "sample": 1,
    "rules": [
     [
      "SETTING",
-     "A factory and the farmland around it."
+     "South Korean rocket factory + farmland."
     ],
     [
-     "LOOK UP",
-     "Rocket launcher convoys fire in the distance."
+     "KEY SPOT",
+     "Two-level warehouse."
     ]
    ],
-   "img_todo": "official Overflow map image (Reloaded blog / press site)"
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "shot": "gfx_lithium.jpg",
+   "img_todo": "official Overflow image from the Reloaded blog; re-check wording"
   },
   {
-   "TODO": "one 'shot' slide per further [CLASSIFIED] Reloaded map – names only from the official Reloaded blog",
-   "skip": 1
-  },
-  {
-   "sec": "NEW MODE · 6V6",
-   "title": "COUNTER ATTACK",
-   "tag": "LIVE NOW",
-   "tag_cls": "tech",
-   "shot": "gfx_shoothouse.jpg",
-   "sample": 1,
-   "rules": [
-    [
-     "GOAL",
-     "Bomb the enemy Comm Station."
-    ],
-    [
-     "DEFEND",
-     "Protect your own Comm Station."
-    ]
-   ],
-   "img_todo": "official Counter Attack mode image"
-  },
-  {
-   "sec": "NEW MODE",
-   "title": "TDM TWIST",
-   "tag": "LIVE NOW",
-   "tag_cls": "tech",
-   "shot": "gfx_canyon.jpg",
+   "sec": "2 TINY MAPS",
+   "title": "STAIRWAY + HALLWAY",
+   "tag": "DEC 4",
+   "tag_cls": "old",
    "sample": 1,
    "rules": [
     [
      "WHAT",
-     "A new twist on Team Deathmatch."
+     "Two tiny Multiplayer maps."
     ],
     [
-     "RULES",
-     "Official name + rules TBD (Reloaded blog)."
+     "WHEN",
+     "Drop on December 4 (War on Christmas)."
     ]
    ],
-   "img_todo": "official image for the TDM-twist mode; title = official mode name"
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "img_todo": "official Stairway/Hallway image"
+  },
+  {
+   "sec": "NEW MODE",
+   "title": "COUNTER ATTACK",
+   "tag": "LIVE NOW",
+   "tag_cls": "tech",
+   "sample": 1,
+   "rules": [
+    [
+     "GOAL",
+     "First team to detonate 3 charges at the enemy Comm Station wins."
+    ],
+    [
+     "TWIST",
+     "Everyone spawns with a bomb – defend your own station."
+    ]
+   ],
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "shot": "gfx_shoothouse.jpg",
+   "img_todo": "official Counter Attack image"
+  },
+  {
+   "sec": "2 HOLIDAY MODES",
+   "title": "STAY FROSTY + SNOWBALL FIGHT",
+   "tag": "DEC 9",
+   "tag_cls": "old",
+   "sample": 1,
+   "rules": [
+    [
+     "STAY FROSTY",
+     "Push snowballs into the enemy goal – 3 stacked = snowman."
+    ],
+    [
+     "SNOWBALL FIGHT",
+     "Ice bricks deal damage – hit the score limit."
+    ]
+   ],
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "img_todo": "official image; re-check rule wording vs blog"
+  },
+  {
+   "sec": "MODE RETURNS",
+   "title": "SPECIALIST",
+   "tag": "LATER IN SEASON",
+   "tag_cls": "old",
+   "sample": 1,
+   "rules": [
+    [
+     "HOW",
+     "Swap Killstreaks for 3 extra Perks."
+    ],
+    [
+     "BONUS",
+     "8 eliminations = all remaining eligible Perks."
+    ]
+   ],
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "img_todo": "official image"
   },
   {
    "sec": "NEW WEAPON · SHOTGUN",
    "title": "JAK 12",
    "tag": "LATER IN SEASON",
    "tag_cls": "old",
-   "stage": "w_Rezi_12.png",
    "sample": 1,
    "rules": [
     [
      "CLASS",
-     "Full-auto shotgun."
+     "Full-auto open-bolt shotgun, best within 10 m."
     ],
     [
      "UNLOCK",
-     "Event reward later in Season 1."
+     "Free track, War on Christmas Event Pass."
+    ],
+    [
+     "APEX",
+     "JAK Barrage: sticky explosive rounds (blocks lasers)."
     ]
    ],
-   "img_todo": "official JAK 12 render → weapons/mw4/w_JAK_12.png (cut-out)",
-   "tag_todo": "LIVE NOW only if the Reloaded blog says it launches 03.12."
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "stage": "w_Rezi_12.png",
+   "img_todo": "official JAK 12 render (cut-out)"
   },
   {
    "sec": "NEW WEAPON · MELEE",
    "title": "ZLR TALONHAWK",
    "tag": "LATER IN SEASON",
    "tag_cls": "old",
-   "stage": "w_Warlord.png",
    "sample": 1,
    "rules": [
     [
@@ -146,14 +186,32 @@
     ],
     [
      "UNLOCK",
-     "Event reward later in Season 1."
+     "Free track, War on Christmas Event Pass."
     ]
    ],
-   "img_todo": "official ZLR Talonhawk render → weapons/mw4/w_ZLR_Talonhawk.png (cut-out)"
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "stage": "w_Warlord.png",
+   "img_todo": "official ZLR Talonhawk render"
   },
   {
-   "TODO": "new attachments / conversions slide – only names from the official Reloaded blog (third-party list JAK Barrage, Hyeon Auto, M16 Burst, TT Iron Guard Kit, ChainSAW Grip is NOT verified)",
-   "skip": 1
+   "sec": "NEW APEX · M4",
+   "title": "M16 BURST",
+   "tag": "LATER IN SEASON",
+   "tag_cls": "old",
+   "sample": 1,
+   "rules": [
+    [
+     "WHAT",
+     "Turns the M4 into a burst rifle for mid-long range."
+    ],
+    [
+     "UNLOCK",
+     "Free track, War on Christmas Event Pass."
+    ]
+   ],
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "stage": "w_M4.png",
+   "img_todo": "check weapon file name; official render"
   },
   {
    "sec": "WEAPON TUNING",
@@ -208,19 +266,77 @@
      "unit": "FLINCH"
     }
    ],
-   "placeholder": "VALUES ARE 13.11. PATCH PLACEHOLDERS – replace with the 3 biggest buffs of the most-played guns + 2 key nerfs from the official Reloaded patch notes"
+   "placeholder": "VALUES ARE 13.11. PATCH PLACEHOLDERS – replace with the 3 biggest buffs of the most-played guns + 2 key nerfs from the official Reloaded patch notes",
+   "TODO": "REPLACE all values with the official Season 1 Reloaded patch notes (expected at launch 02.12. 18:00 Berlin). Current values are from the OLD S1 patch notes – never publish them as Reloaded tuning."
   },
   {
-   "TODO": "Warzone slide – official Reloaded Warzone blog (Extreme Resurgence / Rockets and Snipers only if Tier 1 confirms)",
-   "skip": 1
+   "sec": "WARZONE",
+   "title": "ROCKETS AND SNIPERS + EXTREME RESURGENCE",
+   "tag": "LIVE NOW",
+   "tag_cls": "tech",
+   "sample": 1,
+   "rules": [
+    [
+     "ROCKETS AND SNIPERS",
+     "Launchers + sniper rifles only, on Zodiac."
+    ],
+    [
+     "EXTREME RESURGENCE",
+     "100-player Resurgence returns."
+    ],
+    [
+     "EVENTS",
+     "Snowballs (Dec 2), Slay Drop gifts, Seasonal Supply Crates (Dec 16)."
+    ]
+   ],
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "img_todo": "official WZ image; verify launch status of each mode; Snowballs location wording"
   },
   {
-   "TODO": "DMZ slide – official Reloaded blog (orders, events, FOB)",
-   "skip": 1
+   "sec": "DMZ",
+   "title": "PVE LOBBIES",
+   "tag": "LIVE NOW",
+   "tag_cls": "tech",
+   "sample": 1,
+   "rules": [
+    [
+     "NEUTRAL",
+     "Hajin only: no Operator combat, all Operators friendly."
+    ],
+    [
+     "CONTESTED",
+     "PvP on: +20% XP, Danger Pay, better loot."
+    ],
+    [
+     "EVENTS",
+     "Deathstalker Dec 3–15 · Christmas Truce Dec 7 · Resupply Run X01 Dec 15–Jan 5."
+    ]
+   ],
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "img_todo": "official DMZ image; verify that PvE options are live at launch"
   },
   {
-   "TODO": "events + rewards slide with exact dates – official Reloaded blog",
-   "skip": 1
+   "sec": "EVENTS",
+   "title": "WAR ON CHRISTMAS",
+   "tag": "LIVE NOW",
+   "tag_cls": "tech",
+   "sample": 1,
+   "rules": [
+    [
+     "EVENT PASS",
+     "JAK 12, ZLR Talonhawk + M16 Burst on the free track."
+    ],
+    [
+     "RESOLUTION: KILL",
+     "Kill leaderboard – LMG blueprint + vehicle camo."
+    ],
+    [
+     "FREE TRIAL",
+     "Dec 18–21: DMZ + select MP free."
+    ]
+   ],
+   "src": "Tier 1 Reloaded blog 01.12.2026",
+   "img_todo": "official event key art"
   },
   {
    "sec": "BATTLE PASS BONUS",
@@ -232,14 +348,19 @@
    "rules": [
     [
      "WHO",
-     "Premium Battle Pass owners with all 100 tiers done."
+     "Battle Pass owners who finish all 100 tiers."
     ],
     [
      "WHAT",
-     "8 extra Operator Skins to unlock."
+     "8 Operator Skins, unlock in any order."
+    ],
+    [
+     "SKINS",
+     "Drenched · Megalith · Duskfall · Tracker · Frontline · Coldsnap · Coldshot · High Ground."
     ]
    ],
-   "img_todo": "official Battle Pass bonus Operator skins art (Reloaded blog / press site)"
+   "img_todo": "official Battle Pass bonus Operator skins art (Reloaded blog / press site)",
+   "src": "Tier 1 Reloaded blog 01.12.2026"
   }
  ],
  "cta": {
@@ -259,6 +380,6 @@
    "hide_br": 1
   }
  },
- "source": "Tier 1: callofduty.com Season 1 announcement blog (28.10.2026); Reloaded blog + patch notes NOT out yet (checked 28.11.2026 13:14 Berlin)",
+ "source": "Tier 1: callofduty.com Season 1 Reloaded blog (published 01.12.2026; launch 02.12. 9AM PT = 18:00 Berlin). Reloaded patch notes NOT out yet (checked 01.12.2026 23:15 Berlin).",
  "verified": false
 }
