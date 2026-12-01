@@ -1,0 +1,146 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "KILLSTREAK",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "juggernaut",
+  "argonaut",
+  "juggernaut mw4",
+  "mw4 killstreak juggernaut"
+ ],
+ "cover": {
+  "kicker": "MW4 KILLSTREAK + DMZ BOSS",
+  "big": "JUGGERNAUT",
+  "small": "IN MW4",
+  "sub": "ARGONAUT · COST · COUNTERS · THE CAPTAIN",
+  "img": "gfx_sentry.jpg",
+  "chips": [
+   "ARGONAUT",
+   "10 KILLS",
+   "1,200 HP",
+   "DMZ BOSS"
+  ],
+  "swipe": "SWIPE FOR ALL OF IT ›"
+ },
+ "slides": [
+  {
+   "sec": "MULTIPLAYER",
+   "title": "ARGONAUT",
+   "shot": "gfx_backstab.jpg",
+   "tag": "JUGGERNAUT-STYLE",
+   "tag_cls": "tech",
+   "rules": [
+    [
+     "GEAR",
+     "Heavy assault armor, a pump action cluster grenade launcher and a burst fire sidearm."
+    ],
+    [
+     "COST",
+     "10 kills, unlocked at player level 45."
+    ]
+   ]
+  },
+  {
+   "sec": "SEASON 1 BUFF",
+   "title": "1,200 HEALTH",
+   "shot": "gfx_mumbai.jpg",
+   "tag": "UP FROM 800",
+   "tag_cls": "tech",
+   "rules": [
+    [
+     "PATCH",
+     "Season 1 raised Argonaut health from 800 to 1,200."
+    ],
+    [
+     "TIP",
+     "Objective play also counts toward your Killstreaks."
+    ]
+   ]
+  },
+  {
+   "sec": "EARN IT FASTER",
+   "title": "PERK COMBO",
+   "shot": "gfx_lithium.jpg",
+   "tag": "OFFICIAL PERKS",
+   "tag_cls": "tech",
+   "rules": [
+    [
+     "HARDLINE",
+     "Reduces Killstreak cost by 1: the Argonaut costs 9 kills."
+    ],
+    [
+     "KILL CHAIN",
+     "Kills from Killstreaks award half streak points."
+    ]
+   ]
+  },
+  {
+   "sec": "COUNTER IT",
+   "title": "HOW TO STOP IT",
+   "shot": "gfx_shoothouse.jpg",
+   "tag": "1,200 HP",
+   "tag_cls": "tech",
+   "rules": [
+    [
+     "LAUNCHERS",
+     "Launchers are built to take out vehicles and Killstreaks."
+    ],
+    [
+     "TEAM UP",
+     "Call it out and focus fire with your squad."
+    ]
+   ]
+  },
+  {
+   "sec": "DMZ · X01",
+   "title": "THE CAPTAIN",
+   "tag": "COMMANDER",
+   "tag_cls": "tech",
+   "rules": [
+    [
+     "WHO",
+     "A Juggernaut Commander with his elite guard inside X01."
+    ],
+    [
+     "EVENT",
+     "Threat Briefing: gather sections of his helmet, then exfil for greater rewards."
+    ]
+   ],
+   "shot": "x01_clean.jpg"
+  }
+ ],
+ "cta": {
+  "white": "ARGONAUT OR",
+  "gold": "LAUNCHER?",
+  "sub": "WHICH SIDE ARE YOU ON?",
+  "save_kicker": "YOUR MW4 JUGGERNAUT CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 LOADOUTS + TIPS",
+  "cutout": {
+   "img": "cut_silh_fb.png",
+   "right": 40,
+   "top": 1050,
+   "w": 640,
+   "fade": 62,
+   "bright": 1.25,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "source": "Tier 1: callofduty.com 'Ready for Launch: All MW4 Operators, Weapons, Equipment, and Multiplayer Create-a-Class Features' (19.10.2026): Argonaut = 10 kills, Player Level 45, 'Equip heavy assault armor with a pump action cluster grenade launcher and burst fire sidearm'; objective play counts toward Killstreak progress; Hardline 'Reduce Killstreak cost by 1'; Kill Chain (level 48) 'Kills from Killstreaks award half streak points'; Launchers 'take out vehicles, Killstreaks, and Operators'. MW4 Season 1 patch notes: Argonaut health 800 -> 1,200. Season 1 announcement (28.10.2026): Boss Board Commanders 'The Captain (a Juggernaut and his elite guard)'; Threat Briefing: The Captain in X01, gather sections of the juggernaut's helmet, greater rewards once you exfil. Tier 2 pointer: juked.gg (MW4 has the Argonaut instead of the classic Juggernaut).",
+ "notes": "Wed 02.12. 18:00 – replaces the .50 GS build (user 01.12.: 'Tauschen'; niche gun risk after the Warlord start of 22 views in 2 h). CSI 17.11.: 'juggernaut mw4' 847K, +139 %. Earlier posts only mention a Juggernaut in passing (S1 news, DMZ POI threat levels) – no dedicated post. Captain slide image: official X01 screenshot (Season 1 blog/press) cropped to remove the baked-in MW4/DMZ logos (x01_clean.jpg). | Scheduled Wed 02.12. 18:00 (Metricool, same uuid as the replaced .50 GS post), QA 0/0, verifier PASS, byte check 7/7 OK, playhq/tmp cleaned.",
+ "caption": "Juggernaut MW4 🔥 The Juggernaut-style killstreak in Modern Warfare 4 multiplayer is the Argonaut: heavy assault armor, a pump action cluster grenade launcher and a burst fire sidearm for 10 kills (unlocked at level 45), buffed to 1,200 health in Season 1. Plus the Hardline perk combo, how to counter it with launchers and The Captain, the Juggernaut boss in DMZ X01. Argonaut or launcher? Comment below 👇 Save this & send it to your squad!\n#mw4 #juggernaut #mw4killstreaks #modernwarfare4 #mw4multiplayer",
+ "first_comment": "Do you run the Argonaut or a launcher to stop it? 👇",
+ "tiktok_title": "Juggernaut MW4: Argonaut killstreak + DMZ boss",
+ "overlap_ok": {
+  "2026-11-05-mw4-killstreaks": "that post lists all 17 streaks with one line each (Argonaut: 10 kills, level 45, gear); this one answers the separate search 'juggernaut mw4' (847K) in depth: Season 1 health buff, Hardline/Kill Chain, counters, DMZ Captain",
+  "2026-11-09-mw4-dmz-poi-threat-levels-v2": "only names The Captain as Juggernaut Commander in one line; here the Threat Briefing event is explained"
+ },
+ "verified": "independent verifier 01.12.2026: PASS (all facts vs callofduty.com launch blog, S1 patch notes, S1 announcement); wording fixes applied"
+}
