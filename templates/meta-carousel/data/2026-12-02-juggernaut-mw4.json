@@ -20,7 +20,7 @@
   "big": "JUGGERNAUT",
   "small": "IN MW4",
   "sub": "ARGONAUT · COST · COUNTERS · THE CAPTAIN",
-  "img": "gfx_sentry.jpg",
+  "img": "argo_case.jpg",
   "chips": [
    "ARGONAUT",
    "10 KILLS",
@@ -33,7 +33,7 @@
   {
    "sec": "MULTIPLAYER",
    "title": "ARGONAUT",
-   "shot": "gfx_backstab.jpg",
+   "shot": "argo_launcher.jpg",
    "tag": "JUGGERNAUT-STYLE",
    "tag_cls": "tech",
    "rules": [
@@ -50,7 +50,7 @@
   {
    "sec": "SEASON 1 BUFF",
    "title": "1,200 HEALTH",
-   "shot": "gfx_mumbai.jpg",
+   "shot": "argo_mask.jpg",
    "tag": "UP FROM 800",
    "tag_cls": "tech",
    "rules": [
@@ -67,7 +67,7 @@
   {
    "sec": "EARN IT FASTER",
    "title": "PERK COMBO",
-   "shot": "gfx_lithium.jpg",
+   "shot": "argo_icon.jpg",
    "tag": "OFFICIAL PERKS",
    "tag_cls": "tech",
    "rules": [
@@ -84,7 +84,7 @@
   {
    "sec": "COUNTER IT",
    "title": "HOW TO STOP IT",
-   "shot": "gfx_shoothouse.jpg",
+   "shot": "argo_rounds.jpg",
    "tag": "1,200 HP",
    "tag_cls": "tech",
    "rules": [
@@ -134,7 +134,7 @@
   }
  },
  "source": "Tier 1: callofduty.com 'Ready for Launch: All MW4 Operators, Weapons, Equipment, and Multiplayer Create-a-Class Features' (19.10.2026): Argonaut = 10 kills, Player Level 45, 'Equip heavy assault armor with a pump action cluster grenade launcher and burst fire sidearm'; objective play counts toward Killstreak progress; Hardline 'Reduce Killstreak cost by 1'; Kill Chain (level 48) 'Kills from Killstreaks award half streak points'; Launchers 'take out vehicles, Killstreaks, and Operators'. MW4 Season 1 patch notes: Argonaut health 800 -> 1,200. Season 1 announcement (28.10.2026): Boss Board Commanders 'The Captain (a Juggernaut and his elite guard)'; Threat Briefing: The Captain in X01, gather sections of the juggernaut's helmet, greater rewards once you exfil. Tier 2 pointer: juked.gg (MW4 has the Argonaut instead of the classic Juggernaut).",
- "notes": "Wed 02.12. 18:00 – replaces the .50 GS build (user 01.12.: 'Tauschen'; niche gun risk after the Warlord start of 22 views in 2 h). CSI 17.11.: 'juggernaut mw4' 847K, +139 %. Earlier posts only mention a Juggernaut in passing (S1 news, DMZ POI threat levels) – no dedicated post. Captain slide image: official X01 screenshot (Season 1 blog/press) cropped to remove the baked-in MW4/DMZ logos (x01_clean.jpg). | Scheduled Wed 02.12. 18:00 (Metricool, same uuid as the replaced .50 GS post), QA 0/0, verifier PASS, byte check 7/7 OK, playhq/tmp cleaned.",
+ "notes": "Wed 02.12. 18:00 – replaces the .50 GS build (user 01.12.: 'Tauschen'; niche gun risk after the Warlord start of 22 views in 2 h). CSI 17.11.: 'juggernaut mw4' 847K, +139 %. Earlier posts only mention a Juggernaut in passing (S1 news, DMZ POI threat levels) – no dedicated post. Captain slide image: official X01 screenshot (Season 1 blog/press) cropped to remove the baked-in MW4/DMZ logos (x01_clean.jpg). | Scheduled Wed 02.12. 18:00 (Metricool, new id 449558182 after image swap; same uuid as the replaced .50 GS post), QA 0/0, verifier PASS, byte check 7/7 OK, playhq/tmp cleaned. | 01.12. 15:45 user: images had no visual link to the killstreak -> all slides now use the official in-game Argonaut killstreak menu art (case with launcher, cluster rounds, Juggernaut helmet) and the official Argonaut HUD icon, both via the CoD wiki file mirror; crops in _build/s1/argo_*.jpg. Captain slide keeps the official X01 screenshot (no official Captain image; the Argonaut helmet is not his).",
  "caption": "Juggernaut MW4 🔥 The Juggernaut-style killstreak in Modern Warfare 4 multiplayer is the Argonaut: heavy assault armor, a pump action cluster grenade launcher and a burst fire sidearm for 10 kills (unlocked at level 45), buffed to 1,200 health in Season 1. Plus the Hardline perk combo, how to counter it with launchers and The Captain, the Juggernaut boss in DMZ X01. Argonaut or launcher? Comment below 👇 Save this & send it to your squad!\n#mw4 #juggernaut #mw4killstreaks #modernwarfare4 #mw4multiplayer",
  "first_comment": "Do you run the Argonaut or a launcher to stop it? 👇",
  "tiktok_title": "Juggernaut MW4: Argonaut killstreak + DMZ boss",
