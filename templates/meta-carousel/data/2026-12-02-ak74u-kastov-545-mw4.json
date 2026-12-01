@@ -1,0 +1,205 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "MULTIPLAYER",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "ak74u",
+  "ak-74u",
+  "kastov 545",
+  "kastov 545 apex",
+  "ak74u mw4"
+ ],
+ "overlap_ok": {
+  "2026-11-10-mw4-season-1-free-rewards": "that post only lists the Kastov 545 in one card ('Wager Match mastery reward, may unlock later'); this one is the dedicated AK74u post (search 'Ak74u mw4' 31K, +1000 %) with stats, the Nov 19 buff and a build",
+  "2026-11-03-best-kastov762-build-mw4": "that post has 4 Kastov 762 builds without the Kastov 545 (it did not exist yet); this one is about the 5.45 conversion"
+ },
+ "cover": {
+  "kicker": "WAGER MATCH ENDS DEC 2",
+  "big": "AK74U",
+  "small": "IN MW4",
+  "sub": "KASTOV 545 · STATS · BUFF · BUILD",
+  "gun": "mw4/w_Kastov_762.png",
+  "rows": [
+   [
+    "KASTOV 545",
+    "apex for the kastov 762"
+   ],
+   [
+    "UNLOCK",
+    "10 wager match rewards"
+   ],
+   [
+    "NOV 19 BUFF",
+    "more damage range"
+   ],
+   [
+    "BEST BUILD",
+    "6 attachments"
+   ]
+  ],
+  "swipe": "SWIPE FOR ALL OF IT ›"
+ },
+ "slides": [
+  {
+   "sec": "WHAT IT IS",
+   "title": "KASTOV 545",
+   "tag": "APEX",
+   "stage": "w_Kastov_762.png",
+   "rules": [
+    [
+     "APEX",
+     "An Apex Attachment for the Kastov 762, not a separate weapon."
+    ],
+    [
+     "5.45 ROUNDS",
+     "Changes the Kastov 762 to fire 5.45x39mm rounds for better handling and follow-up shots."
+    ],
+    [
+     "UNLOCK",
+     "Claim 10 Wager Match rewards before the event ends on December 2."
+    ]
+   ]
+  },
+  {
+   "sec": "AK74U VS KASTOV 762 · GUNSMITH",
+   "title": "WHAT CHANGES",
+   "settings": [
+    [
+     "FIRE RATE",
+     "+9%",
+     "Faster than the 7.62 setup"
+    ],
+    [
+     "BULLET VELOCITY",
+     "+15%",
+     "Shots land faster"
+    ],
+    [
+     "HORIZONTAL RECOIL",
+     "-38%",
+     "Much straighter spray"
+    ],
+    [
+     "VERTICAL RECOIL",
+     "-18%",
+     "Less climb"
+    ],
+    [
+     "MOVEMENT",
+     "+4%",
+     "Plus faster strafe and crouch"
+    ],
+    [
+     "ADS TIME",
+     "-12%",
+     "Faster aim"
+    ],
+    [
+     "DAMAGE PER BULLET",
+     "LOWER",
+     "The real trade-off"
+    ]
+   ]
+  },
+  {
+   "sec": "NOVEMBER 19 PATCH",
+   "title": "AK74U BUFF",
+   "buffs": [
+    {
+     "name": "Kastov 762",
+     "stat": "545 Max Damage Range",
+     "from_to": "11.02 m → 13.72 m",
+     "old": 11.02,
+     "new": 13.72,
+     "delta": "+25%",
+     "unit": ""
+    },
+    {
+     "name": "Kastov 762",
+     "stat": "545 Mid Damage Range 1",
+     "from_to": "20.57 m → 27.69 m",
+     "old": 20.57,
+     "new": 27.69,
+     "delta": "+35%",
+     "unit": ""
+    }
+   ],
+   "foot": "OFFICIAL MW4 PATCH NOTES, NOV 19",
+   "rules": [
+    [
+     "MAX DAMAGE",
+     "Full damage now reaches 13.72 m instead of 11.02 m."
+    ],
+    [
+     "MID DAMAGE",
+     "Mid damage now holds out to 27.69 m instead of 20.57 m."
+    ],
+    [
+     "RESULT",
+     "More damage at 11-14 m and 21-28 m than before the patch."
+    ]
+   ]
+  },
+  {
+   "sec": "MULTIPLAYER",
+   "title": "BEST AK74U BUILD",
+   "settings": [
+    [
+     "APEX",
+     "KASTOV 545"
+    ],
+    [
+     "BARREL",
+     "FJX GHOSTFIRE 16.3\""
+    ],
+    [
+     "UNDERBARREL",
+     "FSS FIRELINE GRIP"
+    ],
+    [
+     "MAGAZINE",
+     "45 ROUND MAG 5.45"
+    ],
+    [
+     "STOCK",
+     "KASTOV DOGFIGHTER 27"
+    ],
+    [
+     "LASER",
+     "SCHLAGER VISIV-5"
+    ]
+   ],
+   "foot": "AGGRESSIVE BUILD · BETWEEN SMG AND AR"
+  }
+ ],
+ "cta": {
+  "white": "AK74U OR",
+  "gold": "KASTOV 762?",
+  "sub": "WHICH ONE DO YOU RUN?",
+  "save_kicker": "YOUR MW4 AK74U CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 LOADOUTS + TIPS",
+  "cutout": {
+   "img": "cut_soldier_fb.png",
+   "right": 40,
+   "top": 1050,
+   "w": 640,
+   "fade": 62,
+   "bright": 1.25,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "AK74U MW4 🔥 The AK74u in Modern Warfare 4 is the Kastov 545 Apex Attachment for the Kastov 762: it fires 5.45x39mm rounds with +9% fire rate, -38% horizontal recoil and faster ADS, at lower damage per bullet. Unlock it by claiming 10 Wager Match rewards, the event ends today (Dec 2)! Plus the Nov 19 range buff and the best AK74u build. AK74u or Kastov 762? Comment below 👇 Save this & send it to your squad!\n#mw4 #ak74u #kastov545 #modernwarfare4 #mw4loadout",
+ "first_comment": "AK74u or classic Kastov 762: which one do you run? 👇",
+ "tiktok_title": "AK74u MW4: Kastov 545 unlock, stats + best build",
+ "source": "Official: MW4 Season 1 blog/event intel via dotesports (Kastov 545 Apex 'Changes the Kastov 762 Assault Rifle to fire 5.45x39mm rounds, improving handling and follow-up shots'); official MW4 Nov 19 patch notes text quoted on codmunity.gg ('545: Max Damage Range increased from 11.02 m to 13.72 m. 545: Mid Damage Range 1 increased from 20.57 m to 27.69 m.'). Tier 2: codmunity.gg/weapon/mw4/kastov-762 attachment table (Kastov 545: +9% fire rate, +15% bullet velocity, -38% horizontal recoil, -18% vertical recoil, +4% movement, -12% ADS speed, Event Reward), updated 25.11.2026; unlock = claim 10 Wager Match rewards (dmzmap, astroboost, boostingfactory, ggwtb); event end Dec 2 (u4gm schedule 10 AM PT, dotesports in-game counter, codcentral, unplayed citing patch notes); build = GameRant 17.11. via 2ndshift.gg 27.11. ('effectively brings back the AK-74U'): FJX Ghostfire 16.3'', FSS Fireline Grip, Kastov 545, 45 Round Mag 5.45, Kastov Dogfighter 27, Schlager Visiv-5. Fandom wiki Kastov 545: reduces damage in exchange for better recoil control and fire rate. Codmunity ADS Speed = ADS time (negative = faster; verifier 01.12.).",
+ "notes": "Wed 02.12. 10:00 (user 01.12. 16:24 'Ok' to my proposal; Prestige post moves to Fri 04.12. 10:00). Search Insights 01.12.: 'Ak74u mw4' 31,190 (+1000 %), 'Call of Duty weapon loadout comparisons' 453K (+148 %). Event deadline: exact hour differs between sources (10 AM PT vs 11 AM CT) -> slides only say 'December 2', caption 'ends today'. Cover gun render w_Kastov_762 was the cover of the 03.11. build post (different layout); there is no separate Kastov 545 render - documented exception. | Scheduled Wed 02.12. 10:00 (Metricool, id 449625885), QA 0/0, verifier PASS after 3 fixes (ADS sign, RESULT wording, footer overlap), byte check 6/6, playhq/tmp cleaned.",
+ "verified": "independent verifier 01.12.2026: PASS (unlock, Dec 2 end, Nov 19 ranges + %, codmunity 545 effects, GameRant build re-checked)"
+}
