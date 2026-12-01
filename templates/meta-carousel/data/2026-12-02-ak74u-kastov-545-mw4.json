@@ -176,7 +176,8 @@
      "SCHLAGER VISIV-5"
     ]
    ],
-   "foot": "AGGRESSIVE BUILD · BETWEEN SMG AND AR"
+   "foot": "AGGRESSIVE BUILD · BETWEEN SMG AND AR",
+   "note_render": "01.12. 20:00 user: build slide must look like our typical build posts -> slide 5 rendered with build_render (weapon render, attachment icon cards, Apex tile, BUILD SOURCE: GAMERANT) via /tmp/ak_build.json and swapped in Metricool (new id 449921970). Keep this style for every build slide, also inside s1_render posts."
   }
  ],
  "cta": {
