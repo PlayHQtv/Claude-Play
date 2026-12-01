@@ -1,0 +1,81 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "MULTIPLAYER",
+ "rank_label": "BUILD",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "cover": {
+  "kicker": "STROBE APEX PUMP SHOTGUN",
+  "big": "BEST WARLORD",
+  "small": "BUILD MW4",
+  "sub": "MP + WARZONE LOADOUTS + CODES",
+  "swipe": "SWIPE FOR THE BUILDS ›",
+  "image": "mw4/w_Warlord.png"
+ },
+ "cta": {
+  "white": "WHICH BUILD",
+  "gold": "DO YOU RUN?",
+  "sub": "DROP 1, 2 OR 3 IN THE COMMENTS",
+  "follow_sub": "FOR DAILY MW4 META",
+  "cutout": {
+   "img": "cut_redeye_fb.png",
+   "right": -60,
+   "top": 1030,
+   "w": 540,
+   "fade": 75,
+   "bright": 1.25,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "weapons": [
+  {
+   "rank": 1,
+   "badge": "MULTIPLAYER",
+   "image": "mw4/w_Kastov_762.png",
+   "short": "AGGRESSIVE",
+   "title_white": "AK74U",
+   "title_gold": "",
+   "class": "Assault Rifle",
+   "class_note": "Kastov 762 + Kastov 545 Apex",
+   "tagline": "MULTIPLAYER · GAMERANT BUILD",
+   "brightness": 1.2,
+   "code_label": "BUILD SOURCE",
+   "build_code": "GAMERANT",
+   "apex": "KASTOV 545",
+   "attachments": [
+    {
+     "type": "barrel",
+     "label": "BARREL",
+     "name": "FJX GHOSTFIRE 16.3\""
+    },
+    {
+     "type": "underbarrel",
+     "label": "UNDERBARREL",
+     "name": "FSS FIRELINE GRIP"
+    },
+    {
+     "type": "magazine",
+     "label": "MAGAZINE",
+     "name": "45 ROUND MAG 5.45"
+    },
+    {
+     "type": "stock",
+     "label": "STOCK",
+     "name": "KASTOV DOGFIGHTER 27"
+    },
+    {
+     "type": "laser",
+     "label": "LASER",
+     "name": "SCHLAGER VISIV-5"
+    }
+   ]
+  }
+ ]
+}
