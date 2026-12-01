@@ -346,3 +346,5 @@ xxlqu
 magna
 kwon
 prestiges
+dogfighter
+ghostfire

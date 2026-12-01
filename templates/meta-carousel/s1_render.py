@@ -220,7 +220,8 @@ def tuning(s, d):
             y += 128
         y += 14
     body = (f'<div class="sec">{E(s["sec"])}</div><div class="fit" style="top:240px" data-size="100" data-max="860"><span class="gr gold">{E(s["title"])}</span></div>'
-            + out + (f'<div class="s1ft" style="top:{y + 4}px">{E(s["foot"])}</div>' if s.get('foot') else ''))
+            + out + (f'<div class="s1ft" style="top:{y + 4}px">{E(s["foot"])}</div>' if s.get('foot') else '')
+            + (f'<div class="stack" style="top:{y + 70}px;gap:10px">{rules(s["rules"])}</div>' if s.get('rules') else ''))  # explain rows below the bars (no half-empty slides)
     return page(body, {**d, 'footer': ''})
 
 
