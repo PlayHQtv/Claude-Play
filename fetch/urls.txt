@@ -1,2 +1,0 @@
-fetch/files/argo_menu.png https://static.wikia.nocookie.net/callofduty/images/c/c6/Argonaut_Killstreak_Background_Menu_MW4.png/revision/latest?cb=20261102232013
-fetch/files/argo_icon.png https://static.wikia.nocookie.net/callofduty/images/5/5d/Argonaut_Killstreak_HUD_Icon_MW4.png/revision/latest?cb=20260930153304
