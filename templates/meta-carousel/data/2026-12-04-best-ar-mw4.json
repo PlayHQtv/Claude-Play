@@ -1,0 +1,204 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "MULTIPLAYER",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "best ar",
+  "best assault rifle",
+  "ar tier list",
+  "assault rifle ranking"
+ ],
+ "cover": {
+  "kicker": "ALL 9 RANKED · S TIER NOW",
+  "big": "BEST AR",
+  "small": "IN MW4",
+  "sub": "ASSAULT RIFLE TIER LIST · MULTIPLAYER",
+  "gun": "mw4/w_Hyeon_Burst.png",
+  "rows": [
+   [
+    "S TIER",
+    "HYEON BURST · OSPREY · M4"
+   ],
+   [
+    "A TIER",
+    "5 MORE ARS RANKED"
+   ],
+   [
+    "TTK",
+    "FASTEST UP CLOSE IN MS"
+   ]
+  ],
+  "swipe": "SWIPE FOR THE TIERS ›"
+ },
+ "slides": [
+  {
+   "sec": "S TIER · ABSOLUTE META",
+   "title": "TOP 3 ARS",
+   "guns": [
+    {
+     "img": "../../weapons/mw4/w_Hyeon_Burst.png",
+     "name": "Hyeon Burst",
+     "chip": "#1",
+     "desc": "Fastest AR TTK: 144 ms up close, 294 ms at 40–80 m."
+    },
+    {
+     "img": "../w/osprey.png",
+     "name": "Cronen Osprey",
+     "chip": "#2",
+     "desc": "272 ms up close, 392 ms at 40–80 m, EaseScore 8.5."
+    },
+    {
+     "img": "../../weapons/mw4/w_M4.png",
+     "name": "M4",
+     "chip": "#3",
+     "desc": "Most popular AR on codmunity: 8.9% pick rate, EaseScore 8.5."
+    }
+   ]
+  },
+  {
+   "sec": "A TIER · META",
+   "title": "STILL STRONG",
+   "guns": [
+    {
+     "img": "../../weapons/mw4/w_Kastov_762.png",
+     "name": "Kastov 762",
+     "chip": "#4",
+     "desc": "300 ms up close, 4.1% pick rate."
+    },
+    {
+     "img": "../../weapons/mw4/w_Axion.png",
+     "name": "Axion",
+     "chip": "#5",
+     "desc": "255 ms up close, only 2.8% pick rate."
+    },
+    {
+     "img": "../../weapons/mw4/w_Patriot_XMR.png",
+     "name": "Patriot XMR",
+     "chip": "#6",
+     "desc": "279 ms up close, 2.7% pick rate."
+    },
+    {
+     "img": "../../weapons/mw4/w_Cronen_Squall.png",
+     "name": "Cronen Squall",
+     "chip": "#7",
+     "desc": "312 ms up close, 2.3% pick rate."
+    }
+   ]
+  },
+  {
+   "sec": "#8 AND #9",
+   "title": "THE REST",
+   "guns": [
+    {
+     "img": "../../weapons/mw4/w_Oden.png",
+     "name": "Oden",
+     "chip": "#8",
+     "desc": "A tier: 290 ms up close, 2.6% pick rate."
+    },
+    {
+     "img": "../../weapons/mw4/w_Han_86.png",
+     "name": "Han 86",
+     "chip": "#9 · C",
+     "desc": "Ranked C tier on both meta lists, 3.4% pick rate."
+    }
+   ],
+   "rules": [
+    [
+     "HOW WE RANKED",
+     "Tiers from codmunity and warzoneloadout, both lists agree. Pick rate = codmunity."
+    ],
+    [
+     "EASESCORE",
+     "Osprey and M4 8.5, Squall 8.4, Axion 8.3, Hyeon Burst and Patriot 7.8, Oden 7.5, Kastov 762 6.8."
+    ]
+   ]
+  },
+  {
+   "sec": "TTK 0–10 M · VERSATILE BUILD",
+   "title": "FASTEST UP CLOSE",
+   "settings": [
+    [
+     "Hyeon Burst",
+     "144 MS"
+    ],
+    [
+     "Axion",
+     "255 MS"
+    ],
+    [
+     "Cronen Osprey",
+     "272 MS"
+    ],
+    [
+     "Patriot XMR",
+     "279 MS"
+    ],
+    [
+     "Oden",
+     "290 MS"
+    ],
+    [
+     "M4",
+     "296 MS"
+    ],
+    [
+     "Kastov 762",
+     "300 MS"
+    ],
+    [
+     "Cronen Squall",
+     "312 MS"
+    ]
+   ],
+   "foot": "LOWER = FASTER KILL · #1 VERSATILE BUILD OF EACH S/A-TIER AR"
+  },
+  {
+   "sec": "WHICH AR FOR YOU",
+   "title": "PICK YOURS",
+   "hero": "gfx_sentry.jpg",
+   "hero_max": 400,
+   "rules": [
+    [
+     "FASTEST KILL",
+     "Hyeon Burst: 144 ms up close, the best AR TTK."
+    ],
+    [
+     "EASIEST TO USE",
+     "Cronen Osprey and M4: EaseScore 8.5, best of the S tier."
+    ],
+    [
+     "SLEEPER PICK",
+     "Axion: 255 ms up close at only 2.8% pick rate."
+    ]
+   ]
+  }
+ ],
+ "cta": {
+  "white": "WHICH AR",
+  "gold": "DO YOU RUN?",
+  "sub": "DROP 1, 2 OR 3 IN THE COMMENTS",
+  "save_kicker": "YOUR MW4 AR TIER LIST",
+  "follow_sub": "FOR DAILY MW4 META",
+  "cutout": {
+   "img": "cut_sniper_fb.png",
+   "right": -70,
+   "top": 1050,
+   "w": 760,
+   "fade": 100,
+   "bright": 1.25,
+   "rim": 1
+  }
+ },
+ "source": "codmunity.gg/mw4 MP meta ranking (last updated 24.11.2026, patch 19.11.): S Absolute Meta Hyeon Burst / Cronen Osprey / M4, A Meta Kastov 762 / Axion / Patriot XMR / Cronen Squall / Oden, Han 86 C Average Performers; 'Best Assault Rifle in MW4 MP' 1 Hyeon Burst (TTK 0-10m 144 ms, 40-80m 294 ms, fastest in its class both ranges), 2 Cronen Osprey (272 / 392), 3 M4 (296 / 421); versatile build cards: pick rate + TTK close + EaseScore (Osprey 8.4% / 8.5, M4 8.9% / 8.5, Kastov 762 4.1% 300 ms, Axion 2.8% 255 ms, Patriot XMR 2.7% 279 ms, Cronen Squall 2.3% 312 ms, Oden 2.6% 290 ms), Han 86 pick rate 3.4%. Cross-check: warzoneloadout.games/mw4/assault-rifle (updated 24.11.2026): S Hyeon Burst, Cronen Osprey, M4; A Kastov 762, Axion, Patriot XMR, Cronen Squall, Oden; C Han 86 (same order). Fetched 02.12.2026.",
+ "notes": "Fri 04.12. 18:00 build/ranking slot (best <class>). No AR ranking before (SMG ranking 08.11. = 4.2k). No builds on the slides (NO OVERLAP: every AR already has a dedicated build post). MUST be re-checked against the Season 1 Reloaded patch notes (launch 02.12. 18:00 Berlin) + updated codmunity/warzoneloadout tiers in the Fri 04.12. 07:45 run before it goes out. | Verifier 02.12.: FAIL -> fixed: cover kicker shortened (badge collision), Apex tip replaced (repeat of every-apex post) by an EaseScore row (re-check: M4 close range TTK repeated the M4 build post), 'most picked' -> 'most popular on codmunity', TTK footer 'S/A-tier', EaseScore qualifier, Oden 'A tier', Han chip '#9 · C', '8.9%' style. | Re-check PASS pending; versatile EaseScores per codmunity 24.11.",
+ "caption": "Best AR MW4 🔥 The best assault rifles in Modern Warfare 4 multiplayer, all 9 ranked by tier: 1️⃣ Hyeon Burst, the fastest AR TTK up close (144 ms) 2️⃣ Cronen Osprey, S tier and one of the easiest ARs to use 3️⃣ M4, the most popular AR on codmunity (8.9% pick rate). A tier: Kastov 762, Axion, Patriot XMR, Cronen Squall and Oden, while the Han 86 sits in C tier. Which AR do you run? Comment 1, 2 or 3 👇 Save this for your next match & send it to your squad!\n#mw4 #bestar #mw4loadout #modernwarfare4 #mw4multiplayer",
+ "first_comment": "Which AR is your main in MW4: 1, 2 or 3? 👇",
+ "tiktok_title": "Best AR MW4: all 9 assault rifles ranked"
+}
