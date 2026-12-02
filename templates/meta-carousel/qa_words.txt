@@ -360,3 +360,4 @@ coldsnap
 duskfall
 easescore
 warzoneloadout
+minimap

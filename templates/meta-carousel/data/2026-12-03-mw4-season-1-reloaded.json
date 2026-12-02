@@ -1,5 +1,5 @@
 {
- "DRAFT": "DRAFT – facts re-checked vs official blog + roadmap 02.12.2026 07:40 Berlin; official blog images in _build/s1/s1r_* (logo strip cropped off, composites = main photo only). Open: tuning slide from Reloaded patch notes (expected at launch 02.12. 18:00 Berlin), cover check, render/QA/verifier. ONE post only.",
+ "DRAFT": "FINAL – scheduled Thu 03.12.2026 10:00 Berlin (Metricool). QA 0/0, verifier PASS 02.12. 19:55 Berlin. ONE post only.",
  "game": "CALL OF DUTY · MW4",
  "badge": "RELOADED",
  "topic_keys": [
@@ -25,10 +25,9 @@
    "MINISTRY",
    "OVERFLOW",
    "JAK 12",
-   "DMZ PVE"
+   "BUFFS"
   ],
-  "swipe": "SWIPE FOR ALL OF IT ›",
-  "chips_note": "swap DMZ PVE -> BUFFS once the tuning slide is in"
+  "swipe": "SWIPE FOR ALL OF IT ›"
  },
  "slides": [
   {
@@ -39,7 +38,7 @@
    "rules": [
     [
      "SETTING",
-     "Peace summit at a Paris embassy (6v6)."
+     "Summit at a Paris embassy (6v6)."
     ],
     [
      "HOTSPOTS",
@@ -75,15 +74,11 @@
    "rules": [
     [
      "WHAT",
-     "Two tiny limited-time Multiplayer maps."
+     "Two tiny Multiplayer maps."
     ],
     [
      "WHEN",
      "December 4 (War on Christmas)."
-    ],
-    [
-     "ALSO NEW",
-     "CDL Mosh Pit mode."
     ]
    ],
    "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
@@ -128,12 +123,12 @@
   {
    "sec": "MODE RETURNS",
    "title": "SPECIALIST",
-   "tag": "LATER IN SEASON",
-   "tag_cls": "old",
+   "tag": "LIVE NOW",
+   "tag_cls": "tech",
    "rules": [
     [
      "HOW",
-     "3 extra Perks instead of Killstreaks."
+     "Swap Killstreaks for 3 extra Perks."
     ],
     [
      "UNLOCKS",
@@ -144,18 +139,18 @@
      "8 eliminations = all eligible Perks."
     ]
    ],
-   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "src": "Tier 1 Reloaded blog 01.12. + patch notes 02.12.2026",
    "shot": "s1r_011c.jpg"
   },
   {
    "sec": "NEW WEAPON · SHOTGUN",
    "title": "JAK 12",
-   "tag": "LATER IN SEASON",
-   "tag_cls": "old",
+   "tag": "LIVE NOW",
+   "tag_cls": "tech",
    "rules": [
     [
      "CLASS",
-     "Full-auto shotgun, 323 RPM, under 10 m."
+     "Full-auto shotgun, 323 RPM, 8 rounds."
     ],
     [
      "UNLOCK",
@@ -163,17 +158,17 @@
     ],
     [
      "APEX",
-     "JAK Barrage: sticky explosive rounds."
+     "JAK Barrage: sticky explosives (Premium)."
     ]
    ],
-   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "src": "Tier 1 Reloaded blog 01.12. + patch notes 02.12.2026",
    "shot": "s1r_023c.jpg"
   },
   {
    "sec": "NEW WEAPON · MELEE",
    "title": "ZLR TALONHAWK",
-   "tag": "LATER IN SEASON",
-   "tag_cls": "old",
+   "tag": "LIVE NOW",
+   "tag_cls": "tech",
    "rules": [
     [
      "CLASS",
@@ -182,16 +177,20 @@
     [
      "UNLOCK",
      "Free, War on Christmas Event Pass."
+    ],
+    [
+     "ATTACHMENTS",
+     "None – pure melee axe."
     ]
    ],
-   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "src": "Tier 1 Reloaded blog 01.12. + patch notes 02.12.2026",
    "shot": "s1r_021c.jpg"
   },
   {
    "sec": "NEW APEX · M4",
    "title": "M16 BURST",
-   "tag": "LATER IN SEASON",
-   "tag_cls": "old",
+   "tag": "LIVE NOW",
+   "tag_cls": "tech",
    "rules": [
     [
      "WHAT",
@@ -200,71 +199,130 @@
     [
      "UNLOCK",
      "Free, War on Christmas Event Pass."
+    ],
+    [
+     "PREMIUM",
+     "“Fire Warning” M4 blueprint with M16 Burst."
     ]
    ],
-   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "src": "Tier 1 Reloaded blog 01.12. + patch notes 02.12.2026",
    "shot": "s1r_024c.jpg"
   },
   {
-   "sec": "WEAPON TUNING",
-   "title": "META SHAKE-UP",
-   "foot": "SOURCE: OFFICIAL MW4 PATCH NOTES",
+   "sec": "WEAPON TUNING · MULTIPLAYER",
+   "title": "THE WINNERS",
+   "foot": "SOURCE: OFFICIAL MW4 PATCH NOTES · DEC 2",
    "buffs": [
     {
-     "name": "M4",
+     "name": "Type 73 Assault",
+     "img": "Type 73",
+     "stat": "Apex · max damage",
+     "from_to": "25 → 33",
+     "old": 25,
+     "new": 33,
+     "delta": "+32%",
+     "unit": "DAMAGE"
+    },
+    {
+     "name": "Hyeon Burst",
      "stat": "Max damage range",
-     "from_to": "27.9 → 35.3 m",
-     "old": 27.94,
-     "new": 35.31,
-     "delta": "+26%",
+     "from_to": "22.9 → 29.2 m",
+     "old": 22.86,
+     "new": 29.21,
+     "delta": "+28%",
      "unit": "RANGE"
     },
     {
-     "name": "PPSh-41",
-     "stat": "Max damage range",
-     "from_to": "10.8 → 13.3 m",
-     "old": 10.8,
-     "new": 13.34,
-     "delta": "+24%",
-     "unit": "RANGE"
+     "name": "FiNN Adverse",
+     "img": "FiNN LMG",
+     "stat": "Apex · max damage",
+     "from_to": "20 → 25",
+     "old": 20,
+     "new": 25,
+     "delta": "+25%",
+     "unit": "DAMAGE"
     },
     {
-     "name": "Oden",
+     "name": "Rezi 12",
      "stat": "Mid damage range",
-     "from_to": "50.0 → 58.4 m",
-     "old": 50.04,
-     "new": 58.42,
+     "from_to": "4.6 → 5.6 m",
+     "old": 4.57,
+     "new": 5.59,
+     "delta": "+22%",
+     "unit": "RANGE"
+    },
+    {
+     "name": "Axion",
+     "stat": "Max damage range",
+     "from_to": "24.9 → 29.2 m",
+     "old": 24.89,
+     "new": 29.21,
      "delta": "+17%",
      "unit": "RANGE"
     }
    ],
+   "src": "Tier 1 MW4 Season 1 patch notes, Dec 2 2026 (Reloaded)",
+   "rules": [
+    [
+     "ALSO BUFFED",
+     "Cronen Squall, CSG-35, X-58 Nyx, Oden + more."
+    ]
+   ]
+  },
+  {
+   "sec": "WEAPON TUNING · MULTIPLAYER",
+   "title": "THE LOSERS",
+   "foot": "SOURCE: OFFICIAL MW4 PATCH NOTES · DEC 2",
    "nerfs": [
+    {
+     "name": "Hyeon Auto",
+     "img": "Hyeon Burst",
+     "stat": "Apex · max damage range",
+     "from_to": "33.5 → 30.0 m",
+     "old": 33.53,
+     "new": 29.97,
+     "delta": "-11%",
+     "unit": "RANGE"
+    },
     {
      "name": "Mosin-Nagant",
      "stat": "Max damage range",
-     "from_to": "40.1 → 15.0 m",
-     "old": 40.13,
-     "new": 14.99,
-     "delta": "-63%",
+     "from_to": "43.2 → 40.6 m",
+     "old": 43.18,
+     "new": 40.64,
+     "delta": "-6%",
      "unit": "RANGE"
     },
     {
      "name": "Oris 8.6",
-     "stat": "Flinch received",
-     "from_to": "goes up",
-     "old": 100,
-     "new": 109.6,
-     "delta": "+9.6%",
-     "unit": "FLINCH"
+     "stat": "Max damage range",
+     "from_to": "22.6 → 21.6 m",
+     "old": 22.61,
+     "new": 21.59,
+     "delta": "-5%",
+     "unit": "RANGE"
     }
    ],
-   "placeholder": "VALUES ARE 13.11. PATCH PLACEHOLDERS – replace with the 3 biggest buffs of the most-played guns + 2 key nerfs from the official Reloaded patch notes",
-   "TODO": "REPLACE all values with the official Season 1 Reloaded patch notes (expected at launch 02.12. 18:00 Berlin). Current values are from the OLD S1 patch notes – never publish them as Reloaded tuning."
+   "rules": [
+    [
+     "WHY",
+     "Mosin + Oris: fewer one-shots at close-mid range."
+    ],
+    [
+     "BIRDSEYE",
+     "Perk minimap zoom-out cut from 3x to 1.4x."
+    ],
+    [
+     "ALSO NEW",
+     "DMZ: Optic Tuning is now enabled."
+    ]
+   ],
+   "src": "Tier 1 MW4 Season 1 patch notes, Dec 2 2026 (Reloaded)"
   },
   {
    "sec": "WARZONE",
    "title": "ROCKETS AND SNIPERS + EXTREME RESURGENCE",
-   "tag": "LIVE NOW",
+   "tag": "NEW",
    "tag_cls": "tech",
    "rules": [
     [
@@ -317,7 +375,7 @@
     ],
     [
      "RESOLUTION: KILL",
-     "Kill leaderboard: LMG blueprint."
+     "Coming: kill leaderboard, LMG blueprint."
     ],
     [
      "FREE TRIAL",
@@ -357,21 +415,17 @@
   "save_kicker": "YOUR SEASON 1 RELOADED CHEAT SHEET",
   "follow_sub": "FOR DAILY MW4 LOADOUTS + TIPS",
   "cutout": {
-   "img": "cut_redeye_fb.png",
-   "right": -60,
-   "top": 1030,
-   "w": 540,
-   "fade": 75,
-   "bright": 1.25,
+   "img": "cut_snowsniper_fb.png",
+   "right": -540,
+   "top": 1100,
+   "w": 1020,
+   "fade": 90,
+   "bright": 1.2,
    "rim": 1,
    "hide_br": 1
   }
  },
- "source": "Tier 1: callofduty.com Season 1 Reloaded blog (published 01.12.2026; launch 02.12. 9AM PT = 18:00 Berlin). Reloaded patch notes NOT out yet (checked 01.12.2026 23:15 Berlin).",
- "verified": false,
- "notes_open": [
-  "WZ public event: roadmap says 'Naughty or Nice', blog text says 'Slay Drop' -> slide avoids the name",
-  "Stay Frosty/Snowball Fight Dec 9, Specialist 'Mid-Season' (no date), JAK 12/Talonhawk/M16 'In-Season' via Event Pass – re-check at launch whether the Event Pass is live",
-  "Unused official shots: s1r_013c Deathstalker, s1r_017c snowball WZ, s1r_026c Stairway, s1r_030c, s1r_005c=cover"
- ]
+ "source": "Tier 1: callofduty.com Season 1 Reloaded blog (01.12.2026) + MW4 Season 1 patch notes, December 2, 2026 section (Reloaded launch notes, weapon tuning MP). Checked 02.12.2026 19:30 Berlin.",
+ "verified": true,
+ "notes_open": []
 }
