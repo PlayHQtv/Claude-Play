@@ -211,7 +211,7 @@ def tuning(s, d):
         out += f'<div class="tnh {kind}" style="top:{y}px"><b>{label}</b><i></i></div>'; y += 74
         for r in rows:
             old, new = float(r['old']), float(r['new']); top = max(old, new)
-            w = wpath(r['name'])
+            w = wpath(r.get('img') or r['name'])  # 'img' = weapon render for Apex rows (e.g. Hyeon Auto -> Hyeon Burst)
             img = f'<img src="/weapons/mw4/{w}">' if w else ''
             out += (f'<div class="pc hud tn {kind}" style="position:absolute;top:{y}px"><div class="gw">{img}</div><div class="tx"><div class="nm">{E(r["name"].upper())}</div>'
                     f'<div class="sl">{E(r["stat"])} <em>{E(r["from_to"])}</em></div>'
