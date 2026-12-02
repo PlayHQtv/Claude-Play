@@ -349,3 +349,12 @@ prestiges
 dogfighter
 ghostfire
 gamerant
+pve
+pvp
+cdl
+rpm
+deathstalker
+leaderboard
+coldshot
+coldsnap
+duskfall
