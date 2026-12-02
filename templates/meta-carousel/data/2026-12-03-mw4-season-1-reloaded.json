@@ -1,5 +1,5 @@
 {
- "DRAFT": "DRAFT – facts updated from the official Reloaded blog 01.12.2026 23:15 Berlin; NOT rendered/verified. Open: official images (img_todo), tuning slide from Reloaded patch notes, layout fill check, verifier. ONE post only (user 01.12.).",
+ "DRAFT": "DRAFT – facts re-checked vs official blog + roadmap 02.12.2026 07:40 Berlin; official blog images in _build/s1/s1r_* (logo strip cropped off, composites = main photo only). Open: tuning slide from Reloaded patch notes (expected at launch 02.12. 18:00 Berlin), cover check, render/QA/verifier. ONE post only.",
  "game": "CALL OF DUTY · MW4",
  "badge": "RELOADED",
  "topic_keys": [
@@ -20,16 +20,15 @@
   "big": "EVERYTHING",
   "small": "NEW",
   "sub": "MAPS · MODES · GUNS · BUFFS · REWARDS",
-  "img": "ka_s1_primary.jpg",
+  "img": "s1r_005c.jpg",
   "chips": [
    "MINISTRY",
    "OVERFLOW",
    "JAK 12",
-   "BUFFS"
+   "DMZ PVE"
   ],
   "swipe": "SWIPE FOR ALL OF IT ›",
-  "img_todo": "new official Season 1 Reloaded key art (blog header / press site) – ka_s1_primary is the Season 1 key art",
-  "chips_todo": "final 4 chips = biggest confirmed items from the Reloaded blog"
+  "chips_note": "swap DMZ PVE -> BUFFS once the tuning slide is in"
  },
  "slides": [
   {
@@ -37,181 +36,174 @@
    "title": "MINISTRY",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "sample": 1,
    "rules": [
     [
      "SETTING",
-     "Paris embassy + plaza (medium size)."
+     "Peace summit at a Paris embassy (6v6)."
     ],
     [
-     "FIGHT",
-     "Around parked cars, a statue + a fountain."
+     "HOTSPOTS",
+     "Statue, Fountain, Main Lobby, Press Room."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "shot": "gfx_nyc.jpg",
-   "img_todo": "official Ministry image from the Reloaded blog; re-check wording vs blog map text"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_min_main.jpg"
   },
   {
    "sec": "NEW MAP · 6V6",
    "title": "OVERFLOW",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "sample": 1,
    "rules": [
     [
      "SETTING",
-     "South Korean rocket factory + farmland."
+     "Rocket factory + farmland (6v6)."
     ],
     [
-     "KEY SPOT",
-     "Two-level warehouse."
+     "HOTSPOTS",
+     "Two-level Warehouse, Shack roof, tanks."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "shot": "gfx_lithium.jpg",
-   "img_todo": "official Overflow image from the Reloaded blog; re-check wording"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_ovf_main.jpg"
   },
   {
    "sec": "2 TINY MAPS",
    "title": "STAIRWAY + HALLWAY",
    "tag": "DEC 4",
    "tag_cls": "old",
-   "sample": 1,
    "rules": [
     [
      "WHAT",
-     "Two tiny Multiplayer maps."
+     "Two tiny limited-time Multiplayer maps."
     ],
     [
      "WHEN",
-     "Drop on December 4 (War on Christmas)."
+     "December 4 (War on Christmas)."
+    ],
+    [
+     "ALSO NEW",
+     "CDL Mosh Pit mode."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "img_todo": "official Stairway/Hallway image"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_027c.jpg"
   },
   {
    "sec": "NEW MODE",
    "title": "COUNTER ATTACK",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "sample": 1,
    "rules": [
     [
      "GOAL",
-     "First team to detonate 3 charges at the enemy Comm Station wins."
+     "Blow up the enemy Comm Station 3 times."
     ],
     [
      "TWIST",
-     "Everyone spawns with a bomb – defend your own station."
+     "Everyone has a bomb – defend your own."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "shot": "gfx_shoothouse.jpg",
-   "img_todo": "official Counter Attack image"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_007c.jpg"
   },
   {
    "sec": "2 HOLIDAY MODES",
    "title": "STAY FROSTY + SNOWBALL FIGHT",
    "tag": "DEC 9",
    "tag_cls": "old",
-   "sample": 1,
    "rules": [
     [
      "STAY FROSTY",
-     "Push snowballs into the enemy goal – 3 stacked = snowman."
+     "Push 3 snowballs into a snowman to win."
     ],
     [
      "SNOWBALL FIGHT",
      "Ice bricks deal damage – hit the score limit."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "img_todo": "official image; re-check rule wording vs blog"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_009c.jpg"
   },
   {
    "sec": "MODE RETURNS",
    "title": "SPECIALIST",
    "tag": "LATER IN SEASON",
    "tag_cls": "old",
-   "sample": 1,
    "rules": [
     [
      "HOW",
-     "Swap Killstreaks for 3 extra Perks."
+     "3 extra Perks instead of Killstreaks."
+    ],
+    [
+     "UNLOCKS",
+     "Perks at 2, 4 + 6 eliminations."
     ],
     [
      "BONUS",
-     "8 eliminations = all remaining eligible Perks."
+     "8 eliminations = all eligible Perks."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "img_todo": "official image"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_011c.jpg"
   },
   {
    "sec": "NEW WEAPON · SHOTGUN",
    "title": "JAK 12",
    "tag": "LATER IN SEASON",
    "tag_cls": "old",
-   "sample": 1,
    "rules": [
     [
      "CLASS",
-     "Full-auto open-bolt shotgun, best within 10 m."
+     "Full-auto shotgun, 323 RPM, under 10 m."
     ],
     [
      "UNLOCK",
-     "Free track, War on Christmas Event Pass."
+     "Free, War on Christmas Event Pass."
     ],
     [
      "APEX",
-     "JAK Barrage: sticky explosive rounds (blocks lasers)."
+     "JAK Barrage: sticky explosive rounds."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "stage": "w_Rezi_12.png",
-   "img_todo": "official JAK 12 render (cut-out)"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_023c.jpg"
   },
   {
    "sec": "NEW WEAPON · MELEE",
    "title": "ZLR TALONHAWK",
    "tag": "LATER IN SEASON",
    "tag_cls": "old",
-   "sample": 1,
    "rules": [
     [
      "CLASS",
-     "Melee axe."
+     "Melee survival axe, 46 levels."
     ],
     [
      "UNLOCK",
-     "Free track, War on Christmas Event Pass."
+     "Free, War on Christmas Event Pass."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "stage": "w_Warlord.png",
-   "img_todo": "official ZLR Talonhawk render"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_021c.jpg"
   },
   {
    "sec": "NEW APEX · M4",
    "title": "M16 BURST",
    "tag": "LATER IN SEASON",
    "tag_cls": "old",
-   "sample": 1,
    "rules": [
     [
      "WHAT",
-     "Turns the M4 into a burst rifle for mid-long range."
+     "M4 Apex: burst fire for mid-long range."
     ],
     [
      "UNLOCK",
-     "Free track, War on Christmas Event Pass."
+     "Free, War on Christmas Event Pass."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "stage": "w_M4.png",
-   "img_todo": "check weapon file name; official render"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_024c.jpg"
   },
   {
    "sec": "WEAPON TUNING",
@@ -274,93 +266,88 @@
    "title": "ROCKETS AND SNIPERS + EXTREME RESURGENCE",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "sample": 1,
    "rules": [
     [
-     "ROCKETS AND SNIPERS",
-     "Launchers + sniper rifles only, on Zodiac."
+     "ROCKETS + SNIPERS",
+     "Launchers + snipers only, on Zodiac."
     ],
     [
-     "EXTREME RESURGENCE",
-     "100-player Resurgence returns."
+     "RESURGENCE",
+     "Extreme: 100 players, Zodiac + Rebirth."
     ],
     [
      "EVENTS",
-     "Snowballs (Dec 2), Slay Drop gifts, Seasonal Supply Crates (Dec 16)."
+     "Snowballs + presents from the sky."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "img_todo": "official WZ image; verify launch status of each mode; Snowballs location wording"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_015c.jpg"
   },
   {
    "sec": "DMZ",
    "title": "PVE LOBBIES",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "sample": 1,
    "rules": [
     [
      "NEUTRAL",
-     "Hajin only: no Operator combat, all Operators friendly."
+     "Hajin: all Operators friendly."
     ],
     [
      "CONTESTED",
-     "PvP on: +20% XP, Danger Pay, better loot."
+     "PvP: +20% XP, Danger Pay, more loot."
     ],
     [
      "EVENTS",
-     "Deathstalker Dec 3–15 · Christmas Truce Dec 7 · Resupply Run X01 Dec 15–Jan 5."
+     "Deathstalker boss Dec 3–15."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "img_todo": "official DMZ image; verify that PvE options are live at launch"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_012c.jpg"
   },
   {
    "sec": "EVENTS",
    "title": "WAR ON CHRISTMAS",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "sample": 1,
    "rules": [
     [
      "EVENT PASS",
-     "JAK 12, ZLR Talonhawk + M16 Burst on the free track."
+     "JAK 12, Talonhawk + M16 Burst free."
     ],
     [
      "RESOLUTION: KILL",
-     "Kill leaderboard – LMG blueprint + vehicle camo."
+     "Kill leaderboard: LMG blueprint."
     ],
     [
      "FREE TRIAL",
      "Dec 18–21: DMZ + select MP free."
     ]
    ],
-   "src": "Tier 1 Reloaded blog 01.12.2026",
-   "img_todo": "official event key art"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026",
+   "shot": "s1r_025c.jpg"
   },
   {
    "sec": "BATTLE PASS BONUS",
    "title": "8 NEW SKINS",
    "tag": "LIVE NOW",
    "tag_cls": "tech",
-   "shot": "ka_s1_bp_op.jpg",
-   "sample": 1,
+   "shot": "s1r_029c.jpg",
    "rules": [
     [
      "WHO",
-     "Battle Pass owners who finish all 100 tiers."
+     "Battle Pass owners after tier 100."
     ],
     [
      "WHAT",
-     "8 Operator Skins, unlock in any order."
+     "8 Operator Skins, any order."
     ],
     [
      "SKINS",
-     "Drenched · Megalith · Duskfall · Tracker · Frontline · Coldsnap · Coldshot · High Ground."
+     "Drenched, Megalith, Coldsnap + 5 more."
     ]
    ],
-   "img_todo": "official Battle Pass bonus Operator skins art (Reloaded blog / press site)",
-   "src": "Tier 1 Reloaded blog 01.12.2026"
+   "src": "Tier 1 Reloaded blog + roadmap 01.12.2026"
   }
  ],
  "cta": {
@@ -381,5 +368,10 @@
   }
  },
  "source": "Tier 1: callofduty.com Season 1 Reloaded blog (published 01.12.2026; launch 02.12. 9AM PT = 18:00 Berlin). Reloaded patch notes NOT out yet (checked 01.12.2026 23:15 Berlin).",
- "verified": false
+ "verified": false,
+ "notes_open": [
+  "WZ public event: roadmap says 'Naughty or Nice', blog text says 'Slay Drop' -> slide avoids the name",
+  "Stay Frosty/Snowball Fight Dec 9, Specialist 'Mid-Season' (no date), JAK 12/Talonhawk/M16 'In-Season' via Event Pass – re-check at launch whether the Event Pass is live",
+  "Unused official shots: s1r_013c Deathstalker, s1r_017c snowball WZ, s1r_026c Stairway, s1r_030c, s1r_005c=cover"
+ ]
 }
