@@ -358,3 +358,5 @@ leaderboard
 coldshot
 coldsnap
 duskfall
+easescore
+warzoneloadout

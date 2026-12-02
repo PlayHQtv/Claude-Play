@@ -86,7 +86,7 @@ def guns(s, d):
     rows = ''.join(f'<div class="pc hud gr2{c4}"><div class="gw"><img src="/_build/s1/{g["img"]}"></div><div class="tx"><div class="hd"><span class="nm">{E(g["name"].upper())}</span>'
                    + (f'<span class="cp">{E(g["chip"])}</span>' if g.get('chip') else '') + f'</div><p>{E(g["desc"])}</p></div></div>' for g in s['guns'])
     body = (f'<div class="sec">{E(s["sec"])}</div><div class="fit" style="top:235px" data-size="120" data-max="{s.get("title_max", 700)}"><span class="gr w">{E(s["title"])}</span></div>'
-            + tag + f'<div class="stack" style="top:385px;gap:18px">{rows}</div>'
+            + tag + f'<div class="stack" style="top:385px;gap:18px">{rows}{rules(s["rules"]) if s.get("rules") else ""}</div>'  # optional explain rows under the guns (no half-empty slides)
             + (f'<div class="s1ft" style="top:1250px">{E(s["foot"])}</div>' if s.get('foot') else ''))
     return page(body, {**d, 'footer': ''})
 
