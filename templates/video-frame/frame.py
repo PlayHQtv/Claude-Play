@@ -22,7 +22,10 @@ E = html.escape
 
 def page(j):
     vt = int(j.get('video_top', 640))
-    vb = vt + 608
+    vh = int(j.get('video_h', 608))           # window height (608 = 16:9 full width)
+    vw = int(j.get('video_w', 1080))          # window width (<1080 for square/portrait clips -> side bands)
+    vb = vt + vh
+    sw = (1080 - vw) // 2
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 @font-face{{font-family:Anton;src:url(/assets/fonts/Anton-Regular.ttf)}}
 @font-face{{font-family:Raj;src:url(/assets/fonts/Rajdhani-Bold.ttf);font-weight:700}}
@@ -50,6 +53,7 @@ body{{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:R
 </style></head><body>
 <div class="band" style="top:0;height:{vt}px"></div>
 <div class="band bot" style="top:{vb}px;bottom:0"></div>
+{f'<div class="band" style="top:{vt}px;height:{vh}px;left:0;right:auto;width:{sw}px"></div><div class="band" style="top:{vt}px;height:{vh}px;right:0;left:auto;width:{sw}px"></div>' if sw > 0 else ''}
 <div class="edge" style="top:{vt-4}px"></div><div class="edge" style="top:{vb}px"></div>
 <div class="tick" style="left:24px;top:{vt-28}px;border-right:0;border-bottom:0"></div>
 <div class="tick" style="right:24px;top:{vt-28}px;border-left:0;border-bottom:0"></div>
