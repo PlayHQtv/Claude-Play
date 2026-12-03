@@ -21,6 +21,8 @@ E = html.escape
 
 
 def page(j):
+    if j.get('layout') == 'top':
+        return page_top(j)
     vt = int(j.get('video_top', 640))
     vh = int(j.get('video_h', 608))           # window height (608 = 16:9 full width)
     vw = int(j.get('video_w', 1080))          # window width (<1080 for square/portrait clips -> side bands)
@@ -64,11 +66,21 @@ body{{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:R
 <div class="kick" style="top:{vt-330}px">{E(j.get('kicker',''))}</div>
 <div class="hook fit" style="top:{vt-275}px" data-max="960"><span class="w" style="font-size:118px">{E(j['hook_white'])}</span><br><span class="gold" style="font-size:118px">{E(j['hook_gold'])}</span></div>
 <div class="q fit" style="top:{vb+60}px" data-max="840"><span class="w">{E(j.get('question',''))}</span></div>
-<div class="sub" style="top:{vb+165}px">{E(j.get('sub',''))} <span style="color:var(--y)">↓</span></div>
+{f'<div class="sub" style="top:{vb+165}px">{E(j.get("sub",""))} <span style="color:var(--y)">↓</span></div>' if j.get('sub') else ''}
 <script>
 document.querySelectorAll('.fit').forEach(el=>{{const m=+el.dataset.max;let s=1;
  while(el.scrollWidth>m && s>0.4){{s-=0.02;el.querySelectorAll('span').forEach(sp=>{{sp.style.fontSize=(parseFloat(getComputedStyle(sp).fontSize)*0.98)+'px'}})}}}});
 </script></body></html>"""
+
+
+def page_top(j):
+    """Full-width video (e.g. square 1080x1080 at video_top); all text in the top band, bottom band empty."""
+    base = page({**j, 'layout': None, 'kicker': '', 'hook_white': '', 'hook_gold': '', 'question': '', 'sub': ''})
+    vt = int(j.get('video_top', 460))
+    extra = (f'<div class="hook fit" style="top:{vt-190}px" data-max="960"><span class="w" style="font-size:92px">{E(j["hook_white"])} </span>'
+             f'<span class="gold" style="font-size:92px">{E(j["hook_gold"])}</span></div>'
+             f'<div class="sub" style="top:{vt-78}px;color:#f2f2f2">{E(j.get("question",""))} <span style="color:var(--y)">{E(j.get("sub",""))} ↓</span></div>')
+    return base.replace('<script>', extra + '<script>', 1)
 
 
 def serve(root):
