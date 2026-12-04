@@ -76,6 +76,34 @@ CSS = """
 .tn.up .dl{color:#111;background:linear-gradient(170deg,var(--g1),var(--g2) 55%,var(--g3))}
 .tn.dn .dl{color:#fff;background:linear-gradient(170deg,#ff6a55,#d8281c)}
 .tn .dl small{display:block;font-family:inherit;font-size:17px;letter-spacing:2px;margin-top:3px;font-weight:700}
+/* CODEX grid (user 04.12.2026: official in-game images for every item, 8px spacing scale, type scale 100/40/28/20) */
+.cx{position:absolute;left:50px;width:890px;display:grid;gap:16px}
+.cx .tl{position:relative;display:flex;flex-direction:column;padding:0 0 14px;overflow:hidden}
+.cx .tl .vi{position:relative;width:100%;background-size:cover;background-position:center;background-repeat:no-repeat}
+.cx .tl .vi.ct{background-size:contain;background-color:transparent}
+.cx .tl .vi.ic{background-size:58%;background-color:rgba(0,0,0,.35)}
+.cx .tl .vi.gl{filter:drop-shadow(0 0 14px rgba(255,196,64,.35)) drop-shadow(0 18px 18px rgba(0,0,0,.8))}
+.cx .tl .vi::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--y),rgba(255,212,0,0))}
+.cx .tl .vi.nl::after{display:none}
+.cx .tl b{display:block;font-family:Anton;font-weight:400;font-size:var(--nm,32px);line-height:1.06;color:#f3f3f3;padding:12px 16px 0}
+.cx .tl small{display:block;font-weight:700;font-size:var(--sb,20px);line-height:1.25;letter-spacing:1.5px;color:#cfcfcf;padding:6px 16px 0}
+.cx .tl small em{font-style:normal;color:var(--y)}
+.cx .tl .bd{position:absolute;top:12px;left:12px;font-family:Anton;font-size:var(--bd,30px);line-height:1;padding:8px 12px 6px;color:#111;background:linear-gradient(170deg,var(--g1),var(--g2) 55%,var(--g3));z-index:2}
+.cx .tl .bd i{font-style:normal;font-family:Inter,sans-serif;font-weight:800;font-size:14px;letter-spacing:2px;margin-left:5px}
+.cx .tl .bd.rd{background:linear-gradient(170deg,#ff6a55,#d8281c);color:#fff}
+.cx.cen .tl{align-items:center;text-align:center}.cx.cen .tl b,.cx.cen .tl small{padding-left:8px;padding-right:8px}
+.cxh{position:absolute;left:50px;display:flex;align-items:center;gap:16px;font-family:Anton;font-size:34px;letter-spacing:3px;color:var(--y)}
+.cxh i{display:block;width:420px;height:3px;background:linear-gradient(90deg,var(--y),rgba(255,212,0,0))}
+.lu{position:absolute;left:30px;width:1020px;display:flex;justify-content:center;align-items:flex-end}
+.lu .op{position:relative;flex:none;display:flex;flex-direction:column;align-items:center}
+.lu .op img{display:block;filter:drop-shadow(0 0 1px rgba(255,226,150,.8)) drop-shadow(0 0 10px rgba(255,196,64,.25)) drop-shadow(0 30px 24px rgba(0,0,0,.9))}
+.lu .op b{font-family:Anton;font-weight:400;font-size:30px;line-height:1;color:#f3f3f3;margin-top:12px;white-space:nowrap}
+.lu .op small{font-weight:700;font-size:19px;letter-spacing:2px;color:var(--y);margin-top:6px;white-space:nowrap}
+.lufl{position:absolute;left:60px;width:960px;height:60px;background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(255,196,64,.28),rgba(255,196,64,0) 70%)}
+.sw{position:absolute;left:50px;width:890px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sw div{height:80px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 12px 10px;position:relative;border:1px solid rgba(255,255,255,.18)}
+.sw div b{align-self:flex-start;font-family:Anton;font-weight:400;font-size:26px;line-height:1;color:#fff;background:rgba(0,0,0,.72);padding:5px 9px 3px}
+.sw div small{position:absolute;top:8px;right:10px;font-weight:800;font-size:16px;letter-spacing:1px;color:#fff;background:rgba(0,0,0,.6);padding:2px 7px}
 """
 
 
@@ -225,7 +253,63 @@ def tuning(s, d):
     return page(body, {**d, 'footer': ''})
 
 
+def cx_tiles(b):
+    """Grid of official item images (emblems, camos, streak/perk art) with name, sub line and optional badge (kill cost, level)."""
+    cols, h = b.get('cols', 3), b.get('h', 200)
+    var = ''.join(f'--{k}:{b[k]}px;' for k in ('nm', 'sb', 'bd') if b.get(k))
+    out = ''
+    for t in b['tiles']:
+        fit = t.get('fit', b.get('fit', ''))
+        pos = f'background-position:{t["pos"]};' if t.get('pos') else ''
+        bd = (f'<div class="bd{" rd" if t.get("red") else ""}">{E(t["badge"])}' + (f'<i>{E(t["unit"])}</i>' if t.get('unit') else '') + '</div>') if t.get('badge') else ''
+        out += (f'<div class="tl hud">{bd}<div class="vi {fit}" style="height:{h}px;{pos}background-image:url(/_build/s1/{t["img"]})"></div>'
+                + (f'<b>{E(t["name"])}</b>' if t.get('name') else '') + (f'<small>{t["sub"]}</small>' if t.get('sub') else '') + '</div>')
+    return f'<div class="cx{" cen" if b.get("center") else ""}" style="position:relative;left:0;grid-template-columns:repeat({cols},1fr);{var}{"gap:%dpx;" % b["gap"] if b.get("gap") else ""}">{out}</div>'
+
+
+def cx_lineup(b, absolute_top=None):
+    """Operator line-up: official full-body skin renders (transparent PNG), overlapping, gold rim + floor glow, name + unlock line."""
+    from PIL import Image
+    h, ov = b.get('h', 520), b.get('overlap', 40)
+    ops = ''
+    for i, o in enumerate(b['lineup']):
+        iw, ih = Image.open(os.path.join(R.HERE, '_build', 's1', o['img'])).size
+        hh = round(h * o.get('scale', 1))
+        ops += (f'<div class="op" style="{"margin-left:%dpx;" % -ov if i else ""}z-index:{o.get("z", 1)}"><img src="/_build/s1/{o["img"]}" style="height:{hh}px;width:{round(hh * iw / ih)}px">'
+                + (f'<b>{E(o["name"])}</b>' if o.get('name') else '') + (f'<small>{E(o["sub"])}</small>' if o.get('sub') else '') + '</div>')
+    st = f'top:{absolute_top}px' if absolute_top is not None else 'position:relative;left:-20px'
+    return f'<div class="lu" style="{st}{";gap:0" }">{ops}</div>'
+
+
+def cx_swatches(b):
+    return '<div class="sw" style="position:relative;left:0">' + ''.join(
+        f'<div style="background:{c}"><small>{E(lv)}</small><b>{E(n)}</b></div>' for n, c, lv in b['swatches']) + '</div>'
+
+
+def codex(s, d):
+    """CODEX slide (MW4 complete guide): section line + title, then blocks of headers, image grids, line-ups, swatches, rule rows."""
+    inner = ''
+    for b in s['blocks']:
+        if b.get('head'):
+            inner += f'<div class="cxh" style="position:relative;left:0">{E(b["head"])}<i></i></div>'
+        if b.get('tiles'):
+            inner += cx_tiles(b)
+        if b.get('lineup'):
+            inner += cx_lineup(b)
+        if b.get('swatches'):
+            inner += cx_swatches(b)
+        if b.get('rules'):
+            inner += rules(b['rules'])
+        if b.get('foot'):
+            inner += f'<div style="font-weight:700;font-size:20px;letter-spacing:3px;color:#bdbdbd;text-align:center;width:890px">{E(b["foot"])}</div>'
+    body = (f'<div class="sec">{E(s["sec"])}</div><div class="fit" style="top:240px" data-size="{s.get("title_size", 100)}" data-max="860"><span class="gr {s.get("title_cls", "w")}">{E(s["title"])}</span></div>'
+            + f'<div class="stack" style="top:{s.get("top", 372)}px;gap:{s.get("gap", 18)}px;width:890px">{inner}</div>')
+    return page(body, {**d, 'footer': ''})
+
+
 def slide(s, d):
+    if s.get('blocks'):
+        return codex(s, d)
     if s.get('shot'):
         return shot(s, d)
     if s.get('guns'):
@@ -263,6 +347,19 @@ def cover(d):
     c = d['cover']
     if c.get('bleed'):
         return cover_bleed(d)
+    if c.get('lineup'):  # CODEX cover: official operator renders line-up + emblem, title on top
+        lt = c.get('lineup_top', 640)
+        emb = (f'<img src="/_build/s1/{c["emblem"]}" style="position:absolute;right:{c.get("emblem_right", 60)}px;top:{c.get("emblem_top", 150)}px;width:{c.get("emblem_w", 230)}px;'
+               'filter:drop-shadow(0 0 18px rgba(255,196,64,.45)) drop-shadow(0 20px 20px rgba(0,0,0,.85))">') if c.get('emblem') else ''
+        chips = ''.join(f'<span class="hud">{E(x)}</span>' for x in c.get('chips', []))
+        body = (emb + cx_lineup(c, lt) + f'<div class="lufl" style="top:{lt + c.get("h", 520) - 36}px"></div>'
+                + f'<div class="kicker" style="top:200px;left:60px;font-size:28px">{E(c["kicker"])}</div>'
+                + f'<div class="fit" style="top:245px" data-size="190" data-max="{c.get("big_max", 700)}"><span class="gr gold">{E(c["big"])}</span></div>'
+                + f'<div class="fit" style="top:450px" data-size="120" data-max="{c.get("small_max", 860)}"><span class="gr w">{E(c["small"])}</span></div>'
+                + f'<div class="kicker" style="top:590px;left:62px;font-size:24px;letter-spacing:6px;color:#d9d9d9">{E(c["sub"])}</div>'
+                + (f'<div class="cv2"><div class="ch2" style="top:{c.get("chips_top", 1150)}px">{chips}</div></div>' if chips else '')
+                + f'<div class="swipe" style="top:{c.get("swipe_top", 1255)}px;font-size:28px;right:110px">{E(c["swipe"])}</div>')
+        return page(body, {**d, 'footer': '', 'cover_logo': 1})
     chips = ''.join(f'<span class="hud">{E(x)}</span>' for x in c.get('chips', []))
     body = (f'<div class="kicker" style="top:200px;left:60px;font-size:28px">{E(c["kicker"])}</div>'
             + f'<div class="fit" style="top:245px" data-size="190" data-max="860"><span class="gr gold">{E(c["big"])}</span></div>'
@@ -307,6 +404,10 @@ def main(data_path, out_dir):
     tmp = os.path.join(R.HERE, '_build'); os.makedirs(tmp, exist_ok=True)
     pages = [('01_cover', cover(d))] + [(f'{i + 2:02d}_slide', slide(s, d)) for i, s in enumerate([x for x in d['slides'] if not x.get('skip')])]  # 'skip' = TODO slot in drafts
     pages.append((f'{len(pages) + 1:02d}_cta', cta(d)))
+    # TIME RULE (user 04.12.2026: "Zeit sparen soll eine feste Regel sein"): ONLY=03,15 re-renders just those slides
+    if os.environ.get('ONLY'):
+        keep = {x.zfill(2) for x in os.environ['ONLY'].split(',')}
+        pages = [(n, h) for n, h in pages if n[:2] in keep]
     srv = R.serve(R.HERE)
     from playwright.sync_api import sync_playwright
     from PIL import Image, ImageFilter

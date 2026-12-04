@@ -1,5 +1,0 @@
-fetch/files/pages/fw.html https://fandomwire.com/call-of-duty-modern-warfare-4-all-prestige-ranks-rewards-list
-fetch/files/pages/dx.html https://www.dexerto.com/wikis/modern-warfare-4/prestige-system-explained
-fetch/files/pages/blog.html https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige
-fetch/files/pages/perks.html https://metaradar.gg/modernwarfare4/perks
-fetch/files/pages/ops.html https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class
