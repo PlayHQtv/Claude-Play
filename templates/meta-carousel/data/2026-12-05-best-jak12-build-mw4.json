@@ -1,0 +1,175 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "MULTIPLAYER",
+  "rank_label": "BUILD",
+  "topic_keys": [
+    "jak 12",
+    "jak12",
+    "jak 12 build",
+    "jak barrage"
+  ],
+  "cover": {
+    "kicker": "NEW RELOADED SHOTGUN · META",
+    "big": "BEST JAK 12",
+    "small": "BUILD MW4",
+    "sub": "MP + DMZ LOADOUTS + CODES",
+    "swipe": "SWIPE FOR THE BUILDS ›",
+    "image": "mw4/w_JAK_12.png"
+  },
+  "cta": {
+    "white": "WHICH BUILD",
+    "gold": "DO YOU RUN?",
+    "sub": "DROP 1, 2 OR 3 IN THE COMMENTS",
+    "follow_sub": "FOR DAILY MW4 META",
+    "cutout": {
+      "img": "cut_redeye_fb.png",
+      "right": -60,
+      "top": 1030,
+      "w": 540,
+      "fade": 75,
+      "bright": 1.25,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "weapons": [
+    {
+      "rank": 1,
+      "badge": "MULTIPLAYER",
+      "image": "mw4/w_JAK_12.png",
+      "short": "VERSATILE",
+      "title_white": "JAK 12",
+      "title_gold": "",
+      "class": "SHOTGUN",
+      "class_note": "#1 versatile + close range build",
+      "tagline": "MULTIPLAYER · WEAPON LEVEL 53",
+      "brightness": 1.45,
+      "build_code": "C02-8UWUE-12771",
+      "attachments": [
+        {
+          "type": "muzzle",
+          "label": "MUZZLE",
+          "name": "EXP FIRELITE 12"
+        },
+        {
+          "type": "barrel",
+          "label": "BARREL",
+          "name": "XRK REV-1200"
+        },
+        {
+          "type": "laser",
+          "label": "LASER",
+          "name": "QFL-S4.5"
+        },
+        {
+          "type": "drum",
+          "label": "MAGAZINE",
+          "name": "30 ROUND DRUM"
+        },
+        {
+          "type": "underbarrel",
+          "label": "UNDERBARREL",
+          "name": "MIRE-50 TAC GRIP"
+        }
+      ],
+      "sources": "codmunity MP #1 Versatile = #2 Close Range (same build), code C02-8UWUE-12771, lvl 53; warzoneloadout.games/mw4 JAK 12 Versatile + Close Range same 5 attachments"
+    },
+    {
+      "rank": 2,
+      "badge": "MULTIPLAYER",
+      "image": "mw4/w_JAK_12.png",
+      "short": "APEX",
+      "title_white": "JAK 12",
+      "title_gold": "",
+      "class": "SHOTGUN",
+      "class_note": "JAK Barrage Apex build",
+      "tagline": "MULTIPLAYER · STICKY EXPLOSIVES",
+      "brightness": 1.45,
+      "build_code": "C02-445XZ-E51",
+      "apex": "JAK BARRAGE",
+      "attachments": [
+        {
+          "type": "muzzle",
+          "label": "MUZZLE",
+          "name": "FTAC LTS-707"
+        },
+        {
+          "type": "barrel",
+          "label": "BARREL",
+          "name": "CRESTLINE-54 MKV"
+        },
+        {
+          "type": "stock",
+          "label": "STOCK",
+          "name": "LT-JK12 SLEEVE"
+        },
+        {
+          "type": "reargrip",
+          "label": "REAR GRIP",
+          "name": "JAK STONEGRIP"
+        },
+        {
+          "type": "underbarrel",
+          "label": "UNDERBARREL",
+          "name": "FSS TAC90 GRIP"
+        }
+      ],
+      "sources": "codmunity MP #3 Apex Attachment, code C02-445XZ-E51; warzoneloadout Apex Attachment same attachments"
+    },
+    {
+      "rank": 3,
+      "badge": "DMZ",
+      "image": "mw4/w_JAK_12.png",
+      "short": "DMZ",
+      "title_white": "JAK 12",
+      "title_gold": "",
+      "class": "SHOTGUN",
+      "class_note": "DMZ Apex build",
+      "tagline": "DMZ · JAK BARRAGE APEX",
+      "brightness": 1.45,
+      "build_code": "C02-VJTZX-AWGM5-1",
+      "apex": "JAK BARRAGE",
+      "attachments": [
+        {
+          "type": "muzzle",
+          "label": "MUZZLE",
+          "name": "EXP FIRELITE 12"
+        },
+        {
+          "type": "barrel",
+          "label": "BARREL",
+          "name": "XRK ROCKBREAKER 40"
+        },
+        {
+          "type": "optic",
+          "label": "OPTIC",
+          "name": "KV CORSAC HOLO"
+        },
+        {
+          "type": "reargrip",
+          "label": "REAR GRIP",
+          "name": "JAK STONEGRIP"
+        },
+        {
+          "type": "underbarrel",
+          "label": "UNDERBARREL",
+          "name": "FSS TAC90 GRIP"
+        }
+      ],
+      "sources": "codmunity DMZ #2 Apex Attachment (DMZ last updated 03.12.2026), code C02-VJTZX-AWGM5-1"
+    }
+  ],
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "source": "codmunity.gg/weapon/mw4/jak-12 (fetched 04.12.2026; MP: #1 Versatile and #2 Close Range identical C02-8UWUE-12771 lvl 53, #3 Apex C02-445XZ-E51; DMZ #1 Close Range = same as MP #1, #2 Apex C02-VJTZX-AWGM5-1; Warzone builds 'coming soon'; MW4 meta ranking 03.12.: JAK 12 Meta = #1 shotgun); warzoneloadout.games/mw4 (03.12.2026): JAK 12 A tier Meta, Versatile/Close Range/Apex same attachments. Official: callofduty.com Season 1 Reloaded blog (01.12.2026): JAK 12 shotgun, Event Pass reward, 60 levels, 8 rounds, 16 reserve, 323 RPM; JAK Barrage Apex fires adhesive explosives, blocks Laser attachments; Free Track lists the JAK 12 base weapon last (10th) after the 1-Hour Double XP Token; Premium Track: 'Blixem' JAK 12 blueprint with the JAK Barrage Apex. MW4 patch notes Dec 2 + Dec 3 (Dec 3: fixed JAK 12 barrel attachments showing wrong stat values).",
+  "notes": "Sat 05.12. 18:00 build slot (05.12. 10:00 = user-approved BTS video). New Reloaded gun, no earlier JAK 12 build anywhere (Reloaded post 03.12. only named it as free Event Pass reward). No Warzone build on codmunity yet -> MP/DMZ wording, no Warzone targeting. Render: Call of Duty Wiki 'JAK 12 Gunsmith MW4.png' via fetch-media, ISNet cut-out weapons/mw4/w_JAK_12.png. CTA cut-out redeye (last 3 posts: sniper, soldier, snowsniper). | Scheduled Sat 05.12. 18:00 Berlin (Metricool, 04.12.), QA 0/0, verifier FAIL -> fixed (orphan '40' on slide 4, caption: 'last reward' claim removed, grammar, 'top JAK 12 versatile build'; cover kicker no longer says FREE) -> re-checked, byte check 5/5, playhq/tmp cleaned.",
+  "caption": "Best JAK 12 build MW4 🔥 The JAK 12 is the new full-auto shotgun from Season 1 Reloaded and the top shotgun in the Modern Warfare 4 meta right now. Here are 3 JAK 12 loadouts for multiplayer + DMZ: the top JAK 12 versatile build (code C02-8UWUE-12771) with the EXP Firelite 12, XRK Rev-1200 and 30 Round Drum, an Apex build with the JAK Barrage that fires sticky explosives, and a DMZ Apex build. The JAK 12 itself is free on the War on Christmas Event Pass free track. Which JAK 12 class do you run? Comment 1, 2 or 3 👇 Save this for your next match & send it to your squad!\n#mw4 #jak12 #mw4loadout #modernwarfare4 #mw4multiplayer",
+  "first_comment": "Which JAK 12 build are you running: 1, 2 or 3? 👇",
+  "tiktok_title": "Best JAK 12 build MW4: 3 loadouts + codes"
+}
