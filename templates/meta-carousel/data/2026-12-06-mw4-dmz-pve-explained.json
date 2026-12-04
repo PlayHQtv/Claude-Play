@@ -1,0 +1,145 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "DMZ",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "dmz pve",
+    "neutral vs contested",
+    "dmz neutral lobby",
+    "contested deployment"
+  ],
+  "cover": {
+    "kicker": "SEASON 1 RELOADED · NEW IN DMZ",
+    "big": "DMZ PVE",
+    "small": "EXPLAINED",
+    "sub": "NEUTRAL VS CONTESTED · REWARDS · X01",
+    "img": "s1r_013c.jpg",
+    "chips": [
+      "NEUTRAL",
+      "CONTESTED",
+      "+20% XP",
+      "X01 = PVP"
+    ],
+    "swipe": "SWIPE FOR THE RULES ›"
+  },
+  "slides": [
+    {
+      "sec": "NEUTRAL LOBBY",
+      "title": "PVE ONLY",
+      "shot": "s1r_030c.jpg",
+      "tag": "HAJIN",
+      "tag_cls": "tech",
+      "rules": [
+        [
+          "NO PVP",
+          "Operator combat is forbidden. Every Operator in the A.O. is friendly."
+        ],
+        [
+          "MODES",
+          "Story Missions, Dynamic Ops and Free Roam. DMZ Orders and Side Ops work too."
+        ]
+      ]
+    },
+    {
+      "sec": "CONTESTED LOBBY",
+      "title": "PVP IS STILL HERE",
+      "shot": "poi_airbase_g.jpg",
+      "tag": "STANDARD DMZ",
+      "tag_cls": "tech",
+      "rules": [
+        [
+          "PVP",
+          "Operator combat allowed: team up or take out rival squads."
+        ],
+        [
+          "MODES",
+          "Dynamic Ops and Free Roam, plus Bounties. No Story Missions."
+        ]
+      ]
+    },
+    {
+      "sec": "CONTESTED BONUS",
+      "title": "PVP PAYS MORE",
+      "shot": "s1r_012c.jpg",
+      "tag": "+20% XP",
+      "tag_cls": "tech",
+      "rules": [
+        [
+          "XP",
+          "+20% Player and Weapon XP."
+        ],
+        [
+          "DANGER PAY",
+          "Bonus cash every match."
+        ],
+        [
+          "LOOT",
+          "More loot in rare containers, more Lieutenant weapon and key drops."
+        ]
+      ]
+    },
+    {
+      "sec": "X01",
+      "title": "ALWAYS PVP",
+      "shot": "x01_clean.jpg",
+      "tag": "CONTESTED",
+      "tag_cls": "tech",
+      "rules": [
+        [
+          "RULE",
+          "Every X01 deployment is PvP, even when you enter it from a Neutral Hajin lobby."
+        ],
+        [
+          "BONUS",
+          "The Contested bonuses count on Hajin and X01 alike."
+        ]
+      ]
+    },
+    {
+      "sec": "HOW TO PICK",
+      "title": "CHOOSE AT DEPLOY",
+      "shot": "poi_hospital_g.jpg",
+      "tag": "EVERY DEPLOY",
+      "tag_cls": "tech",
+      "rules": [
+        [
+          "WHERE",
+          "Pick Neutral or Contested on the updated deployment screen for Hajin."
+        ],
+        [
+          "SQUAD FILL",
+          "Neutral fill ignores squad size. Contested still matches solos, duos and trios."
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "NEUTRAL OR",
+    "gold": "CONTESTED?",
+    "sub": "WHICH LOBBY DO YOU PICK?",
+    "save_kicker": "YOUR MW4 DMZ PVE CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 META + TIPS",
+    "cutout": {
+      "img": "cut_snowsniper_fb.png",
+      "right": -540,
+      "top": 1100,
+      "w": 1020,
+      "fade": 90,
+      "bright": 1.2,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com Season 1 Reloaded announcement (01.12.2026): New PvE Deployment Options - Contested (Operator combat allowed, DMZ Orders, Bounties, Dynamic Ops, Free Roam; +20% Player and Weapon XP, Danger Pay bonus cash per match, increased rare container loot, increased Lieutenant weapon and key drop rate) vs Neutral (Operator combat forbidden, all Operators in the A.O. friendly, Story Missions, DMZ Orders, Dynamic Ops, Free Roam); Hajin only, all X01 deployments PvP, PvP reactivates in X01 when entered from a PvE lobby. MW4 Season 1 patch notes Dec 2 (DMZ New - PvE option): updated deployment screen, Neutral: Story Missions / Dynamic Ops / Free Roam, Contested: Dynamic Ops / Free Roam, DMZ Orders + Side Ops + Dynamic Ops in both, Neutral Squad Fill does not prioritise squad size, Contested still matches solos/duos/trios, Contested bonuses active on Hajin and X01; 'Up to 70% of those surveyed were interested in having a PvE only option'. Tier 2 cross-check: Eurogamer, codcentral.net (02.12.2026).",
+  "notes": "Sun 06.12. 10:00 search slot (DMZ PvE = most talked-about Reloaded change; codcentral/Eurogamer/techtorque all run explainers). Reloaded news post 03.12. had ONE news slide 'PVE LOBBIES' (3 short lines); this is the first dedicated explainer (topic_check skips news posts). Cover image s1r_013c (official Reloaded blog image, never a cover). CTA cut-out snowsniper (last 3 posts: redeye, BTS video, sniper). | Verifier 04.12.: PASS; wording fixes applied (STANDARD DMZ tag, rare container loot, squad fill). | Scheduled Sun 06.12. 10:00 Berlin (Metricool, 04.12.), QA 0/0, byte check 7/7, playhq/tmp cleaned.",
+  "caption": "MW4 DMZ PvE explained 🔥 Season 1 Reloaded adds a PvE option to DMZ in Modern Warfare 4: pick a Neutral lobby on Hajin where Operator combat is forbidden and every Operator is friendly, or a Contested PvP lobby with +20% Player and Weapon XP, Danger Pay and more Lieutenant weapon and key drops. Story Missions are Neutral only, and X01 is always PvP, even from a Neutral lobby. Neutral or Contested? Comment below 👇 Save this for your next deploy & send it to your squad!\n#mw4 #mw4dmz #dmz #dmztips #dmzpve",
+  "first_comment": "Neutral or Contested: which DMZ lobby do you pick? 👇",
+  "tiktok_title": "MW4 DMZ PvE explained: Neutral vs Contested"
+}
