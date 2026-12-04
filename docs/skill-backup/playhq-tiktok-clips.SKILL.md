@@ -653,5 +653,6 @@ Analysis 19.11. (50 posts, Metricool): "Best <gun> build MW4" posts = 4k–11k v
 - Long runs go to the background; work on other steps (sources, captions, verifier) in parallel. Quality rules stay unchanged.
 
 ## HASHTAGS = STANDARD (user 04.12.2026: themed hashtags for max reach; TikTok allows MAX 5 per post)
-- Exactly 5 hashtags, never more: 1-2 game tags (#mw4 / #warzone / #gta6) + 3-4 exact topic tags people search (e.g. #mw4prestige #mw4camos #isonightshade #mw4loadout). Use the user's search-insight terms when they fit.
-- No unrelated trending tags, no generic filler (#fyp #gaming) when a topic tag fits better.
+- Exactly 5 hashtags, never more: 1 game tag (#mw4 / #warzone / #gta6) + 4 exact topic tags people search (e.g. #mw4prestige #mw4camos #isonightshade #mw4loadout). Use the user's search-insight terms when they fit.
+- No broad filler (#callofduty #fyp #gaming). Lint: qa.py --caption "<caption>" must print caption OK.
+- Full rule set of 03.-04.12. (build slides, user clips complete, Cloudinary pitfalls, wiki asset API, 3D check, codex slides) proposed to the saved skill 04.12.
