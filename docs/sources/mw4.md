@@ -42,6 +42,10 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 29.11.2026: codmunity.gg/warzone – Warzone meta builds with pick rates (main source for the new "MW4 + Warzone" build targeting; Warzone builds still need a 2nd source: wzstats / warzoneloadout)
 - Status 29.11.: AllThingsHow 2 uses, timesaver 2 uses, Playhub/Beebom 1 use, Mobalytics 1 use, mw4.gg / hardcoresnd / metaradar 0 documented uses -> stay candidates. No clear error found this week -> nothing dropped (Dexerto movement-settings disagreement 26.11. = different defaults, not a proven error; keep watching).
 
+- 04.12.2026: wzstats.gg Axion page – 3rd correct use (Warzone #1 Long Range build matched botlobbies/wzstats data, tiers matched codmunity/warzoneloadout) -> promote to Tier 2 in the next weekly run.
+- 04.12.2026: botlobbies.com/warzone-meta – Warzone tier board with builds, data from wzstats (updated hourly); good to confirm the current wzstats build when wzstats itself is cached/blocked (candidate).
+- 04.12.2026: codmetahub.com Warzone – daily meta ranking snapshot (cross-check of #1 gun only, candidate).
+
 ## Never
 - Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, AI-generated "news" sites, sources with watermarks we would show.
 
