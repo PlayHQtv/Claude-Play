@@ -1,0 +1,1097 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "MP · DMZ · WARZONE",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "mw4 unlock guide",
+  "mw4 all unlocks",
+  "mw4 prestige icons",
+  "mw4 level colors",
+  "mw4 operators unlock"
+ ],
+ "overlap_ok": {
+  "2026-12-02-mw4-prestige-explained": "that post explains Classic vs Regular in text; this hub shows every prestige emblem, prestige skin and level colour as official images",
+  "2026-11-12-mw4-camos": "camo grind recap in one hub slide pair with official camo icons; earlier post was the camo text guide",
+  "2026-11-05-mw4-killstreaks": "all streaks with official menu art in one hub; costs updated (UAV 5 kills from launch patch notes)",
+  "2026-11-27-best-perks-mw4": "no tier ranking here, only all 18 perks with official art and in-game effect",
+  "2026-12-02-juggernaut-mw4": "Argonaut appears only as one streak tile"
+ },
+ "cover": {
+  "lineup": [
+   {
+    "img": "cx_skin_sas_watchtower.png",
+    "scale": 0.9
+   },
+   {
+    "img": "cx_skin_isofnorth_razorone.png",
+    "scale": 0.96
+   },
+   {
+    "img": "cx_skin_park_paragon.png",
+    "scale": 1.06,
+    "z": 3
+   },
+   {
+    "img": "cx_skin_reece_sable.png",
+    "scale": 0.96
+   },
+   {
+    "img": "cx_skin_jukwon_default.png",
+    "scale": 0.9
+   }
+  ],
+  "h": 540,
+  "overlap": 60,
+  "lineup_top": 650,
+  "emblem": "cx_emb_prestigemaster1000.png",
+  "emblem_top": 250,
+  "emblem_w": 180,
+  "kicker": "MW4 · THE COMPLETE GUIDE",
+  "big": "MW4",
+  "big_max": 520,
+  "small": "EVERY UNLOCK",
+  "small_max": 700,
+  "sub": "PRESTIGE · CAMOS · STREAKS · PERKS · OPERATORS",
+  "swipe": "SWIPE · 14 PAGES ›",
+  "swipe_top": 1262,
+  "emblem_right": 390
+ },
+ "slides": [
+  {
+   "sec": "PRESTIGE 1–10",
+   "title": "PRESTIGE EMBLEMS",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_emb_prestige1.png",
+       "name": "PRESTIGE 1",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige2.png",
+       "name": "PRESTIGE 2",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige3.png",
+       "name": "PRESTIGE 3",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige4.png",
+       "name": "PRESTIGE 4",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige5.png",
+       "name": "PRESTIGE 5",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige6.png",
+       "name": "PRESTIGE 6",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige7.png",
+       "name": "PRESTIGE 7",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige8.png",
+       "name": "PRESTIGE 8",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige9.png",
+       "name": "PRESTIGE 9",
+       "sub": "LEVEL 20"
+      },
+      {
+       "img": "cx_emb_prestige10.png",
+       "name": "PRESTIGE 10",
+       "sub": "LEVEL 20"
+      }
+     ],
+     "cols": 5,
+     "h": 150,
+     "fit": "ct nl",
+     "center": 1,
+     "nm": 26,
+     "sb": 18,
+     "gap": 14
+    },
+    {
+     "rules": [
+      [
+       "CLASSIC",
+       "Resets your unlocks. You get +20% XP, a Permanent Unlock Token and bonus cosmetics."
+      ],
+      [
+       "REGULAR",
+       "Keeps all your unlocks and Create-a-Class. No XP boost."
+      ]
+     ]
+    },
+    {
+     "foot": "EVERY PRESTIGE EMBLEM UNLOCKS AT LEVEL 20 OF THAT PRESTIGE"
+    }
+   ]
+  },
+  {
+   "sec": "PRESTIGE REWARDS",
+   "title": "PRESTIGE SKINS",
+   "blocks": [
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_isofnorth_sandstorm.png",
+       "name": "SANDSTORM",
+       "sub": "PRESTIGE 1 · INSTANT"
+      },
+      {
+       "img": "cx_skin_sas_watchtower.png",
+       "name": "WATCHTOWER",
+       "sub": "PRESTIGE 3 · LV 50"
+      },
+      {
+       "img": "cx_skin_isofnorth_razorone.png",
+       "name": "RAZOR ONE",
+       "sub": "PRESTIGE 5 · LV 50"
+      },
+      {
+       "img": "cx_skin_reece_sable.png",
+       "name": "SABLE",
+       "sub": "PRESTIGE 9 · LV 50"
+      }
+     ],
+     "h": 500,
+     "overlap": -36
+    },
+    {
+     "rules": [
+      [
+       "CLASSIC",
+       "Gives a bonus version (mostly Prime) of each Level 50 reward."
+      ],
+      [
+       "MORE",
+       "Blueprints: Mosin-Nagant, PPSh-41, Finn, Axion, M4, Sang 9mm. Prestige 7: Warfighter skin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "PRESTIGE MASTER · LEVEL 56–1000",
+   "title": "PRESTIGE MASTER",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_emb_prestigemaster56.png",
+       "name": "MASTER 56",
+       "sub": "EMBLEM · <em>LEVEL 65</em>"
+      },
+      {
+       "img": "cx_emb_prestigemaster1000.png",
+       "name": "MASTER 1000",
+       "sub": "EMBLEM · <em>LEVEL 1000</em>"
+      },
+      {
+       "img": "cx_camo_prestigemaster.jpg",
+       "name": "MASTER CAMO",
+       "sub": "CAMO · <em>LEVEL 1000</em>",
+       "fit": "vi"
+      }
+     ],
+     "cols": 3,
+     "h": 190,
+     "fit": "ct nl",
+     "center": 1,
+     "nm": 30
+    },
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_park_paragon.png",
+       "name": "PARAGON · PARK",
+       "sub": "ENTER PRESTIGE MASTER"
+      },
+      {
+       "img": "cx_skin_jukwon_default.png",
+       "name": "JU KWON",
+       "sub": "LEVEL 1000 · PRESTIGE LEGEND"
+      }
+     ],
+     "h": 380,
+     "overlap": -120
+    },
+    {
+     "foot": "+ LEGACY PRESTIGE ICONS EVERY 100 LEVELS"
+    },
+    {
+     "rules": [
+      [
+       "LEVEL COLOURS",
+       "A new colour every 25 levels. All 38 on the next page."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "PRESTIGE MASTER LEVEL COLOURS",
+   "title": "ALL 38 COLOURS",
+   "gap": 16,
+   "blocks": [
+    {
+     "swatches": [
+      [
+       "ORANGE",
+       "#ff7a1a",
+       "LV 56"
+      ],
+      [
+       "NAVY",
+       "#1d2f6b",
+       "LV 100"
+      ],
+      [
+       "FOREST",
+       "#1f5a2e",
+       "LV 125"
+      ],
+      [
+       "BRICK",
+       "#9c3b25",
+       "LV 150"
+      ],
+      [
+       "GREY",
+       "#7a7a7a",
+       "LV 175"
+      ],
+      [
+       "BROWN",
+       "#6b4423",
+       "LV 200"
+      ],
+      [
+       "RED",
+       "#d42424",
+       "LV 225"
+      ],
+      [
+       "GREEN",
+       "#2fae4a",
+       "LV 250"
+      ],
+      [
+       "RUBY",
+       "#9b1035",
+       "LV 275"
+      ],
+      [
+       "WINDSWEPT",
+       "linear-gradient(135deg,#8fb3c9,#e8eef2)",
+       "LV 300"
+      ],
+      [
+       "BLUE",
+       "#2563eb",
+       "LV 325"
+      ],
+      [
+       "YELLOW",
+       "#f2cf1d",
+       "LV 350"
+      ],
+      [
+       "RELAXED",
+       "linear-gradient(135deg,#7fb8a4,#c9a7d6)",
+       "LV 375"
+      ],
+      [
+       "TEAL",
+       "#14837f",
+       "LV 400"
+      ],
+      [
+       "PURPLE",
+       "#7b3fc4",
+       "LV 425"
+      ],
+      [
+       "FRESH",
+       "linear-gradient(135deg,#7be0a0,#4fc3f7)",
+       "LV 450"
+      ],
+      [
+       "PASTEL",
+       "linear-gradient(135deg,#f7b6d2,#b7d8f7)",
+       "LV 475"
+      ],
+      [
+       "HOLOGRAM",
+       "linear-gradient(135deg,#7df9ff,#c77dff,#ff9ff3)",
+       "LV 500"
+      ],
+      [
+       "SLICK",
+       "linear-gradient(135deg,#2b2b2b,#9aa0a6)",
+       "LV 525"
+      ],
+      [
+       "HOLLY",
+       "linear-gradient(135deg,#1f7a3a,#c62828)",
+       "LV 550"
+      ],
+      [
+       "NATURAL",
+       "linear-gradient(135deg,#8a6d3b,#6b8e23)",
+       "LV 575"
+      ],
+      [
+       "OCEAN",
+       "linear-gradient(135deg,#0b4f8a,#22b8cf)",
+       "LV 600"
+      ],
+      [
+       "LIME",
+       "#8bd32a",
+       "LV 625"
+      ],
+      [
+       "SYNTHWAVE",
+       "linear-gradient(135deg,#ff2bd6,#5b2bff)",
+       "LV 650"
+      ],
+      [
+       "HAZE",
+       "linear-gradient(135deg,#b39ddb,#ffcc80)",
+       "LV 675"
+      ],
+      [
+       "FIRE AND ICE",
+       "linear-gradient(135deg,#ff4d1a,#3ec5ff)",
+       "LV 700"
+      ],
+      [
+       "CYAN",
+       "#1ec8e6",
+       "LV 725"
+      ],
+      [
+       "LEMON AND LIME",
+       "linear-gradient(135deg,#ffe600,#7ed321)",
+       "LV 750"
+      ],
+      [
+       "CANDY CANE",
+       "repeating-linear-gradient(135deg,#d62828 0 14px,#f5f5f5 14px 28px)",
+       "LV 775"
+      ],
+      [
+       "BUMBLEBEE",
+       "repeating-linear-gradient(135deg,#f5c400 0 14px,#151515 14px 28px)",
+       "LV 800"
+      ],
+      [
+       "PINK",
+       "#ff5fa2",
+       "LV 825"
+      ],
+      [
+       "MAINFRAME",
+       "linear-gradient(135deg,#0a3d1a,#2bff6a)",
+       "LV 850"
+      ],
+      [
+       "PATRIOTIC",
+       "linear-gradient(135deg,#b22234,#f5f5f5,#3c3b6e)",
+       "LV 875"
+      ],
+      [
+       "INFERNO",
+       "linear-gradient(135deg,#7a0a00,#ff6a00,#ffd000)",
+       "LV 900"
+      ],
+      [
+       "BANANA",
+       "#ffe066",
+       "LV 925"
+      ],
+      [
+       "NOIR",
+       "#141414",
+       "LV 950"
+      ],
+      [
+       "RAINBOW",
+       "linear-gradient(90deg,#ff3b3b,#ffb000,#ffe600,#3ddc84,#3b82f6,#a855f7)",
+       "LV 975"
+      ],
+      [
+       "WAVEFORM",
+       "linear-gradient(135deg,#00e5ff,#7c4dff,#ff4081)",
+       "LV 1000"
+      ]
+     ]
+    },
+    {
+     "foot": "SWATCHES = COLOUR NAMES · IN-GAME SHADES MAY DIFFER"
+    }
+   ]
+  },
+  {
+   "sec": "WEAPON CAMOS · STEP BY STEP",
+   "title": "THE CAMO GRIND",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_camo_militarycamo1.jpg",
+       "badge": "01",
+       "name": "MILITARY 1–8",
+       "sub": "Level up the weapon"
+      },
+      {
+       "img": "cx_camo_gold.jpg",
+       "badge": "02",
+       "name": "GOLD",
+       "sub": "15 kills in one MP match"
+      },
+      {
+       "img": "cx_camo_platinum.jpg",
+       "badge": "03",
+       "name": "PLATINUM",
+       "sub": "Gold on the whole class + class challenge"
+      },
+      {
+       "img": "cx_camo_harmonicbreak.jpg",
+       "badge": "04",
+       "name": "HARMONIC BREAK",
+       "sub": "Platinum on all 33 weapons"
+      },
+      {
+       "img": "cx_camo_divergence.jpg",
+       "badge": "05",
+       "name": "DIVERGENCE",
+       "sub": "33 Harmonic Break challenges"
+      },
+      {
+       "img": "cx_camo_mercurialdrift.jpg",
+       "badge": "06",
+       "name": "MASTERY",
+       "sub": "3 camos each in MP, DMZ, WZ"
+      }
+     ],
+     "cols": 3,
+     "h": 190,
+     "nm": 30,
+     "sb": 20
+    },
+    {
+     "rules": [
+      [
+       "SPECIAL",
+       "3 challenge camos per weapon come before Gold."
+      ],
+      [
+       "DMZ",
+       "Gold also unlocks with 100 kills in one DMZ match."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "MASTERY CAMOS",
+   "title": "MASTERY CAMOS",
+   "gap": 14,
+   "blocks": [
+    {
+     "head": "MULTIPLAYER",
+     "tiles": [
+      {
+       "img": "cx_camo_mercurialdrift.jpg",
+       "name": "MERCURIAL DRIFT",
+       "sub": "10 kills in a match ×250"
+      },
+      {
+       "img": "cx_camo_polyatomicreforged.jpg",
+       "name": "POLYATOMIC REFORGED",
+       "sub": "3 kills, no damage ×300"
+      },
+      {
+       "img": "cx_camo_orionreforged.jpg",
+       "name": "ORION REFORGED",
+       "sub": "5 kills, no death ×500"
+      }
+     ],
+     "cols": 3,
+     "h": 150,
+     "nm": 26,
+     "sb": 18
+    },
+    {
+     "head": "DMZ",
+     "tiles": [
+      {
+       "img": "cx_camo_chiral.jpg",
+       "name": "CHIRAL",
+       "sub": "2,500 Tier 3+ kills"
+      },
+      {
+       "img": "cx_camo_rippletide.jpg",
+       "name": "RIPPLE TIDE",
+       "sub": "Exfil 2 LT tags ×50"
+      },
+      {
+       "img": "cx_camo_helio.jpg",
+       "name": "HELIO",
+       "sub": "25,000 Legendary kills"
+      }
+     ],
+     "cols": 3,
+     "h": 150,
+     "nm": 26,
+     "sb": 18
+    },
+    {
+     "head": "WARZONE",
+     "tiles": [
+      {
+       "img": "cx_camo_parallax.jpg",
+       "name": "PARALLAX",
+       "sub": "Mastery 1"
+      },
+      {
+       "img": "cx_camo_damascusreforged.jpg",
+       "name": "DAMASCUS REFORGED",
+       "sub": "Mastery 2"
+      },
+      {
+       "img": "cx_camo_empryos.jpg",
+       "name": "EMPYROS",
+       "sub": "Mastery 3"
+      }
+     ],
+     "cols": 3,
+     "h": 150,
+     "nm": 26,
+     "sb": 18
+    }
+   ]
+  },
+  {
+   "sec": "WEAPON PRESTIGE",
+   "title": "PYROCLAST CAMOS",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_camo_pyroclast.jpg",
+       "name": "PYROCLAST",
+       "sub": "Weapon Prestige 1 · <em>Level 1</em>"
+      },
+      {
+       "img": "cx_camo_pyroclastterminus.jpg",
+       "name": "PYROCLAST TERMINUS",
+       "sub": "Max level in <em>Weapon Prestige 1</em>"
+      },
+      {
+       "img": "cx_camo_pyroclastscatter.jpg",
+       "name": "PYROCLAST SCATTER",
+       "sub": "Weapon Prestige Master · <em>Level 150</em>"
+      },
+      {
+       "img": "cx_camo_pyroclastcascade.jpg",
+       "name": "PYROCLAST CASCADE",
+       "sub": "Weapon Prestige Master · <em>Level 250</em>"
+      }
+     ],
+     "cols": 2,
+     "h": 240,
+     "nm": 32,
+     "sb": 20
+    },
+    {
+     "rules": [
+      [
+       "RESET",
+       "Weapon level goes back to 1. Apex and blueprint attachments stay."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "KILLSTREAKS · 4–6 KILLS",
+   "title": "CHEAP STREAKS",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_ksb_bombglider.jpg",
+       "badge": "4",
+       "unit": "KILLS",
+       "name": "BOMB GLIDER",
+       "sub": "Unlock <em>Level 6</em>"
+      },
+      {
+       "img": "cx_ksb_carepackage.jpg",
+       "badge": "4",
+       "unit": "KILLS",
+       "name": "CARE PACKAGE",
+       "sub": "Unlock <em>Level 9</em>"
+      },
+      {
+       "img": "cx_ksb_impactwarhead.jpg",
+       "badge": "4",
+       "unit": "KILLS",
+       "name": "IMPACT WARHEAD",
+       "sub": "Unlock <em>Level 12</em>"
+      },
+      {
+       "img": "cx_ksb_uav.jpg",
+       "badge": "5",
+       "unit": "KILLS",
+       "name": "UAV",
+       "sub": "Unlock <em>Level 4</em>"
+      },
+      {
+       "img": "cx_ksb_artillerybeacon.jpg",
+       "badge": "6",
+       "unit": "KILLS",
+       "name": "ARTILLERY BEACON",
+       "sub": "Unlock <em>Level 4</em>"
+      },
+      {
+       "img": "cx_ksb_crossfire.jpg",
+       "badge": "6",
+       "unit": "KILLS",
+       "name": "CROSSFIRE",
+       "sub": "Unlock <em>Level 20</em>"
+      },
+      {
+       "img": "cx_ksb_combatdrone.jpg",
+       "badge": "6",
+       "unit": "KILLS",
+       "name": "COMBAT DRONE",
+       "sub": "Unlock <em>Level 26</em>"
+      },
+      {
+       "img": "cx_ksb_counteruav.jpg",
+       "badge": "6",
+       "unit": "KILLS",
+       "name": "COUNTER UAV",
+       "sub": "Unlock <em>Level 31</em>"
+      }
+     ],
+     "cols": 4,
+     "h": 150,
+     "nm": 27,
+     "sb": 18,
+     "bd": 26
+    },
+    {
+     "rules": [
+      [
+       "HARDLINE",
+       "Every streak costs 1 kill less. UAV drops to 4."
+      ],
+      [
+       "OBJECTIVES",
+       "Objective play also fills your streak meter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "KILLSTREAKS · 8–12 KILLS",
+   "title": "BIG STREAKS",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_ksb_wheelson.jpg",
+       "badge": "8",
+       "unit": "KILLS",
+       "name": "WHEELSON",
+       "sub": "Unlock <em>Level 16</em>"
+      },
+      {
+       "img": "cx_ksb_missilesalvo.jpg",
+       "badge": "8",
+       "unit": "KILLS",
+       "name": "MISSILE SALVO",
+       "sub": "Unlock <em>Level 24</em>"
+      },
+      {
+       "img": "cx_ksb_railgunsentry.jpg",
+       "badge": "8",
+       "unit": "KILLS",
+       "name": "RAILGUN SENTRY",
+       "sub": "Unlock <em>Level 38</em>"
+      },
+      {
+       "img": "cx_ksb_attackhelicopter.jpg",
+       "badge": "10",
+       "unit": "KILLS",
+       "name": "ATTACK HELI",
+       "sub": "Unlock <em>Level 4</em>"
+      },
+      {
+       "img": "cx_ksb_deathstalker.jpg",
+       "badge": "10",
+       "unit": "KILLS",
+       "name": "DEATHSTALKER",
+       "sub": "Unlock <em>Level 35</em>"
+      },
+      {
+       "img": "cx_ksb_advanceduav.jpg",
+       "badge": "10",
+       "unit": "KILLS",
+       "name": "ADVANCED UAV",
+       "sub": "Unlock <em>Level 40</em>"
+      },
+      {
+       "img": "cx_ksb_argonaut.jpg",
+       "badge": "10",
+       "unit": "KILLS",
+       "name": "ARGONAUT",
+       "sub": "Unlock <em>Level 45</em>"
+      },
+      {
+       "img": "cx_ksb_gunship.jpg",
+       "badge": "12",
+       "unit": "KILLS",
+       "name": "GUNSHIP",
+       "sub": "Unlock <em>Level 51</em>"
+      },
+      {
+       "img": "cx_ksb_airlockdown.jpg",
+       "badge": "12",
+       "unit": "KILLS",
+       "name": "AIR LOCKDOWN",
+       "sub": "Unlock <em>Level 55</em>"
+      }
+     ],
+     "cols": 3,
+     "h": 140,
+     "nm": 28,
+     "sb": 18,
+     "bd": 26,
+     "gap": 14
+    },
+    {
+     "rules": [
+      [
+       "NUKE",
+       "30 kills in a row without dying. Hidden streak."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "PERKS · TIER 1",
+   "title": "PERK 1",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_pkb_quickfix.jpg",
+       "name": "QUICK FIX",
+       "sub": "<em>LV 4</em> · Kills and objectives start health regen."
+      },
+      {
+       "img": "cx_pkb_overkill.jpg",
+       "name": "OVERKILL",
+       "sub": "<em>LV 4</em> · Carry two primary weapons."
+      },
+      {
+       "img": "cx_pkb_highalert.jpg",
+       "name": "HIGH ALERT",
+       "sub": "<em>LV 8</em> · Vision pulses when an enemy spots you."
+      },
+      {
+       "img": "cx_pkb_ghost.jpg",
+       "name": "GHOST",
+       "sub": "<em>LV 24</em> · Hidden from UAVs, radars and heartbeat sensors."
+      },
+      {
+       "img": "cx_pkb_resupply.jpg",
+       "name": "RESUPPLY",
+       "sub": "<em>LV 31</em> · Equipment recharges, +1 max capacity."
+      },
+      {
+       "img": "cx_pkb_killchain.jpg",
+       "name": "KILL CHAIN",
+       "sub": "<em>LV 48</em> · Streak kills give half streak points."
+      }
+     ],
+     "cols": 3,
+     "h": 300,
+     "nm": 32,
+     "sb": 19
+    }
+   ]
+  },
+  {
+   "sec": "PERKS · TIER 2",
+   "title": "PERK 2",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_pkb_hardline.jpg",
+       "name": "HARDLINE",
+       "sub": "<em>LV 4</em> · Killstreaks cost 1 kill less."
+      },
+      {
+       "img": "cx_pkb_bloodrush.jpg",
+       "name": "BLOOD RUSH",
+       "sub": "<em>LV 4</em> · Tactical Sprint. Kills refill stamina."
+      },
+      {
+       "img": "cx_pkb_bombsquad.jpg",
+       "name": "BOMB SQUAD",
+       "sub": "<em>LV 16</em> · Less explosive damage. No knockdown."
+      },
+      {
+       "img": "cx_pkb_fasthands.jpg",
+       "name": "FAST HANDS",
+       "sub": "<em>LV 20</em> · Faster reload, equipment and swaps."
+      },
+      {
+       "img": "cx_pkb_ninja.jpg",
+       "name": "NINJA",
+       "sub": "<em>LV 30</em> · Much quieter footsteps."
+      },
+      {
+       "img": "cx_pkb_birdseye.jpg",
+       "name": "BIRDSEYE",
+       "sub": "<em>LV 40</em> · Zoomed-out minimap. UAV pings show direction."
+      }
+     ],
+     "cols": 3,
+     "h": 300,
+     "nm": 32,
+     "sb": 19
+    }
+   ]
+  },
+  {
+   "sec": "PERKS · TIER 3",
+   "title": "PERK 3",
+   "blocks": [
+    {
+     "tiles": [
+      {
+       "img": "cx_pkb_lethalreach.jpg",
+       "name": "LETHAL REACH",
+       "sub": "<em>LV 4</em> · Throw equipment farther. Auto melee attack."
+      },
+      {
+       "img": "cx_pkb_combatgrid.jpg",
+       "name": "COMBAT GRID",
+       "sub": "<em>LV 4</em> · See enemy gear and streaks through walls."
+      },
+      {
+       "img": "cx_pkb_battlehardened.jpg",
+       "name": "BATTLE HARDENED",
+       "sub": "<em>LV 12</em> · Less effect from enemy tacticals."
+      },
+      {
+       "img": "cx_pkb_scavenger.jpg",
+       "name": "SCAVENGER",
+       "sub": "<em>LV 28</em> · Enemies drop ammo caches."
+      },
+      {
+       "img": "cx_pkb_tracker.jpg",
+       "name": "TRACKER",
+       "sub": "<em>LV 32</em> · See enemy footprints and death markers."
+      },
+      {
+       "img": "cx_pkb_coldblooded.jpg",
+       "name": "COLD-BLOODED",
+       "sub": "<em>LV 36</em> · Hidden from AI targeting and thermals."
+      }
+     ],
+     "cols": 3,
+     "h": 300,
+     "nm": 32,
+     "sb": 19
+    }
+   ]
+  },
+  {
+   "sec": "OPERATORS · CAMPAIGN UNLOCKS",
+   "title": "FREE OPERATORS",
+   "top": 360,
+   "gap": 10,
+   "blocks": [
+    {
+     "head": "BEAT THESE MISSIONS"
+    },
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_cho_default.png",
+       "name": "CHO",
+       "sub": "MAYHEM"
+      },
+      {
+       "img": "cx_skin_dallas_default.png",
+       "name": "DALLAS",
+       "sub": "HIRED GUN"
+      },
+      {
+       "img": "cx_skin_luca_default.png",
+       "name": "LUCA",
+       "sub": "TRAFFIC"
+      },
+      {
+       "img": "cx_skin_ohji_default.png",
+       "name": "OH-JI",
+       "sub": "ASSASSINS"
+      }
+     ],
+     "h": 360,
+     "overlap": -70
+    },
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_kal_default.png",
+       "name": "KAL",
+       "sub": "DEFECTION"
+      },
+      {
+       "img": "cx_skin_dunn_default.png",
+       "name": "DUNN",
+       "sub": "COUNTER ATTACK"
+      },
+      {
+       "img": "cx_skin_west_default.png",
+       "name": "WEST",
+       "sub": "LOSING GROUND"
+      },
+      {
+       "img": "cx_skin_park_default.png",
+       "name": "PARK",
+       "sub": "DECAPITATION"
+      }
+     ],
+     "h": 360,
+     "overlap": -70
+    }
+   ]
+  },
+  {
+   "sec": "OPERATORS · DMZ + MULTIPLAYER",
+   "title": "EARN THEM",
+   "top": 360,
+   "gap": 10,
+   "blocks": [
+    {
+     "head": "DMZ PLAYER LEVEL"
+    },
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_reece_default.png",
+       "name": "REECE",
+       "sub": "LEVEL 4"
+      },
+      {
+       "img": "cx_skin_coffey_default.png",
+       "name": "COFFEY",
+       "sub": "LEVEL 9"
+      },
+      {
+       "img": "cx_skin_simone_default.png",
+       "name": "SIMONE",
+       "sub": "LEVEL 15"
+      },
+      {
+       "img": "cx_skin_hector_default.png",
+       "name": "HECTOR",
+       "sub": "LEVEL 19"
+      }
+     ],
+     "h": 330,
+     "overlap": -80
+    },
+    {
+     "head": "MULTIPLAYER CHALLENGE"
+    },
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_blackwell_default.png",
+       "name": "BLACKWELL",
+       "sub": "10× 3 KILLS, NO DEATH"
+      },
+      {
+       "img": "cx_skin_jae_default.png",
+       "name": "JAE",
+       "sub": "50 HIPFIRE"
+      },
+      {
+       "img": "cx_skin_velikan_default.png",
+       "name": "VELIKAN",
+       "sub": "15 DOUBLES"
+      },
+      {
+       "img": "cx_skin_valen_default.png",
+       "name": "VALEN",
+       "sub": "20 LONGSHOTS"
+      },
+      {
+       "img": "cx_skin_zimo_default.png",
+       "name": "ZIMO",
+       "sub": "50 HEADSHOTS"
+      }
+     ],
+     "h": 330,
+     "overlap": -34
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "white": "WHAT ARE YOU",
+  "gold": "GRINDING?",
+  "sub": "PRESTIGE, CAMOS OR OPERATORS? COMMENT",
+  "save_kicker": "YOUR MW4 UNLOCK CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 + WARZONE GUIDES",
+  "cutout": {
+   "img": "cut_cx_jukwon.png",
+   "right": 30,
+   "top": 1040,
+   "w": 330,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "Every MW4 unlock in one post 🔥 All 10 Prestige icons, Prestige skins, Prestige Master rewards and all 38 level colours, the full camo grind incl. Mastery and Pyroclast camos, all 17 killstreaks + Nuke, all 18 perks and how to unlock the free operators. Save this & send it to your squad! What are you grinding right now? 👇\n#mw4 #modernwarfare4 #callofduty #mw4prestige #prestigemaster #mw4camos #camogrind #mw4operators #killstreaks #codtips #warzone #gaming",
+ "first_comment": "Prestige, camos or operators: what are you grinding? 👇",
+ "tiktok_title": "MW4: every unlock in one post",
+ "source": "Tier 1: callofduty.com 'Ready for Launch: Progression and Prestige' (19.10.2026): Prestige 1 instant Sandstorm (Army SF Airborne), P3 Watchtower/Prime (SAS), P5 Razor One/Prime (Army SF Airborne), P9 Sable/Prime (Reece), blueprints P1 Mosin-Nagant, P2 PPSh-41, P4 Finn, P6 Axion, P8 M4, P10 Sang 9mm; Prestige Master instant Paragon (Park) + Orange, Lv65 Prestige Master 56 emblem, legacy icons every 100 levels, level colours every 25 levels; camo grind (8 Military, 3 Special, Gold 15 kills MP/100 DMZ, Platinum, Harmonic Break 33 weapons, Divergence 33 Harmonic Break), MP/DMZ mastery camos + challenges, WZ mastery names, Pyroclast weapon prestige camos (Scatter PM150, Cascade PM250). support.activision.com Prestige article: Level 20 of each Prestige unlocks the Prestige Emblem; Prestige Legend at 1000 incl. Ju Kwon + Prestige Master Camo. callofduty.com 'Ready for Launch: Operators, Weapons, Equipment, Create-a-Class' (19.10.2026): 33 operators + unlock criteria, 17 killstreaks kill cost + unlock level, all 18 perks with descriptions + unlock levels. MW4 launch patch notes (21.10.2026): UAV 5 kills, 4 with Hardline; Smartstreaks. Tier 2: Dexerto MW4 Prestige wiki (full level colour list 56-975 + 1000 Waveform), fandomwire (Candy Cane at 775), Call of Duty Wiki (Tactical Nuke 30 kills hidden; Classic +20% XP + Permanent Unlock Token per overgear/dexerto). Images: Call of Duty Wiki file mirror (official in-game emblem, camo, operator skin, killstreak and perk menu art), CC BY-SA wiki pages, assets (c) Activision.",
+ "notes": "DESIGN EXAMPLE for the user (04.12.2026: 'mache mir ein Beispiel mit maximaler Ausreizung'), not scheduled. Level colour swatches are name guides (no official colour images exist)."
+}
