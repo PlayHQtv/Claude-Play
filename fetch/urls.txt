@@ -1,2 +1,3 @@
-fetch/files/api/isosearch.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&gsrsearch=ISO%20MW4&prop=imageinfo&iiprop=url|size
-fetch/files/api/isocat.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=categorymembers&gcmlimit=100&gcmtype=file&prop=imageinfo&iiprop=url|size&gcmtitle=Category:ISO_Nightshade_images
+fetch/files/iso/ISO_Nightshade_Gunsmith_MW4.png https://static.wikia.nocookie.net/callofduty/images/2/2a/ISO_Nightshade_Gunsmith_MW4.png/revision/latest?cb=20260824022640
+fetch/files/iso/ISO_Nightshade_Promo_MW4.jpg https://static.wikia.nocookie.net/callofduty/images/b/b2/ISO_Nightshade_Promo_MW4.jpg/revision/latest?cb=20260529183544
+fetch/files/iso/ISO_Trace_Gunsmith_MW4.png https://static.wikia.nocookie.net/callofduty/images/1/1a/ISO_Trace_Gunsmith_MW4.png/revision/latest?cb=20261108040419
