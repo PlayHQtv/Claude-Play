@@ -1,0 +1,170 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "MP + WARZONE",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "mw4 iso",
+  "iso nightshade nerf",
+  "iso nightshade warzone nerf",
+  "iso nightshade after reloaded"
+ ],
+ "overlap_ok": {
+  "2026-11-10-best-iso-nightshade-build-mw4": "pre-patch MP builds (10.11.); this post covers the Dec 2 Warzone nerf, the Nov 13/19 MP buffs and updated post-Reloaded builds incl. the ISO Trace Apex (search 'mw4 iso' 253K, +1000 %)",
+  "2026-11-20-best-iso-nightshade-build-mw4-warzone": "pre-nerf Warzone build (20.11.); this post is about the Dec 2 nerf and the current post-nerf Warzone build"
+ },
+ "cover": {
+  "bleed": "iso_promo.jpg",
+  "bleed_top": 620,
+  "kicker": "WARZONE NERF · DEC 2",
+  "big": "ISO",
+  "small": "NIGHTSHADE",
+  "stamp": "NERF + NEW BUILDS",
+  "swipe": "SWIPE FOR ALL OF IT ›"
+ },
+ "slides": [
+  {
+   "sec": "WARZONE · DEC 2 PATCH",
+   "title": "ISO NERFED",
+   "nerfs": [
+    {
+     "name": "ISO Nightshade",
+     "stat": "Max Damage",
+     "from_to": "34 → 32",
+     "old": 34,
+     "new": 32,
+     "delta": "-6%",
+     "unit": ""
+    },
+    {
+     "name": "ISO Nightshade",
+     "stat": "Max Damage Range",
+     "from_to": "14 m → 12.52 m",
+     "old": 14,
+     "new": 12.52,
+     "delta": "-11%",
+     "unit": ""
+    },
+    {
+     "name": "ISO Nightshade",
+     "stat": "Mid Damage Range 1",
+     "from_to": "24 m → 21.01 m",
+     "old": 24,
+     "new": 21.01,
+     "delta": "-12%",
+     "unit": ""
+    },
+    {
+     "name": "ISO Nightshade",
+     "stat": "ADS Time",
+     "from_to": "175 ms → 185 ms",
+     "old": 175,
+     "new": 185,
+     "delta": "+10 MS",
+     "unit": ""
+    }
+   ],
+   "rules": [
+    [
+     "TTK 10–40 M",
+     "755 ms → 792 ms on the base weapon."
+    ],
+    [
+     "STALKER CLASS",
+     "The default Stalker loadout now uses the VEL 46 instead of the ISO."
+    ]
+   ]
+  },
+  {
+   "sec": "MULTIPLAYER · NOV 13 + NOV 19",
+   "title": "MP BUFFED",
+   "buffs": [
+    {
+     "name": "ISO Nightshade",
+     "stat": "Max Damage Range",
+     "from_to": "11.68 m → 13.97 m",
+     "old": 11.68,
+     "new": 13.97,
+     "delta": "+20%",
+     "unit": ""
+    },
+    {
+     "name": "ISO Nightshade",
+     "stat": "Mid Damage Range 1",
+     "from_to": "20.45 m → 22.99 m",
+     "old": 20.45,
+     "new": 22.99,
+     "delta": "+12%",
+     "unit": ""
+    },
+    {
+     "name": "ISO Nightshade",
+     "stat": "Min Damage",
+     "from_to": "14 → 16",
+     "old": 14,
+     "new": 16,
+     "delta": "+14%",
+     "unit": ""
+    }
+   ],
+   "rules": [
+    [
+     "WARZONE ONLY",
+     "The Dec 2 nerf came from the Warzone patch notes, multiplayer was not nerfed."
+    ],
+    [
+     "MP TIER",
+     "A tier, the #2 SMG behind the VEL 46."
+    ]
+   ]
+  },
+  {
+   "sec": "MP OR WARZONE",
+   "title": "STILL WORTH IT?",
+   "rules": [
+    [
+     "MULTIPLAYER",
+     "A tier, 3.8% pick rate: still a top SMG"
+    ],
+    [
+     "WARZONE",
+     "Contenders tier after the nerf"
+    ],
+    [
+     "ISO TRACE",
+     "Apex optic at level 64: +190% zoom"
+    ]
+   ],
+   "hero": "iso_trace_gs.jpg",
+   "hero_max": 430
+  }
+ ],
+ "cta": {
+  "white": "MP OR",
+  "gold": "WARZONE?",
+  "sub": "WHERE DO YOU RUN THE ISO?",
+  "save_kicker": "YOUR ISO NIGHTSHADE CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 + WARZONE META",
+  "cutout": {
+   "img": "cut_cx_valeria.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "ISO Nightshade MW4 🔥 The ISO Nightshade got nerfed in Warzone Season 1 Reloaded (Dec 2): max damage 34 → 32, max damage range 14 m → 12.52 m and slower ADS (175 → 185 ms). In multiplayer it was buffed in November and is still an A tier SMG. Plus the best MP build with the ISO Trace Apex and the best Warzone build after the nerf. MP or Warzone? Comment below 👇 Save this & send it to your squad!\n#mw4 #isonightshade #mw4loadout #warzoneloadout #warzone",
+ "first_comment": "Do you still run the ISO Nightshade after the nerf? 👇",
+ "tiktok_title": "ISO Nightshade MW4: Warzone nerf + best builds",
+ "source": "Tier 1: Warzone Season 1 Reloaded patch notes (Raven, callofduty.com, 02.12.2026): ISO Nightshade Max Damage 34→32 (6%↓), Max Damage Range 14 m→12.52 m (11%↓), Mid Damage 1 30→29, Mid Damage Range 1 24 m→21.01 m (12%↓), Min 23 unchanged, ADS 175→185 ms; Default Loadouts: Stalker replaced the ISO Nightshade with the Vel 46. MW4 Season 1 patch notes (Infinity Ward): Nov 13 Max Damage Range 11.68→12.45 m, Mid Damage Range 1 20.45→22.99 m, Mid Damage 2 removed, Min Damage 14→16; Nov 19 Max Damage Range 12.45→13.97 m (2ndshift/wzstats citing the official Nov 19 notes). Tier 2: codmunity.gg/patch-notes/warzone/2026-12-02/stats (base TTK 10-40 m 755→792 ms); codmunity.gg/mw4 (03.12.: ISO Nightshade A Meta, best SMG VEL 46 > ISO Nightshade > WZ.55 Striga, MP pick 3.8%); codmunity ISO page (WZ: Contenders, pick 2.9%; MP Versatile build Lv 64 with FSS Tac90 Grip + ISO Trace Apex (+190% zoom, integrated optic, Lv 64), TTK 260/360/453 ms, EaseScore 8.2; best WZ build Close Range: ZLR Mag-Z 9\" barrel, 40 Round Mag, Demo STP-1, EXP G2-44 Stock, 9mm Parabellum High Velocity); warzoneloadout.games/mw4/iso-nightshade (MP Versatile: XRK Herder 40, Demo Kilo90 Stock, FSS Tac90 Grip, 40 Round Mag, ZLR Veloci Gen.2, ISO Trace).",
+ "notes": "Sat 05.12. 18:00. User 04.12. 12:09 picked topic '1' (mw4 iso, 253K +1000 %). Build slides rendered with build_render (data/2026-12-05-iso-nightshade-nerf-mw4.buildslides.json) and inserted after slide 3."
+}
