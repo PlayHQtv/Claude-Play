@@ -19,7 +19,7 @@ Always answer the user in German. The user wants to do as little as possible him
 - **Carousels only.** User 07.11.: "Wir bleiben erstmal bei Karussell Content".
   - No clip videos, no OpusClip (clips flopped: Final Exfil 46 views, 8.4 s average watch).
   - The "3 Ways DMZ" video stays a draft in Metricool. The CS2 autopilot stays paused.
-- Max 2 posts/day at **12:00 + 18:00 Europe/Berlin**.
+- Max 2 posts/day at **10:00 + 18:00 Europe/Berlin** (since 04.12.2026, slot test result; older lines that say 12:00 are outdated).
 - Each post: exactly 5 hashtags, `autoAddMusic: true`, firstCommentText = question.
 - **SEO** (user 08.11.):
   - The search term goes in caption line 1, in the TikTok title and on the cover.
@@ -111,7 +111,7 @@ Any ERROR blocks the upload. Warnings get a visual check. QA caught a real cut "
 
 ## AUTONOMY (user 08.11.)
 User quotes: "Es darf nicht vorkommen, dass du nichts postest" and "Du musst mich nicht immer fragen, wenn alles passt".
-- Never leave a slot empty. 12:00 + 18:00 must always be filled for today, tomorrow and the day after.
+- Never leave a slot empty. 10:00 + 18:00 (since 04.12.2026) must always be filled for today, tomorrow and the day after.
 - Fill order: BIG news first, then MEDIUM news, then rotating evergreen carousels (best <weapon>/<class> build mw4, DMZ tips/maps, S1 rewards/events, settings, Warzone loadouts). No topic repeats within 7 days.
 - Don't ask for permission when the rules are met. Build, verify, schedule, then report with the slide sheets so the user can veto.
 - Ask only when a rule is genuinely unclear or something can't be undone.
@@ -151,7 +151,7 @@ User quotes: "Es darf nicht vorkommen, dass du nichts postest" and "Du musst mic
 8. **Timing (user 30.10.: "Poste nur anhand der Statistik", "Es müssen immer zwischen 5–6 Stunden dazwischen liegen"):** see POSTING TIMES.
 
 ## POSTING TIMES (user 30.10., based on data – re-check weekly)
-- **Standard: 12:00 + 18:00 every day** (6 h gap).
+- **Standard: 10:00 + 18:00 every day** (since 04.12.2026 slot test; before: 12:00 + 18:00).
   - Metricool best-time (Berlin): peaks at 10, 12 and 18 h on all days; weekdays ~1,050–1,470, weekend ~700–850; after 20 h it drops (21 h ~470–640).
   - Our own 47 posts (median views): 18 h 932 (19 posts, most reliable), 12 h 877 (both 5K breakouts), 10 h only 618, 19 h+ 606.
 - Weekends: put the strongest piece at 12:00 (weekend activity 12 h > 18 h).
@@ -523,7 +523,7 @@ firstCommentText stays ONE short question. TikTok title = search term. Spell che
 - MW4 brand palette (guidelines): Gold #FFD000, Gunmetal #2A2A2A, White; never mix gold and green in one composition.
 
 ## SLOT TEST 10:00 (user 25.11.2026: "Ja") – 26.11.–02.12.2026
-- Daily slots during the test: 10:00 + 18:00 (Berlin). From 03.12. the weekly/autopilot run evaluates (see docs/reach-log.md) and sets the midday slot to 10:00 or back to 12:00.
+- Daily slots during the test: 10:00 + 18:00 (Berlin). EVALUATED 04.12.2026 (docs/reach-log.md): 10:00 won (day 1 median 475 vs 374 = +27 %, day 3 median 884 vs 506 = +75 %, For You share day 1 75 % vs 62 %; confounded with SEO v2) -> FROM 04.12.2026 THE DAILY SLOTS ARE 10:00 + 18:00 BERLIN (12:00 no longer used). Re-check in the weekly run.
 - Allowed posting window for autonomous time changes is now 10:00–19:00.
 
 ## LAUNCH DAYS = NEVER MISS (user 26.11.2026: "Unser erster season 1 Post war ja extrem gut. So etwas dürfen wir dann keinesfalls verpassen")
