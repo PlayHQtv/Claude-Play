@@ -13,6 +13,15 @@ Always answer the user in German. The user wants to do as little as possible him
 3. **Winner follow-up:** every run pulls the views of all posts from the last 48 h (Metricool getAnalyticsDataByMetrics TKPO07 + TKPO02; Metricool lags ~1 day). A post with ≥1,500 views in ~24 h (or clearly 2× our recent median) gets a "PART 2" / follow-up carousel on the same topic in the next free slot within 1–2 days (new content that passes the duplicate check; the evergreen post in that slot is moved, not deleted). The report names the 48 h check result.
 4. **GTA 6 tip series:** from launch, GTA 6 tips run as a numbered series "GTA 6 TIP #1, #2, …" (cover kicker + TikTok title "GTA 6 tip #n: …", one tip topic per carousel, the number continues across posts; store it as `series_no` in the data JSON, look up the highest number before choosing the next). The 19.11. 18:00 beginner tips post = #1. Launch-timing posts (18.11. 18:00 release time, 19.11. 00:00 out now) stay outside the numbering.
 
+
+## TOPIC-MATCHED IMAGES = STANDARD FOR EVERY POST (user 04.12.2026: "Speichere die Bildregel für alle Posts damit immer zum passenden Thema das passende Bild aus dem Spiel oder Quellen verwendet wird")
+- Every slide image shows exactly the slide's topic (prestige icon on the prestige slide, killstreak art on the killstreak slide, map/weapon/event art likewise).
+- Sources in order: (1) official in-game assets via the CoD wiki file mirror (emblems, prestige icons, killstreak HUD icons + menu art, perk icons, calling cards, key art, map screens; category pages list file names), (2) official blog / patch notes / press images, (3) own weapon renders + official wallpapers, (4) clean official screenshots without logos.
+- Fetch via the fetch workflow (enc: lines when the URL holds account data), cache privately (bin/cache_push.sh), remove fetch/files from the public repo in the same session.
+- Small icons are composited large on a blurred official background with gold glow, not upscaled as full shots.
+- Generic images only when no topic image exists anywhere (say so in the report). No AI images without user OK, no fan art or other creators' thumbnails.
+- The verifier checks image-topic match and misattribution (e.g. the Argonaut helmet is not The Captain's).
+
 ## CURRENT RULES NOVEMBER 2026 – these OVERRIDE older sections below
 
 ### Format and schedule
