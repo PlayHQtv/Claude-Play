@@ -652,6 +652,6 @@ Analysis 19.11. (50 posts, Metricool): "Best <gun> build MW4" posts = 4k–11k v
 - Batch all known fixes (own review + verifier) into ONE re-render instead of one run per finding.
 - Long runs go to the background; work on other steps (sources, captions, verifier) in parallel. Quality rules stay unchanged.
 
-## HASHTAGS = STANDARD (user 04.12.2026: "immer die passenden Hashtags für maximale Reichweite themenbezogen")
-- Every caption ends with 8-12 hashtags in 3 layers: 2-3 broad reach (#callofduty #gaming #warzone), 3-4 game/mode (#mw4 #modernwarfare4 #mw4dmz), 3-5 exact topic tags that match what people search (e.g. #mw4prestige #mw4camos #isonightshade #mw4loadout). Use the search-insight terms the user sends (e.g. "mw4 settings", "mw4 iso") as tags when they fit.
-- No unrelated trending tags, no tag spam, no repeated tag sets between consecutive posts unless the topic is the same.
+## HASHTAGS = STANDARD (user 04.12.2026: themed hashtags for max reach; TikTok allows MAX 5 per post)
+- Exactly 5 hashtags, never more: 1-2 game tags (#mw4 / #warzone / #gta6) + 3-4 exact topic tags people search (e.g. #mw4prestige #mw4camos #isonightshade #mw4loadout). Use the user's search-insight terms when they fit.
+- No unrelated trending tags, no generic filler (#fyp #gaming) when a topic tag fits better.
