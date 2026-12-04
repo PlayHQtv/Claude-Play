@@ -1,6 +1,0 @@
-fetch/files/wk_0.png https://static.wikia.nocookie.net/callofduty/images/6/6c/JAK_12_Gunsmith_MW4.png/revision/latest
-fetch/files/wk_1.png https://static.wikia.nocookie.net/callofduty/images/c/c0/JAK-12_Gunsmith_MW4.png/revision/latest
-fetch/files/wk_2.png https://static.wikia.nocookie.net/callofduty/images/e/ea/JAK_Barrage_Apex_Gunsmith_MW4.png/revision/latest
-fetch/files/wk_3.png https://static.wikia.nocookie.net/callofduty/images/9/98/M16_Burst_Apex_Gunsmith_MW4.png/revision/latest
-fetch/files/wk_4.png https://static.wikia.nocookie.net/callofduty/images/4/4f/M16_Burst_Gunsmith_MW4.png/revision/latest
-fetch/files/wk_5.png https://static.wikia.nocookie.net/callofduty/images/0/03/M16_Gunsmith_MW4.png/revision/latest
