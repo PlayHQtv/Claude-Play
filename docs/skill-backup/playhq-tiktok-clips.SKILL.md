@@ -656,3 +656,9 @@ Analysis 19.11. (50 posts, Metricool): "Best <gun> build MW4" posts = 4k–11k v
 - Exactly 5 hashtags, never more: 1 game tag (#mw4 / #warzone / #gta6) + 4 exact topic tags people search (e.g. #mw4prestige #mw4camos #isonightshade #mw4loadout). Use the user's search-insight terms when they fit.
 - No broad filler (#callofduty #fyp #gaming). Lint: qa.py --caption "<caption>" must print caption OK.
 - Full rule set of 03.-04.12. (build slides, user clips complete, Cloudinary pitfalls, wiki asset API, 3D check, codex slides) proposed to the saved skill 04.12.
+
+## UNIFORMITY = STANDARD (user 05.12.2026: "Bei so etwas bitte immer an Einheitlichkeit denken")
+- Every grid/list of items (weapons, Apex, perks, maps, operators) must look uniform: same background treatment, same scale, same position, same frame fill. Never mix screenshots with different background colours in one grid.
+- Weapons/items from menu screenshots: cut them out (rembg, session "isnet-general-use", pip install "rembg[cpu]"), trim, and place each on an identical transparent canvas matching the tile aspect (e.g. 1028x400 for 437x170 tiles), scaled to the same fill (88 % width / 80 % height), then render with fit "ct gl" (contain + gold edge glow).
+- Where no item-specific image exists, use the official transparent render (weapons/mw4/w_*.png) on the same canvas – never a scene/promo photo next to studio images.
+- Check uniformity on the overview sheet before QA; the verifier checks it too.
