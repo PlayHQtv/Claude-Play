@@ -1,0 +1,6 @@
+fetch/files/api/gs1.json https://callofduty.fandom.com/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size&generator=search&gsrnamespace=6&gsrlimit=500&gsrsearch=Gunsmith%20MW4
+fetch/files/api/gs2.json https://callofduty.fandom.com/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size&generator=search&gsrnamespace=6&gsrlimit=500&gsroffset=500&gsrsearch=Gunsmith%20MW4
+fetch/files/api/mapimg.json https://callofduty.fandom.com/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size&generator=categorymembers&gcmlimit=500&gcmtype=file&gcmtitle=Category:Call_of_Duty:_Modern_Warfare_4_Multiplayer_Map_images
+fetch/files/api/maps.json https://callofduty.fandom.com/api.php?action=query&format=json&list=categorymembers&cmlimit=500&cmtitle=Category:Call_of_Duty:_Modern_Warfare_4_Multiplayer_Maps
+fetch/files/api/apexsearch.json https://callofduty.fandom.com/api.php?action=query&format=json&list=search&srlimit=100&srsearch=Apex%20attachment%20Modern%20Warfare%204
+fetch/files/api/modes.json https://callofduty.fandom.com/api.php?action=query&format=json&list=categorymembers&cmlimit=500&cmtitle=Category:Call_of_Duty:_Modern_Warfare_4_Gametypes
