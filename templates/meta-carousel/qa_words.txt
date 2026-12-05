@@ -404,3 +404,11 @@ cafe
 nyc
 favourite
 favorite
+keybinds
+dpi
+dlss
+gpu
+nvidia
+upscaling
+kbm
+wasd
