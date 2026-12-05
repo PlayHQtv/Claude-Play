@@ -300,6 +300,8 @@ def codex(s, d):
             inner += cx_swatches(b)
         if b.get('rules'):
             inner += rules(b['rules'])
+        if b.get('settings'):
+            inner += settings(b['settings'])
         if b.get('foot'):
             inner += f'<div style="font-weight:700;font-size:20px;letter-spacing:3px;color:#bdbdbd;text-align:center;width:890px">{E(b["foot"])}</div>'
     body = (f'<div class="sec">{E(s["sec"])}</div><div class="fit" style="top:240px" data-size="{s.get("title_size", 100)}" data-max="860"><span class="gr {s.get("title_cls", "w")}">{E(s["title"])}</span></div>'
@@ -377,7 +379,7 @@ def cover_bleed(d):
     bb, h = bleed(c['bleed'], c.get('bleed_top', 610))
     body = (bb + (R.cutout_html(c['cutout']) if c.get('cutout') else '')
             + f'<div class="kicker" style="top:200px;left:60px;font-size:28px">{E(c["kicker"])}</div>'
-            + f'<div class="fit" style="top:245px" data-size="190" data-max="960"><span class="gr gold">{E(c["big"])}</span></div>'
+            + f'<div class="fit" style="top:245px" data-size="190" data-max="{c.get("big_max", 960)}"><span class="gr gold">{E(c["big"])}</span></div>'
             + f'<div class="fit" style="top:445px" data-size="125" data-max="700"><span class="gr w">{E(c["small"])}</span></div>'
             + (f'<div class="mtag tech" style="top:{c.get("bleed_top", 610) + h - 70}px;left:50px;right:auto">{E(c["stamp"])}</div>' if c.get('stamp') else '')
             + f'<div class="swipe" style="top:{c.get("bleed_top", 610) + h + 30}px;font-size:28px;right:110px">{E(c["swipe"])}</div>')
