@@ -412,3 +412,4 @@ nvidia
 upscaling
 kbm
 wasd
+headshot
