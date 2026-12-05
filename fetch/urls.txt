@@ -1,4 +1,0 @@
-fetch/files/q_kg7.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size&gsrsearch=KG-7%20Vulcan
-fetch/files/q_sig.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size&gsrsearch=Signal%2050%20MW4
-fetch/files/q_ast.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size&gsrsearch=Astaroth
-fetch/files/q_snp.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=40&prop=imageinfo&iiprop=url|size&gsrsearch=sniper%20Modern%20Warfare%204

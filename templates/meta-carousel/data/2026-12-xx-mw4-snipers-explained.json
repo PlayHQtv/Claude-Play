@@ -1,0 +1,185 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "SNIPERS",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "mw4 snipers",
+  "mw4 sniper",
+  "best sniper mw4",
+  "mw4 sniper rifles"
+ ],
+ "overlap_ok": {
+  "2026-11-23-best-sniper-mw4": "old ranking (641 views) only had the 3 builds; this one explains each sniper + its Apex, all official sniper changes since launch (Nov 11 hitscan, Warzone Reloaded ADS buffs, DMZ Signal 50 buff) and quickscope settings; builds re-checked 05.12. (CSI 05.12.: mw4 snipers 132K +1000 %)"
+ },
+ "cover": {
+  "kicker": "ALL 3 SNIPER RIFLES EXPLAINED",
+  "big": "MW4 SNIPERS",
+  "small": "WHICH ONE?",
+  "gun": "mw4/gs_KG7_Vulcan.png",
+  "rows": [
+   [
+    "KG-7 VULCAN",
+    "#1 · ABSOLUTE META"
+   ],
+   [
+    "SIGNAL 50",
+    "META · .50 CAL"
+   ],
+   [
+    "ASTAROTH .57",
+    "SEES THROUGH WALLS"
+   ]
+  ],
+  "swipe": "SWIPE FOR BUILDS + TIPS ›",
+  "sub": "PATCH CHANGES · BUILDS · QUICKSCOPE TIPS"
+ },
+ "slides": [
+  {
+   "sec": "MULTIPLAYER · SNIPER RIFLES",
+   "title": "ALL 3 SNIPERS",
+   "gap": 16,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 150,
+     "nm": 34,
+     "sb": 22,
+     "gap": 14,
+     "fit": "ct gl",
+     "tiles": [
+      {
+       "img": "wx_kg7_vulcan.png",
+       "name": "KG-7 VULCAN",
+       "sub": "<em>#1 · ABSOLUTE META · UNLOCK LEVEL 4</em><br>Fastest scope-in and fastest bullet of the three. Apex: Drillcharge"
+      },
+      {
+       "img": "wx_signal_50.png",
+       "name": "SIGNAL 50",
+       "sub": "<em>META TIER</em><br>.50 cal power. Apex: Signal Inferno, incendiary rounds"
+      },
+      {
+       "img": "wx_astaroth_57.png",
+       "name": "ASTAROTH .57",
+       "sub": "<em>VERY GOOD TIER</em><br>Heaviest hitter, slowest scope-in. Apex: Infiltrator sees enemies through walls"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "OFFICIAL PATCH NOTES",
+   "title": "WHAT CHANGED",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 300,
+     "tiles": [
+      {
+       "img": "ax_astaroth_57.png",
+       "fit": "ct gl"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "HITSCAN · ALL GUNS · NOV 11",
+       "3.91X",
+       "Bullets now connect 34 ms faster at long range"
+      ],
+      [
+       "KG-7 VULCAN ADS · WARZONE",
+       "610 → 590 MS",
+       "Reloaded, Dec 2: faster scope-in"
+      ],
+      [
+       "ASTAROTH .57 ADS · WARZONE",
+       "693 → 658 MS",
+       "Slowest sniper got the biggest ADS buff"
+      ],
+      [
+       "SIGNAL 50 · DMZ · NOV 23",
+       "HEAD 1.6X",
+       "Headshot multiplier 1.3 → 1.6, more damage at range"
+      ]
+     ]
+    },
+    {
+     "foot": "MULTIPLAYER: NO SNIPER RIFLE STAT CHANGES SINCE LAUNCH"
+    }
+   ]
+  },
+  {
+   "sec": "QUICKSCOPE + SNIPER TIPS",
+   "title": "SNIPE BETTER",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 300,
+     "tiles": [
+      {
+       "img": "cut_snowsniper_fb.png",
+       "fit": "ct gl"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "ADS SENSITIVITY TRANSITION TIMING",
+       "INSTANT",
+       "Your ADS sens applies the moment you scope in"
+      ],
+      [
+       "CUSTOM SENSITIVITY PER ZOOM",
+       "1.00+ AT 6X",
+       "Keep big scopes fast enough to track a target"
+      ],
+      [
+       "OVERKILL PERK",
+       "SMG",
+       "A sniper loses close fights, carry an SMG as backup"
+      ],
+      [
+       "PEEKS",
+       "SHORT",
+       "Pre-aim head height, shoot, then reposition"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "white": "WHICH SNIPER",
+  "gold": "DO YOU RUN?",
+  "sub": "KG-7, SIGNAL 50 OR ASTAROTH?",
+  "save_kicker": "YOUR MW4 SNIPER CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 + WARZONE META",
+  "cutout": {
+   "img": "cut_sniper_fb.png",
+   "right": -70,
+   "top": 1050,
+   "w": 620,
+   "fade": 100,
+   "bright": 1.25,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "MW4 snipers explained 🎯 All 3 Modern Warfare 4 sniper rifles: KG-7 Vulcan, Signal 50 and Astaroth .57, what each one is good at, their Apex attachments, every official sniper change since launch, the best build with code for each and quickscope settings. Which sniper do you run? Comment below 👇 Save this & send it to your squad!\n#mw4 #mw4snipers #mw4sniper #kg7vulcan #mw4loadout",
+ "first_comment": "KG-7 Vulcan, Signal 50 or Astaroth .57? 👇",
+ "tiktok_title": "MW4 snipers explained + best builds",
+ "build_after": 3,
+ "source": "Tier 1: callofduty.com MW4 Season 1 patch notes (Nov 11: all ballistic weapons 3.91x hitscan, bullets connect 34 ms faster at long range; Nov 23 DMZ Signal 50 Mid Damage 1 145→180, Min 140→168, Head 1.3→1.6; no MP stat changes to KG-7 Vulcan / Signal 50 / Astaroth .57; Reloaded Dec 2 only marksman one-hit range cuts), Warzone Season 1 Reloaded patch notes Dec 2 (KG-7 Vulcan ADS 610→590 ms, Astaroth .57 ADS 693→658 ms, 'increased ADS speeds for slower Sniper Rifles'); callofduty.com launch Apex list (Drillcharge Lv 75, Signal Inferno Lv 74, Infiltrator Lv 54). Tier 2: codmunity.gg KG-7 Vulcan (02.12.2026: #1 Sniper Absolute Meta, unlock lv 4, top build R04-2G9Q4-VHSZY-11 lv 75), codmunity compare (KG-7 fastest bullet, faster ADS than Signal 50/Astaroth), warzoneloadout.games (codmunity data) Signal 50 Meta tier + same top build, Astaroth .57 Very Good + same top build, Infiltrator lv 54; Dot Esports (Signal Inferno incendiary rounds, Overkill SMG, pre-aim/short peeks); gamingpromax (Astaroth slowest ADS, highest damage; Infiltrator sees through walls); ConquestCapped (ADS timing Instant, per-zoom 1.0+ from 6x). Build codes from codmunity (21.11., attachments re-checked 05.12.). Images: official gunsmith renders (Call of Duty Wiki), official sniper operator art cut-outs.",
+ "notes": "Prepared 05.12.2026 (CSI 'mw4 snipers' 132K +1000 %). Build slides rendered with build_render (data/2026-12-xx-mw4-snipers-explained.buildslides.json) and inserted after slide 3."
+}
