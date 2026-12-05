@@ -1,0 +1,446 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "SETTINGS",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "reference": true,
+ "topic_keys": [
+  "mw4 settings",
+  "mw4 setting",
+  "best settings for mw4",
+  "mw4 kbm settings",
+  "mw4 controller settings"
+ ],
+ "overlap_ok": {
+  "2026-11-11-best-mw4-settings": "old post (< 2,000 views) only listed values; this one explains what each setting does and why, adds deadzone test, KBM/mouse + keybinds and PC performance (CSI 05.12.: mw4 setting 288K +1000 %, mw4 kbm settings 233K)",
+  "2026-11-22-mw4-color-settings": "color filter / crosshair colors are not repeated here",
+  "2026-11-20-warzone-mw4-settings": "that post had 13 Warzone/Season 1 values without explanations; this is the full explained reference (CSI 05.12.)",
+  "2026-11-28-mw4-movement-settings": "only 4 movement rows here, each with the reason; movement post went deeper into slide/mantle options",
+  "2026-11-27-mw4-aim-assist": "aim assist post explained how assist works + official changes; here only the 4 aim settings as part of the full settings reference"
+ },
+ "cover": {
+  "bleed": "set_pc_cover.jpg",
+  "bleed_top": 640,
+  "kicker": "CONTROLLER + KBM",
+  "big": "MW4 SETTINGS",
+  "small": "EXPLAINED",
+  "stamp": "WHAT EACH ONE DOES + WHY",
+  "swipe": "SWIPE FOR EVERY SETTING ›",
+  "big_max": 860
+ },
+ "slides": [
+  {
+   "sec": "CONTROLLER 1/4",
+   "title": "AIM ASSIST",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 330,
+     "tiles": [
+      {
+       "img": "mv_016.jpg",
+       "pos": "50% 40%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "TARGET AIM ASSIST",
+       "ON",
+       "MW4 has no aim assist type to pick, so this switch is it"
+      ],
+      [
+       "ADS AIM ASSIST",
+       "ON",
+       "No downside, leave it on"
+      ],
+      [
+       "AIM RESPONSE CURVE TYPE",
+       "DYNAMIC",
+       "Default is Standard. Re-test your sensitivity after switching"
+      ],
+      [
+       "MOTION SENSOR (GYRO)",
+       "OFF",
+       "Gyro aim. Only turn it on if you really aim with it"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "CONTROLLER 2/4",
+   "title": "SENSITIVITY",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 330,
+     "tiles": [
+      {
+       "img": "ka_s1_bp_wide.jpg",
+       "pos": "50% 45%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "STICK SENSITIVITY",
+       "1.65",
+       "Default 1.20. New scale in MW4, old CoD values don't carry over"
+      ],
+      [
+       "ADS SENSITIVITY MULTIPLIER",
+       "1.00",
+       "Drop to 0.90 only if you overshoot while aiming"
+      ],
+      [
+       "ADS SENSITIVITY TRANSITION TIMING",
+       "INSTANT",
+       "Default Gradual ties it to each gun's ADS speed"
+      ],
+      [
+       "CUSTOM SENSITIVITY PER ZOOM",
+       "LATER",
+       "Once hipfire feels right, tune each zoom (around 0.75 for low zoom)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "CONTROLLER 3/4",
+   "title": "DEADZONE",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 280,
+     "tiles": [
+      {
+       "img": "mv_010.jpg",
+       "pos": "50% 45%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "TEST STICK DEADZONE",
+       "ON",
+       "Shows your live stick values while you tune"
+      ],
+      [
+       "LEFT + RIGHT STICK MIN",
+       "DRIFT +1",
+       "Default 15. Set it one point above the drift you see"
+      ],
+      [
+       "LEFT + RIGHT TRIGGER",
+       "LOW",
+       "Default 13. Lower = shorter pull to aim and shoot (0–5)"
+      ],
+      [
+       "VIBRATION + TRIGGER EFFECT",
+       "OFF",
+       "No rumble and no PS5 trigger resistance while you aim and shoot"
+      ]
+     ]
+    },
+    {
+     "foot": "DRIFT ABOVE 5? CALIBRATE OR REPLACE THE CONTROLLER"
+    }
+   ]
+  },
+  {
+   "sec": "CONTROLLER 4/4",
+   "title": "MOVEMENT + COMBAT",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 330,
+     "tiles": [
+      {
+       "img": "mv_011.jpg",
+       "pos": "50% 40%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "TACTICAL SPRINT ACTIVATION",
+       "SINGLE TAP RUN",
+       "Tac Sprint in MP only works with the Blood Rush perk"
+      ],
+      [
+       "SPRINT ASSIST",
+       "OFF",
+       "Adds a short delay and slows your aim after a sprint"
+      ],
+      [
+       "SLIDE MAINTAINS SPRINT",
+       "ON",
+       "You keep sprinting after a slide"
+      ],
+      [
+       "INTERACT/RELOAD BEHAVIOR",
+       "PRIORITIZE RELOAD",
+       "DMZ: Prioritize Interact for loot and doors"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "MOUSE & KEYBOARD 1/2",
+   "title": "MOUSE",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 280,
+     "tiles": [
+      {
+       "img": "mv_004.jpg",
+       "pos": "50% 40%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "MOUSE DPI",
+       "800",
+       "Set it in your mouse software and keep it fixed"
+      ],
+      [
+       "MOUSE SENSITIVITY",
+       "FIRING RANGE",
+       "No universal number. Tune it on targets, then fine-tune"
+      ],
+      [
+       "ADS SENSITIVITY MULTIPLIER",
+       "1.00",
+       "0.90 if you overshoot. ADS Sensitivity Type: Relative"
+      ],
+      [
+       "MONITOR DISTANCE COEFFICIENT",
+       "1.33",
+       "Same aim feel across all optics (or 1.78)"
+      ]
+     ]
+    },
+    {
+     "foot": "MOUSE SOFTWARE: 1000 HZ POLLING · ACCELERATION OFF"
+    }
+   ]
+  },
+  {
+   "sec": "MOUSE & KEYBOARD 2/2",
+   "title": "KEYBOARD",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 330,
+     "tiles": [
+      {
+       "img": "mv_012.jpg",
+       "pos": "50% 45%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "SYSTEM KEY BEHAVIOR",
+       "GAME",
+       "Alt-Tab and the Windows key can't pull you out mid-match"
+      ],
+      [
+       "CONSTRAIN MOUSE TO GAME WINDOW",
+       "ON",
+       "No stray clicks on a second monitor"
+      ],
+      [
+       "MELEE",
+       "MOUSE 4",
+       "Use the side button, faster than reaching for V"
+      ],
+      [
+       "PING",
+       "MOUSE 5",
+       "Quick callouts without leaving WASD"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "GRAPHICS · ALL PLATFORMS",
+   "title": "VIEW",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 280,
+     "tiles": [
+      {
+       "img": "gfx_nyc.jpg",
+       "pos": "50% 45%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "FIELD OF VIEW",
+       "105–120",
+       "On a TV 100–110. Wider shows more, but targets get smaller"
+      ],
+      [
+       "ADS FIELD OF VIEW",
+       "AFFECTED",
+       "Aiming stays closer to your normal FOV on iron sights and optics up to 4x"
+      ],
+      [
+       "1ST PERSON CAMERA MOVEMENT",
+       "MINIMAL (25%)",
+       "Less screen shake while you move"
+      ],
+      [
+       "MOTION BLUR + WORLD DEPTH OF FIELD",
+       "OFF",
+       "New in MW4: world and weapon depth of field are now separate"
+      ]
+     ]
+    },
+    {
+     "foot": "PS5 + XBOX: FIDELITYFX CAS ON · STRENGTH 50–80"
+    }
+   ]
+  },
+  {
+   "sec": "GRAPHICS · PC ONLY",
+   "title": "PERFORMANCE",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 280,
+     "tiles": [
+      {
+       "img": "gfx_reactor.jpg",
+       "pos": "50% 50%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "NVIDIA REFLEX",
+       "ON",
+       "Less input lag. On + Boost if your GPU is the limit"
+      ],
+      [
+       "FRAME GENERATION",
+       "OFF IN MP",
+       "Smoother picture, but it adds input lag"
+      ],
+      [
+       "UPSCALING",
+       "DLSS QUALITY",
+       "Weaker GPU: Performance. New sharpness slider: 50–80"
+      ],
+      [
+       "ENHANCED FOV",
+       "OFF IN MP",
+       "Wider edges, same center, but costs ~30 FPS"
+      ]
+     ]
+    },
+    {
+     "foot": "BUILT-IN BENCHMARK TOOL SHOWS YOUR FPS + INPUT LATENCY"
+    }
+   ]
+  },
+  {
+   "sec": "AUDIO · HEAR FOOTSTEPS",
+   "title": "AUDIO",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 280,
+     "tiles": [
+      {
+       "img": "x01_clean.jpg",
+       "pos": "50% 55%"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "AUDIO MIX",
+       "HEADPHONES",
+       "Pick the preset that matches what you play on"
+      ],
+      [
+       "EFFECTS VOLUME",
+       "100",
+       "Footsteps are in the effects channel"
+      ],
+      [
+       "MUSIC VOLUME",
+       "0–30",
+       "Music covers footsteps"
+      ],
+      [
+       "REDUCE TINNITUS SOUND",
+       "ON",
+       "Less ringing after explosions and stuns"
+      ]
+     ]
+    },
+    {
+     "foot": "PS5: AUDIO FOCUS · PC: LOUDNESS EQUALIZATION"
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "white": "WHAT SENS",
+  "gold": "DO YOU RUN?",
+  "sub": "DROP YOUR SENSITIVITY IN THE COMMENTS",
+  "save_kicker": "YOUR MW4 SETTINGS CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 + WARZONE GUIDES",
+  "cutout": {
+   "img": "cut_cx_price.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "MW4 settings explained 🔥 The Modern Warfare 4 settings that actually matter, with what each one does and why: controller aim assist, sensitivity and deadzone, movement, mouse & keyboard, keybinds, FOV, PC performance and audio for footsteps. What sensitivity do you run? Comment below 👇 Save this & send it to your squad!\n#mw4 #mw4settings #mw4kbmsettings #mw4controllersettings #bestmw4settings",
+ "first_comment": "What sensitivity do you run in MW4? 👇",
+ "tiktok_title": "MW4 settings explained",
+ "source": "callofduty.com PC blog (Sept 2026): Enhanced FOV (PC), split World/Weapon Depth of Field, global sharpness slider, Benchmark Tool (FPS + input latency); Blood Rush = Tac Sprint (official beta notes via MP1st/Insider Gaming). Menu names + defaults: allthings.how controller defaults (stick min 15, trigger 13, sens 1.20, curve Standard, ADS timing Gradual, Test Stick Deadzone). Values: ConquestCapped (sens 1.65 new scale, deadzone drift+1 / >5, triggers 5, ADS timing Instant reason, sprint assist delay, slide maintains sprint, prioritize reload/interact, FOV, ADS FOV Affected, camera 25%, Reflex, frame gen off, DLSS, sharpness, audio, Audio Focus / Loudness EQ), Dexerto MW4 KBM (tune sens in the Firing Range, System Key Behavior Game, Constrain Mouse, ADS type Relative, MDC 1.78), Tier1Settings KBM (800 DPI, MDC 1.33, 1000 Hz, accel off, melee mouse 4, ping mouse 5), SCUF/Dexerto/esports.gg (aim assist on, vibration/trigger effect off), Dot Esports audio (effects 100, tinnitus on). Images: official MW4 screenshots (callofduty.com MP blog), PC blog tout (cover crop, no text), official map loading screens, X01 DMZ promo.",
+ "notes": "Prepared 05.12.2026 after CSI. ADS Aim Assist 'campaign only' claim (ConquestCapped) not used: single source.",
+ "verified": "independent verifier 05.12.2026 PASS; 6 optional nits applied (gyro label, trigger effect, sens text, ping row, Enhanced FOV off, tinnitus)"
+}
