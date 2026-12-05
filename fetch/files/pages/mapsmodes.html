@@ -1,0 +1,7461 @@
+
+
+     
+
+    
+
+
+<!DOCTYPE HTML>
+<html lang="en">
+
+	
+
+
+    
+	
+
+	
+	
+
+  <head>
+
+	
+	
+
+	<script>
+
+        var curUrl = window.location.href;
+
+		var isDev = window.location.host.includes("dev") || window.location.host.includes("preview") || window.location.host.includes("test");
+        var isStage = window.location.host.includes("stage");
+        var codDomain = isDev ? 'profile-dev' : isStage ? 'profile-stage' : 'profile';
+       // var domain = isDev || isStage || window.location.host.includes("profile") ? "s-dev" : "s";
+        var domain = isDev ? 's-dev': isStage ? 's-stage' : "s";
+        var siteId, fetchUrl;
+
+        if(curUrl.includes("callofduty.com") > 0) {
+            siteId = "cod";
+            fetchUrl = "https://" + codDomain + ".callofduty.com";
+        }
+        else if(curUrl.includes("crashbandicoot.com") > 0) {
+			siteId = "crash";
+            fetchUrl = "https://" + domain + ".crashbandicoot.com";
+        }
+        else if(curUrl.includes("tonyhawkthegame.com") > 0) {
+            siteId = "th";
+            fetchUrl = "https://" + domain + ".tonyhawkthegame.com";
+        }
+        else if(curUrl.includes("sekirothegame.com") > 0) {
+            siteId = "sekiro";
+            fetchUrl = "https://" + domain + ".sekirothegame.com";
+        }
+        else if(curUrl.includes("activision.com") > 0) {
+            siteId = "activision";
+            fetchUrl = "https://" + domain + ".activision.com";
+        }
+
+		var OneTrust = {
+				dataSubjectParams: {
+					id: "",
+					isAnonymous: false,
+					token : ""
+				}
+			};		
+			function otGetCookie (cookieName) {
+				var i = 0,
+					cookies = document.cookie.split(";"),
+					length = cookies.length,
+					trimRegex = /^\s+|\s+$/g,
+					cookiePair;
+
+				for (; i < length; i++) {
+					cookiePair = cookies[i].split('=');				
+					if (cookiePair[0].replace(trimRegex, '') === cookieName) return unescape(cookiePair[1]);
+				}
+			}
+			var loggedIn = otGetCookie("ACT_SSO_COOKIE") || otGetCookie("s_ACT_SSO_COOKIE") || false;
+			if(loggedIn) {
+
+				var xsrfToken = otGetCookie("XSRF-TOKEN");
+				var ssoCookieValue = otGetCookie("ACT_SSO_COOKIE");
+    			var headers = {
+        			'Cookie': "ACT_SSO_COOKIE=" + ssoCookieValue,
+					'X-XSRF-TOKEN': xsrfToken
+    			}
+
+				fetch(fetchUrl + "/" + siteId + "/regulations/onetrust/auth", {
+					method: "POST",
+            		credentials: 'include',
+            		mode: 'cors',
+					headers: headers
+				})
+				.then((response) => response.json())
+				.then((json) => { 
+					OneTrust = {
+						dataSubjectParams: {
+							id: json.userId,
+							isAnonymous: false,
+							token : json.token
+						}
+					};
+					console.log("OneTrust: ",OneTrust);
+				})
+        		.catch(error => {
+                    // Handle errors
+                    console.error('Fetch error:', error); 
+                });
+			}
+			window.addEventListener("OneTrustGroupsUpdated", handleOneTrustGroupsUpdated);
+		    function handleOneTrustGroupsUpdated() {
+				if(loggedIn) {
+        			var xsrfToken = otGetCookie("XSRF-TOKEN");
+                    var ssoCookieValue = otGetCookie("ACT_SSO_COOKIE");
+                    var headers = {
+            			'Cookie': "ACT_SSO_COOKIE=" + ssoCookieValue,
+                        'X-XSRF-TOKEN': xsrfToken
+                    };
+					fetch(fetchUrl + "/" + siteId + "/regulations/onetrust/preferences?activeGroups=" + OnetrustActiveGroups, {
+							method: "POST",
+							credentials: 'include',
+                			mode: 'cors',
+							headers: headers
+					})
+            		.catch(error => {
+                        // Handle errors
+                        console.error('Fetch error:', error);
+                    });
+
+				}
+			}
+
+	</script>
+
+
+
+    <meta charset="UTF-8"/>
+
+    <meta name="country" content="US"/>
+
+    
+    
+
+	
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+	
+    	<script src="//cdn.optimizely.com/js/18240914759.js" type="text/plain" class="opt-anon-category-2"></script>
+    
+
+
+	
+    
+
+         <script>var dataLayer = dataLayer || [],
+    	         digitalData = {"page":{"pageInfo":{"charSet":"UTF-8","language":"EN","country":"US","site":"callofduty","pageName":"callofduty:blog:home:2026:10:call-of-duty-modern-warfare-4-ready-for-launch-maps-modes","siteSection":"blog","siteSubsection":"call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"},"pageCategory":{"primaryCategory":"blog","pageType":"sub category","subCategory1":"home"},"targetEntity":{"locale":"en_US","brand":"callofduty","categoryId":"['blog', 'blog:home', 'callofduty:blog:home:2026:10:call-of-duty-modern-warfare-4-ready-for-launch-maps-modes']","pageURL":"https://www.callofduty.com/content/atvi/callofduty/blog/web/en/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes.html","id":"call-of-duty-modern-warfare-4-ready-for-launch-maps-modes","name":"Ready for Launch: Multiplayer Maps and Modes Confirmed"}}};
+    </script>
+
+    
+    
+
+     
+     
+    <base href="https://www.callofduty.com"/> 
+
+
+
+	
+    
+
+	
+		<script>
+			(function(w,d,s,l,i){
+    			w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+                var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+                j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;j.setAttributeNode(d.createAttribute('data-ot-ignore'));
+                j.addEventListener('load', function() { 
+                    var _ge = new CustomEvent('gtm_loaded', { bubbles: true }); 
+                    d.dispatchEvent(_ge);
+                });
+                f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-T6X8245');
+		</script>                                                                                                                                                                        
+    
+
+
+    
+    
+
+     <title>Ready for Launch: Multiplayer Maps and Modes Confirmed</title>
+
+
+    
+    
+
+    <meta name="template" content="cod-article-template"/>
+    
+
+
+
+    
+    
+
+    
+
+
+	
+        
+        
+            
+        
+    
+
+    
+
+	<link rel="image_src" href="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-MAPS-MODES-TOUT.jpg"/>
+
+    <meta property="og:title" content="Ready for Launch: Multiplayer Maps and Modes Confirmed"/>
+    <meta property="og:url" content="https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+	
+	<meta property="og:description" content="Prepare for the October 23 release of Modern Warfare 4 with intel on every Multiplayer map and mode arriving at launch."/>
+	<meta property="og:type" content="website"/>
+
+    <meta property="og:image" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-MAPS-MODES-TOUT.jpg"/>
+    <meta property="og:image:url" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-MAPS-MODES-TOUT.jpg"/>
+    <meta property="og:image:secure_url" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-MAPS-MODES-TOUT.jpg"/>
+
+    <meta name="twitter:title" content="Ready for Launch: Multiplayer Maps and Modes Confirmed"/>
+    
+	<meta name="twitter:description" content="Prepare for the October 23 release of Modern Warfare 4 with intel on every Multiplayer map and mode arriving at launch."/>
+    <meta name="twitter:image" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-MAPS-MODES-TOUT.jpg"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+	<meta name="twitter:site" content="@CallofDuty"/>
+    <meta name="twitter:url" content="https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+
+    <!-- END SHARE META TAGS -->
+
+
+    
+    
+		
+
+	 
+
+   
+
+	
+	
+
+	
+	
+
+        
+        
+        
+    
+        <script type="application/ld+json">
+
+    
+            {
+                "@context": "https://schema.org",
+                "@type": "BlogPosting",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"
+                },
+                "headline": "Modern Warfare 4: Maps and Modes Confirmed",
+                "image": ["https://www.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-MAPS-MODES-TOUT.jpg"],
+                "datePublished": "2026-10-21T12:00:00-07:00",
+                "author": {
+                    "@type": "Person",
+                    "name": "Call of Duty Staff"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Activision Publishing",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "[https://www.callofduty.com/content/dam/atvi/callofduty/global/favicon/favicon.ico]"
+                    }
+                },
+                "description": "Prepare for the October 23 release of Modern Warfare 4 with intel on every Multiplayer map and mode arriving at launch."
+            }
+        
+        </script>
+
+	
+
+	
+    
+
+    
+    <!-- END SCHEMA TAGS -->
+
+    
+    
+    
+
+	<script> 
+        var ATVI = ATVI || {},
+			wcmmode;
+		if (false) wcmmode = 'edit';
+		if (false) wcmmode = 'design';
+		if (!false && !false) wcmmode = '';
+		ATVI.pageMode = wcmmode;
+		ATVI.pageEnv = ('www.callofduty.com'.indexOf('cmsauthor') > -1) ? 'dev' : 'prod';
+		ATVI.pageLocale = 'en';
+	</script>
+
+
+
+    
+    
+
+   
+
+   
+    <script>
+		(function() {
+
+    		if(window.location.href.includes("callofduty")) {
+
+                var winUrl = window.location.hostname,
+                    url = 'https://profile.callofduty.com/resources/common/scripts/sso.bar.js',
+                    prev = 'https://profile-dev.callofduty.com/resources/common/scripts/sso.bar.js',
+                    stage = 'https://profile-stage.callofduty.com/resources/common/scripts/sso.bar.js',
+                    author = '',
+                    scriptTag = document.createElement('script');
+                if (winUrl.indexOf('preview.') > -1 || winUrl.indexOf('test.') > -1 && prev) url = prev; //switch between "prev" and "url" for support team.
+                if (winUrl.indexOf('stage.') > -1 && stage) url = stage;
+                if (winUrl.indexOf('dev.') > -1) url = prev;
+                if (winUrl.indexOf('cmsauthor') > -1 && author) url = author;
+                scriptTag.setAttribute('src', url);
+                scriptTag.id = 'sso-bar-script';
+                document.write(scriptTag.outerHTML);
+
+    		}
+        })();
+
+        var config = {
+			containerId: 'cdo-bar',
+    		locale: 'en',
+			cms: true,
+    		communityId: 'cod',
+    		customSupportPath: '' || null
+        };
+
+    </script>
+
+    
+    	<script>
+        	(function() {
+                var initSsoLibrary = function() {
+                    if (typeof SSO == "object") {
+                        window.ssobar = new SSO.Bar(config);
+                	} else {
+                    	setTimeout(function() {
+                        	initSsoLibrary();
+                        }, 250);
+                    }
+                };
+
+        		if(window.location.href.includes("callofduty")) initSsoLibrary();
+
+			})();
+      	  </script>
+		
+   
+
+
+
+    
+    
+
+    
+
+	
+
+    
+
+	
+
+    
+
+    
+
+    
+    
+<link rel="stylesheet" href="/apps/atvi/global/clientlibs.3bf3f28740b0f13f93c845b52b11a008.css" type="text/css"><script type="text/javascript" src="/apps/atvi/global/clientlibs.3908e9bde27c6472d5a31a4c4fc89f54.js"></script>
+
+
+
+    
+        
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/clientlibs/core.257470ee6e06943e6cbb36e96840a51d.css" type="text/css"><script type="text/javascript" src="/apps/atvi/callofduty/editorial/clientlibs/core.123e430e66af98b87a2d8b10d0e04115.js" defer></script>
+
+
+    
+
+    
+
+
+
+
+	
+    
+	
+	 
+	 
+	
+	 
+
+	
+
+	
+        
+        
+
+            
+            
+				<link rel="alternate" hreflang="en-us" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+                <link rel="alternate" hreflang="x-default" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+				<link rel="alternate" hreflang="en-ca" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en_ca/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+				<link rel="alternate" hreflang="en-gb" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en_gb/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="en-au" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en_au/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="de" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/de/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="it" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/it/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="es" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/es/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="es-mx" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/es_mx/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="fr" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/fr/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="fr-ca" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/fr_ca/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="ar" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/ar/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="pt-br" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/pt_br/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="ja" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/ja/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="ko" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/ko/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="zh-tw" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/zh_tw/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="zh-cn" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/zh_cn/home/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes"/>
+            
+            
+            
+        
+        
+    
+
+	
+    
+    
+
+  
+
+
+    
+    
+    
+    
+    
+    <link rel="icon" href="https://www.callofduty.com/favicon.ico"/>
+	<link rel="icon" type="image/vnd.microsoft.icon" href="https://www.callofduty.com/favicon.ico"/>
+    <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="https://www.callofduty.com/favicon.ico"/>
+
+
+
+    <meta http-equiv="X-UA-Compatible" content="IE=100"/>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+	<link rel="apple-touch-icon" href="https://www.activision.com/content/dam/atvi/global/apple-touch-icon.png"/>
+	<meta name="robots" content="max-image-preview:large"/>
+
+    
+	
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+
+    
+    
+        
+    
+
+    
+    
+
+    <!--adobe launch header scripts-->
+        
+
+    
+
+
+        <script type="text/javascript" src="https://assets.adobedtm.com/launch-ENf88f61c4c69b40cda3622b8d0a78a9f5.min.js"></script>
+
+
+    <!--end adobe launch scripts-->
+
+
+	
+	
+
+	
+    	<meta name="google-site-verification" content="R-Kg5wv2g0DjQEL5i4ty-Xud4GcIXzVycLyo3wloQxw" />
+    
+
+
+  </head>
+
+
+	
+    
+
+
+<body class=" ">
+
+
+		
+		
+
+    
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6X8245" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+	
+
+
+
+        
+        
+	
+
+
+    
+
+        
+        <div class="root responsivegrid">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-layout blog-layout aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/clientlibs/core.257470ee6e06943e6cbb36e96840a51d.css" type="text/css">
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-layout/clientlibs.9551a678eb49cabaee7007b626eef2e3.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/clientlibs/core.123e430e66af98b87a2d8b10d0e04115.js"></script>
+<script src="/apps/atvi/callofduty/editorial/components/article-layout/clientlibs.78ba7d92b6b61fc0362e808db88808cd.js"></script>
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-layout/clientlibsBlog.91e02fe982778220f5fcadc627a3e66a.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/components/article-layout/clientlibsBlog.d41d8cd98f00b204e9800998ecf8427e.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="atvi-xfpage page basicpage">
+
+<section class="experience-fragment-container ">
+	
+
+	
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="cod-single-header aem-GridColumn aem-GridColumn--default--12">
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/global/components/structure/v2023/cod-single-header/clientlibs.d60040a369694337bce338d72ceb9544.css" type="text/css">
+<script src="/apps/atvi/callofduty/global/components/structure/v2023/cod-single-header/clientlibs.01de6d0a1edef75f194ff13daf97ea2f.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    <header id="cod-single-header" role="banner" class="cod-game-header cod-search-header">
+        <a class="skip-to-main-content-link" href="#main">Skip To Main Content</a>
+
+        <div class="cod-header_inner-container">
+            
+            <div class="cod-header_mobile-menu" data-menu="close">
+                
+                <div class="cod-header_mobile-button">
+                    <button aria-label="Menu dropdown" role="button" aria-controls="mobile-dropdown" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span class="visually-hidden">Menu dropdown</span>
+                    </button>
+                </div>
+
+                
+                <div id="mobile-dropdown" class="cod-header_mobile-dropdown">
+                    <div class="cod-header_mobile-dropdown-inner-container">
+                        
+                        <div class="cod-header_mobile-secondary-menu">
+                            
+                            
+
+	 
+	
+
+	<a href="/blog" aria-label="Read news about Call of Duty">
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/nav-logos/cod-news-logo.png" alt="News logo"/>
+	</a>	
+
+
+
+                            
+                            
+
+                            
+                            
+
+	 
+
+	<ul role="menu" id="menubar2" aria-label="Call of Duty News Menu">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+	</ul>
+
+
+                        </div>
+
+                        
+                        <div class="cod-header_mobile-primary-menu">
+                            
+                            
+
+     
+    
+
+	<a href="https://www.callofduty.com" aria-label="Visit the Call of Duty home page">
+
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/cod-logo.svg" alt="Call of Duty logo"/>
+
+	</a>	
+
+
+
+                            
+                            
+
+	 
+	
+
+	<ul class="cod-header_global-list" role="menu">
+		<li role="menuitem" aria-haspopup="true" data-index="0" class="dd" aria-expanded="false">
+			<a data-entext="Games" aria-controls="submenu-games">Games <span class="expand-arrow"></span></a>
+    		<ul id="submenu-games" role="menu" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/modernwarfare4" data-entext="Modern Warfare 4">Modern Warfare 4 <span class="expand-arrow"></span></a>
+
+</li>
+                <li role="menuitem">
+
+	<a href="/warzone" data-entext="COD: Warzone">COD: Warzone <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/mobile" data-entext="Call of Duty Mobile">Call of Duty Mobile <span class="expand-arrow"></span></a>
+
+</li>
+    		</ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="true" data-index="1" class="dd" aria-expanded="false">
+			<a data-entext="News" aria-controls="submenu-news">News <span class="expand-arrow"></span></a>
+            <ul id="submenu-news" role="menu" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blog" data-entext="Blogs">Blogs <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/guides" data-entext="Guides">Guides <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/patchnotes" data-entext="Patch Notes">Patch Notes <span class="expand-arrow"></span></a>
+
+</li>
+            </ul>
+    	</li>
+		<li role="menuitem" data-index="2" aria-expanded="false">
+			
+
+	<a href="/store" data-entext="Store">Store <span class="expand-arrow"></span></a>
+
+
+            
+		</li>
+		<li role="menuitem" aria-haspopup="true" data-index="3" class="dd" aria-expanded="false">
+			<a data-entext="Esports" aria-controls="submenu-esports">Esports <span class="expand-arrow"></span></a>
+			<ul id="submenu-esports" role="menu" class="nav-expand-content">
+            	<li role="menuitem">
+					<a href="https://www.callofdutyleague.com/en-us/" aria-label="Visit the Call of Duty League website" target="_blank" data-entext="Call of Duty League">Call of Duty League</a>
+				</li>
+            	<li role="menuitem">
+					
+
+	<a href="/mobile/esports" data-entext="Call of Duty Mobile World Championship">Call of Duty Mobile World Championship <span class="expand-arrow"></span></a>
+
+
+				</li>
+            	<li role="menuitem">
+					<a href="https://www.worldseriesofwarzone.com/" aria-label="Visit the World Series of Warzone website" target="_blank" data-entext="World Series of Warzone">World Series of Warzone</a>
+				</li>
+            </ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="false" data-index="4">
+			<a href="https://support.activision.com" data-entext="Support" aria-label="Visit the Activision Support website" target="_blank">Support</a>
+		</li>
+		
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul role="menu" class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+    </ul>
+
+
+                        </div>
+
+                        
+                        <div class="cod-header_mobile-sso">
+                            <div class="logged-out">
+                                <a class="sso-login" href="https://profile.callofduty.com/cod/login" data-entext="Login">Login</a>
+                                <span>|</span>
+                                <a href="https://profile.callofduty.com/cod/signup" class="sso-signup" aria-label="Sign up for a Call of Duty account" data-entext="Sign Up">Sign Up</a>
+                            </div>
+
+                            <div class="logged-in" aria-expanded="false">
+                                <a class="sso-profile" href="https://profile.callofduty.com/cod/profile" aria-label="Visit your Call of Duty profile" data-entext="Profile">Profile</a>
+                                <span>|</span>
+                                <a class="sso-logout" href="https://profile.callofduty.com/do_logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+
+
+            </div>
+
+            
+            <div class="cod-header_primary-logo">
+                
+
+     
+    
+
+	<a href="https://www.callofduty.com" aria-label="Visit the Call of Duty home page">
+
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/cod-logo.svg" alt="Call of Duty logo"/>
+
+	</a>	
+
+
+            </div>
+
+            
+            <div class="cod-header_secondary-logo">
+                
+
+	 
+	
+
+	<a href="/blog" aria-label="Read news about Call of Duty">
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/nav-logos/cod-news-logo.png" alt="News logo"/>
+	</a>	
+
+
+            </div>
+
+            
+            
+
+            
+            <div class="cod-header_top-nav">
+                <div class="cod-header_desktop-nav_links">
+                    <nav>
+                        
+                        
+
+                        
+                        
+
+	 
+
+	<ul role="menu" id="menubar2" aria-label="Call of Duty News Menu">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+	</ul>
+
+
+                    </nav>
+                </div>
+            </div>
+
+            
+            <div class="cod-header_sso">
+                <div class="logged-out">
+                    
+                    <a href="https://profile.callofduty.com/cod/login" class="sso-login" aria-label="Log into your Call of Duty account" data-entext="Login">Login</a>
+                </div>
+
+                <div class="logged-in">
+                    <div class="account-name">
+                        <button aria-label="Call of Duty Account Settings" aria-expanded="false">
+                            <img src="/content/dam/atvi/callofduty/global/global-nav/profile_icon.png" alt="Profile Avatar logo"/>
+                            <span id="username"></span>
+                        </button>
+                    </div>
+
+                    <ul>
+                        <li>
+                            <a href="https://profile.callofduty.com/cod/profile" class="sso-profile" data-entext="Profile">Profile</a>
+                        </li>
+						
+                        <li>
+                            <a href="https://profile.callofduty.com/do_logout" class="sso-logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            
+            <div class="cod-header_locale-selector">
+                <div>
+    
+<link rel="stylesheet" href="/apps/atvi/global/components/content/atvi-locale-selector/clientlibs.f7dc4b2d1fe73813c0a90a67b45b024e.css" type="text/css">
+<script src="/apps/atvi/global/components/content/atvi-locale-selector/clientlibs.4a13c2ab7a8ee37f2f7bf5b7d87826e0.js"></script>
+
+
+
+
+
+
+<div class="atvi-locale-selector  open-down " data-selectedLocale="en" role="navigation" aria-label="locale-selector.ariaLabel">
+    <h2 class="visually-hidden">Choose your region</h2>
+
+    <p class="cur-locale-selector-btn">
+        <button id="locale-selector-toggle" aria-haspopup="listbox" aria-controls="locale-selector-list" aria-expanded="false" class="flag-button flag-en" aria-label="Selected region - United States">
+            <span class="visually-hidden">Selected region -
+                United States</span>
+            <span class="flag-icon" aria-hidden="true">United States</span>
+            <span class="flag-arrow"></span>
+        </button>
+    </p>
+
+    <div class="locale-panel" id="locale-selector-list" role="listbox">
+        <div class="locale-panel-inner-container">
+            <div class="locale-panel-header">
+                <p class="selected-region-text">
+                    <span class="label">Selected region:</span>
+                    <span class="locale-string">United States</span>
+                </p>
+                <p class="close-btn">
+                    <button type="button" aria-label="Close Menu">
+                        <span class="visually-hidden">Close Menu</span>+
+                    </button>
+                </p>
+            </div>
+
+            
+
+            
+
+            <ul>
+                <li class="active flag-en" data-lang="en" role="option" aria-selected>
+                    <a href="/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="United States">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United States
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_gb" data-lang="en_gb" role="option">
+                    <a href="/uk/en/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="United Kingdom">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United Kingdom
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_ca" data-lang="en_ca" role="option">
+                    <a href="/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="English Canada">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            English Canada
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_au" data-lang="en_au" role="option">
+                    <a href="/au/en/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Australia">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Australia
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-fr" data-lang="fr" role="option">
+                    <a href="/fr/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Francais">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Francais
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-fr_ca" data-lang="fr_ca" role="option">
+                    <a href="/ca/fr/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Canada Français">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Canada Français
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-de" data-lang="de" role="option">
+                    <a href="/de/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Deutschland">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Deutschland
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-it" data-lang="it" role="option">
+                    <a href="/it/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Italia">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Italia
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-es" data-lang="es" role="option">
+                    <a href="/es/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="España">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            España
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-es_mx" data-lang="es_mx" role="option">
+                    <a href="/mx/es/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="México">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            México
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-pt_br" data-lang="pt_br" role="option">
+                    <a href="/br/pt/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Brasil">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Brasil
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ar" data-lang="ar" role="option">
+                    <a href="/ar/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Arabic">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Arabic
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ja" data-lang="ja" role="option">
+                    <a href="/ja/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="日本語">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            日本語
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ko" data-lang="ko" role="option">
+                    <a href="/ko/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="한국">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            한국
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-zh_cn" data-lang="zh_cn" role="option">
+                    <a href="/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="简体中文">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            简体中文
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-zh_tw" data-lang="zh_tw" role="option">
+                    <a href="/tw/zh/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="繁體中文">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            繁體中文
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+
+</div>
+            </div>
+
+            
+            <div class="cod-header_search" aria-expanded="false">
+                
+
+                
+
+                <form role="search" action="/blog/search">
+                    
+
+                    <button class="btn-search" type="submit" aria-label="Search">
+                        <img src="/content/dam/atvi/callofduty/cod-touchui/blog/common/search-icon.png" alt="Search"/>
+                    </button>
+                    <label for="search-input">Search</label>
+                    <input placeholder="Search Call of Duty News" type="search" id="search-input" name="search" spellcheck="false"/>
+                </form>
+            </div>
+
+            
+            <div class="cod-header_cta">
+                
+                <a href="/playnow/modernwarfare4" data-entext="Get Modern Warfare 4" aria-label="Get Modern Warfare 4">
+                    <span class="cod-header_cta-desktop">Get Modern Warfare 4</span>
+                    <span class="cod-header_cta-mobile">Get MW4</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+
+                <div id="mobile-sidebar" class="cod-header_mobile-sidebar"> 
+
+					<div class="cod-header_mobile-sidebar-inner-container">
+
+                        <div class="cod-header_mobile-sidebar_header">
+							<div class="cod-header_mobile-sidebar_header-back">
+
+                            </div>
+                            <button class="cod-header_mobile-sidebar_header-close">Close</button>
+                        </div>
+
+                        <div class="cod-header_mobile-sidebar_links">
+
+							<div class="menu-title"></div>
+							
+
+	 
+	
+
+	<ul class="cod-header_global-list" role="menu" aria-label="COD">
+		<li role="menuitem" aria-haspopup="true" data-index="0" class="dd" aria-expanded="false" data-menuname="Games">
+			<a data-entext="Games" aria-controls="submenu-games">Games <span class="expand-arrow"></span></a>
+    		<ul id="submenu-games" role="menu" aria-label="Games" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blackops7" data-entext="Black Ops 7">Black Ops 7 <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/blackops6" data-entext="Black Ops 6">Black Ops 6 <span class="expand-arrow"></span></a>
+
+</li>
+                <li role="menuitem">
+
+	<a href="/warzone" data-entext="COD: Warzone">COD: Warzone <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/mobile" data-entext="Call of Duty Mobile">Call of Duty Mobile <span class="expand-arrow"></span></a>
+
+</li>
+    		</ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="true" data-index="1" class="dd" aria-expanded="false" data-menuname="News">
+			<a data-entext="News" aria-controls="submenu-news">News <span class="expand-arrow"></span></a>
+            <ul id="submenu-news" role="menu" aria-label="News" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blog" data-entext="Blogs">Blogs <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/guides" data-entext="Guides">Guides <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/patchnotes" data-entext="Patch Notes">Patch Notes <span class="expand-arrow"></span></a>
+
+</li>
+            </ul>
+    	</li>
+		<li role="menuitem" data-index="2" aria-haspopup="false" data-menuname="Store">
+			
+
+	<a href="/store" data-entext="Store">Store <span class="expand-arrow"></span></a>
+
+
+		</li>
+		<li role="menuitem" aria-haspopup="true" data-index="3" class="dd" aria-expanded="false" data-menuname="Esports">
+			<a data-entext="Esports" aria-controls="submenu-esports">Esports <span class="expand-arrow"></span></a>
+			<ul id="submenu-esports" role="menu" aria-label="Esports" class="nav-expand-content">
+            	<li role="menuitem">
+					<a href="https://www.callofdutyleague.com/en-us/" aria-label="Visit the Call of Duty League website" target="_blank" data-entext="Call of Duty League">Call of Duty League</a>
+				</li>
+            	<li role="menuitem">
+					
+
+	<a href="/mobile/esports" data-entext="Call of Duty Mobile World Championship">Call of Duty Mobile World Championship <span class="expand-arrow"></span></a>
+
+
+				</li>
+            	<li role="menuitem">
+					<a href="https://www.worldseriesofwarzone.com/" aria-label="Visit the World Series of Warzone website" target="_blank" data-entext="World Series of Warzone">World Series of Warzone</a>
+				</li>
+            </ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="false" data-index="4">
+			<a href="https://support.activision.com" data-entext="Support" aria-label="Visit the Activision Support website" target="_blank">Support</a>
+		</li>
+        
+    </ul>
+
+    <ul role="menu" id="cod-header_mobile-sidebar_secondary" aria-label="News" class="nav-expand-content">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+	</ul>
+
+
+
+                        </div>
+
+                        <div class="cod-header_mobile-sidebar_sso">
+
+							<div class="logged-out">
+                                <a class="sso-login" href="https://profile.callofduty.com/cod/login" data-entext="Login">Login</a>
+                                <span>|</span>
+                                <a href="https://profile.callofduty.com/cod/signup" class="sso-signup" aria-label="Sign up for a Call of Duty account" data-entext="Sign Up">Sign Up</a>
+                            </div>
+
+                            <div class="logged-in">
+                                <a class="sso-profile" href="https://profile.callofduty.com/cod/profile" aria-label="Visit your Call of Duty profile" data-entext="Profile">Profile</a>
+                                <span>|</span>
+                                <a class="sso-logout" href="https://profile.callofduty.com/do_logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                
+
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</section></div>
+
+
+
+
+
+<main id="main-content" class="article-layout-content" data-article-type="blog" data-article-layout="boxOut">
+    <div class="inner-container">
+        <div class="article-header-container">
+            
+            
+            
+            
+            
+
+            
+            
+    
+    
+
+    
+    <div class="graphics">
+        <div class="bg feature-img">
+            <img class="d-img" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-MAPS-MODES-TOUT.jpg"/>
+        </div>
+    </div>
+
+    
+    <div class="box-container">
+        
+        <h1 class="title">
+            Ready for Launch: Multiplayer Maps and Modes Confirmed
+        </h1>
+
+        <!--*/ date-bylyine */-->
+        <div class="bylines mobile-up">
+            
+            <p class="dateline">October 21, 2026</p>
+            <p class="byline">
+                by Call of Duty Staff
+            </p>
+        </div>
+
+        <!--*/ tags */-->
+        <div class="tags">
+            
+            
+            
+
+    <ul class="tile-list">
+
+        <li class="tile game-tile mw4">
+
+            
+            
+
+            
+            MW4
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+        </li>
+
+
+        <li class="tile tag-tile" data-value="news">
+			News
+        </li>
+<li class="tile tag-tile" data-value="news-announcements">
+			Announcements
+        </li>
+
+
+    </ul>
+
+
+        </div>
+    </div>
+
+        </div>
+
+        <div class="article-body-container">
+            
+            <div class="side-nav-wrapper">
+                
+                
+                
+                    
+                    
+
+	<div class="side-nav-wrapper_inner-container">
+
+        <h6>MULTIPLAYER: LAUNCH MAPS</h6>
+
+        <ul class="side-nav">
+            <li><a href="#Core">Core 6v6 Maps</a></li>
+        
+            <li><a href="#Ground">Ground War 32v32 Maps</a></li>
+        
+            <li><a href="#Gunfight">Gunfight 2v2 Maps</a></li>
+        
+            <li><a href="#Block">Kill Block</a></li>
+        </ul>
+	
+
+        <h6>MULTIPLAYER: LAUNCH MODES</h6>
+
+        <ul class="side-nav">
+            <li><a href="#Respawn">Respawn Modes</a></li>
+        
+            <li><a href="#Tactical">Round-Based Tactical Modes</a></li>
+        
+            <li><a href="#War">Ground War</a></li>
+        
+            <li><a href="#Party">Party Mode</a></li>
+        
+            <li><a href="#Grounds">Proving Grounds</a></li>
+        
+            <li><a href="#Modes">Pre-Season 1 Modes</a></li>
+        </ul>
+	</div>
+
+
+                
+            </div>
+
+            
+            
+
+            <div class="body-content">
+                
+                
+    
+    
+    
+    
+
+    
+    
+
+    <div style="display:none" data-game="mw4"></div>
+
+    <!--*/ date-bylyine */-->
+    <div class="bylines mobile-down">
+        <p class="dateline">October 21, 2026</p>
+        <p class="byline">by Call of Duty Staff</p>
+    </div>
+
+    <div class="cta tablet-down-grid">
+        
+        
+
+        
+        
+            
+    
+
+    
+
+    
+
+    
+        <a class="btn" id="post-buy-btn" data-label="mw4" data-action="preorder mw4" href="https://www.callofduty.com/playnow/modernwarfare4">
+            <span class="mobile-up" style="text-wrap-style: balance">Get MW4</span>
+            <span class="mobile-down">Get MW4</span>
+        </a>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+    
+
+        
+
+        
+        
+
+        
+    </div>
+
+    <p class="subtitle">Prepare for the October 23 release of Modern Warfare 4 with intel on every Multiplayer map and mode arriving at launch.</p>
+
+    
+
+
+                
+                <div class="body-content-parsys">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-rich-text/clientlibs.da40d66e958bd6739f4759a2d6d0b0a3.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/components/article-rich-text/clientlibs.ce9412f9a242be04bd31ef61f3c00b8a.js"></script>
+
+
+
+
+
+
+<style>
+    .article_rich_text-44662840 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text-44662840 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text-44662840 ">
+
+    <div class="cmp-text">
+        <h2>Multiplayer: Launch Maps<i></i></h2>
+<p> </p>
+<p><i>Modern Warfare 4</i> launches with 12 Core 6v6 maps (plus Shipment arriving shortly after launch on October 27), three large-scale 32v32 Ground War maps, four 2v2 Gunfight maps, and the modular battleground, Kill Block, supporting 3v3 and 10v10 Gunfight.<br />
+<br />
+Here’s a look at all of the maps, including Tac-Map displays for each of the Core 6v6 and Ground War 32v32 maps:</p>
+<p> </p>
+<p> </p>
+<h3><a id="Core"></a>Core 6v6 Maps</h3>
+<p> </p>
+<p> </p>
+<h4>Cachette</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-001.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-001.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="atvi-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+<script src="/apps/atvi/global/components/content/atvi-rich-text/clientlibs.7af60f546174807bb097e817806852f8.js"></script>
+
+
+
+
+<div>
+<div class="cmp-text">
+    <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>On the outskirts of a French rail terminal, an abandoned wine warehouse and derelict mechanic’s garage have been converted into a covert armory.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/cachette">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Coal</h4>
+
+</div>
+
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-002.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-002.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1851463273--626755033 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1851463273--626755033 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1851463273--626755033 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>On the outskirts of a French rail terminal, an abandoned wine warehouse and derelict mechanic’s garage have been converted into a covert armory.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/coal">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Lithium</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-003.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-003.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_271750064--574803231 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_271750064--574803231 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_271750064--574803231 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>Deep within a rural Mexican state beneath the Sierra Mountains, <i>Corporaci</i>ó<i>n Mexicana de Litio’s</i> Lithium processing refinery has come under attack, transforming the site into an active combat zone.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/lithium">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Lotus</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-004.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-004.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1092501961-239824349 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1092501961-239824349 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1092501961-239824349 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>A South Korean fishing village in the aftermath of an amphibious assault, its market, hostel, boathouse, gardens, and residential blocks left scarred by the fight to reclaim it.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/lotus">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Mumbai</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-005.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-005.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1592231835--290631314 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1592231835--290631314 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1592231835--290631314 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>A fugitive’s hideout hidden inside a dense residential district centered around a Victorian market, with a rail line cutting through tightly packed residential blocks. </p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/mumbai">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Munition</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-006.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-006.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_623866745--1829025424 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_623866745--1829025424 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_623866745--1829025424 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>An active North Korean command facility with a large munitions depot, monitoring rooms, a linked skybridge, crane, water tower, and multiple hangars.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/munition">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Nautical</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-007.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-007.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1671770674--2029434583 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1671770674--2029434583 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1671770674--2029434583 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>At dawn, a South Korean ferry pulls away from a major conflict zone as debris litters the decks and fires burn across the starboard side and bow.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/nautical">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Reactor U92</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-008.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-008.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1372753707--16291731 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1372753707--16291731 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1372753707--16291731 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>A South Korean reactor complex has gone nuclear. Electrical damage arcs across the large concave command room, while the boiling containment pool appears to be the epicenter of a massive meltdown.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/reactor-u92">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Rooftops</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-009.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-009.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1755945201-577104934 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1755945201-577104934 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1755945201-577104934 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>The snow-lined rooftops of New York’s “Hotel Times West” create combat opportunities across a rooftop greenhouse, HVAC platforms, boiler room, patio, skylights, pigeon coop, and laundry room.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/rooftops">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Sentry</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-010.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-010.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1244303999--1781392917 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1244303999--1781392917 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1244303999--1781392917 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>An assault on a Russian military base under whiteout conditions sparks firefights across the maintenance garage, generator room, and substation surrounding a central command center and partly destroyed barracks.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/sentry">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Silkworm</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-011.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-011.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_518385250--1763163470 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_518385250--1763163470 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_518385250--1763163470 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>Infiltrate a dense, urban South Korean shopping district with alley access around perimeter apartments, as the action centers on a well-stocked convenience store, gaming den, and central subway entrance.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/silkworm">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Transit 213</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-012.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-012.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_28786020-1457331910 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_28786020-1457331910 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_28786020-1457331910 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 6v6</i></p>
+<p> </p>
+<p>An overgrown central parking lot in western India packed with brightly colored buses in various states of dereliction, flanked by a repair shop and small gas station and surrounded by construction projects and high-rise tenement blocks.</p>
+<p> </p>
+<p>Check out the interactive Tac Map <a href="/guides/modernwarfare4/multiplayer-maps/launch/transit-213">here</a>.</p>
+<p> </p>
+<p> </p>
+<h4>Shipment</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-013.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-013.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_85965374-717132796 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_85965374-717132796 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_85965374-717132796 ">
+
+    <div class="cmp-text">
+        <p><i>Post-Launch Map · 6v6</i></p>
+<p> </p>
+<p>Shipment returns! Arriving shortly after launch on October 27, the infamous small map is set on a Russian harbor, hemmed in between the water and the concrete panel buildings making up the urban landscape around it. The map itself is true to form with a classic layout and appearance that players will be right at home with, enhanced by <i>Modern Warfare 4</i>’s visual and gameplay improvements.</p>
+<p> </p>
+<p> </p>
+<h3><a id="Ground"></a>Ground War 32v32 Maps</h3>
+<p> </p>
+<h4>Imjin Farmland</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-014.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-014.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_708378150-1468216752 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_708378150-1468216752 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_708378150-1468216752 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 32v32</i></p>
+<p> </p>
+<p>Battle across the rural outskirts of Hajin, where open fields, waterways, scattered farms, and the large-scale mill combine with roads and rail lines to create a combat zone suited to long sightlines, vehicle maneuvering, and coordinated assaults on key strongholds.</p>
+<p> </p>
+<p> </p>
+<h4>Wolves Stadium</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-015.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-015.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_409560483--755751338 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_409560483--755751338 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_409560483--755751338 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 32v32</i></p>
+<p> </p>
+<p>Fight through the heart of Hajin in a dense urban environment centered on the Wolves Stadium. Multi-story buildings, transit lines, tunnels, rooftops, and surrounding hillsides create a highly versatile arena of battle where every route offers multiple ways to advance.</p>
+<p> </p>
+<p> </p>
+<h4>Forest</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-016.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-016.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1511661576--2118431378 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1511661576--2118431378 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1511661576--2118431378 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 32v32</i></p>
+<p> </p>
+<p>Positioned between the Imjin Farmlands and Wolves Stadium, Forest challenges Operators to battle over and around a wooded hillside. A network of streets, off-road paths, and the southern train tracks provide room for vehicles to navigate the area, while points of interest like the guard tower at the top of the hill, the gas station, and the barracks mark key objective points that can be used to defend against unseen attackers behind the tree line.</p>
+<p> </p>
+<p> </p>
+<h3><a id="Gunfight"></a>Gunfight 2v2 Maps</h3>
+<p> </p>
+<h4>Cafe</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-017.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-017.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_523690285--76242127 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_523690285--76242127 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_523690285--76242127 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 2v2</i></p>
+<p> </p>
+<p>Deploy to a scenic courtyard in Paris featuring a theater, magazine kiosk, and a central fountain that blocks views down the middle. Climb up to the statue on top for a better view or try your luck on the outer perimeter where there’s sparse cover but longer sightlines.</p>
+<p> </p>
+<p> </p>
+<h4>Library</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-018.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-018.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_51218758-323693156 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_51218758-323693156 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_51218758-323693156 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 2v2</i></p>
+<p> </p>
+<p>Disturb the peace in this wood paneled state library that packs tactical opportunities into a tight space. Watch for enemies lurking behind bookshelves and rushing through the center. Take the stairs to get up on the center walkway with views over both sides of the map.</p>
+<p> </p>
+<p> </p>
+<h4>NYC</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-019.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-019.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_525712482-1720067719 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_525712482-1720067719 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_525712482-1720067719 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 2v2</i></p>
+<p> </p>
+<p>Pack warm for a wintry night in the thick of downtown. A large stage dominates the center surrounded by stands, equipment, and vendors. Weave between objects on the ground to flank enemies or climb up to one of the many scattered vantage points throughout.</p>
+<p> </p>
+<p> </p>
+<h4>Smuggler</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-020.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-020.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1406129548--2057837743 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1406129548--2057837743 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1406129548--2057837743 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 2v2</i></p>
+<p> </p>
+<p>Take the fight to a rail yard where several train cars are parked on the tracks. Battle in, around, and on top of them with ladders giving access to the roof. For a closer fight, head into the warehouse on either side or move out to the ends where there’s more open space to move around.</p>
+<p> </p>
+<p> </p>
+<h4><a id="Block"></a>Kill Block<i></i></h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-021.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-021.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1805884916--1379424707 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1805884916--1379424707 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1805884916--1379424707 ">
+
+    <div class="cmp-text">
+        <p><i>Launch Map · 3v3 / 10v10</i></p>
+<p> </p>
+<p>The Westbridge Training Facility — AKA Kill Block — is a modular Multiplayer battleground featuring reconfiguring combat layouts. Designed as a live-fire training environment, Kill Block reconfigures between rounds, forcing players to reassess sightlines, routes, and combat spaces. With more than 500 combinations, no two Kill Block deployments play out the same.</p>
+<p> </p>
+<p>Some map sections are entirely new, while others draw inspiration from iconic locations across <i>Modern Warfare</i> history including Crash, Highrise, and Shoot House, appearing in randomized placements each match. Supports 3v3 and 10v10 Gunfight at launch.</p>
+<p> </p>
+<p> </p>
+<h2><span class="line-fade">Multiplayer: Launch Modes</span><u><i></i></u></h2>
+<p> </p>
+<p>Play over a dozen Multiplayer modes at launch, including a variety of Standard, Alternate, and Hardcore variants, plus a Mobility Course designed to help you master the <i>Modern Warfare 4</i> movement system.</p>
+<p> </p>
+<p><b>NOTE: </b>Hardcore rules include a limited HUD, friendly fire, and reduced health with no regeneration.</p>
+<p> </p>
+<p>The available game modes at launch include:</p>
+<p> </p>
+<h3> </h3>
+<h3><a id="Respawn"></a>Respawn Modes</h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-image-text/clientlibs.036f2d88ac9daca8ff15d76ed79f5191.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/components/article-image-text/clientlibs.d41d8cd98f00b204e9800998ecf8427e.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-022L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-022L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>New Mode: Inflation</h4>
+<p><i>Standard Mode · Core · Hardcore</i></p>
+<p><i>Match time: 10 Minutes · Score Limit: N/A · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-022.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-022.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1811457385-991134856 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1811457385-991134856 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1811457385-991134856 ">
+
+    <div class="cmp-text">
+        <p>Eliminate enemies and collect their bounty of cash, but the more wealth you carry, the greater the target on your back. Players who reach the High Value Target threshold will have their position revealed to friends and foes alike, turning Inflation into a balance of hunting down enemy HVTs while protecting your own.<br />
+</p>
+<p> </p>
+<p>Eliminated players drop a portion of their cash, with an Overtime that activates in the final minutes setting up bigger cash multipliers for wild late game swings. The team with the most cash at the end wins.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-023L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-023L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>New Mode: Hijack</h4>
+<p><i>Standard Mode · Core · Hardcore</i><br />
+</p>
+<p><i>Match time: 4 Minutes per Round · Score Limit: 300 · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-023.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-023.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1072387048-999470883 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1072387048-999470883 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1072387048-999470883 ">
+
+    <div class="cmp-text">
+        <p>Teams fight for control of a single Data Spike that they can carry, throw, and pass to teammates on the way to the enemy Comm Station. Plant the Spike to score points over time and earn a bonus if the upload is completed, requiring a sustained defense of the area after planting to prevent the enemy from aborting the data transfer.<br />
+</p>
+<p> </p>
+<p>Teams swap sides between rounds and the Data Spike occasionally resets to the center when dropped and not picked up in time, when the spike is thrown out of bounds, or after a successful defuse.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1906117251" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-024L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-024L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Frontline</h4>
+<p><i>Standard Mode · Core</i></p>
+<p><i>Match time: 10 Minutes · Score Limit: 100 · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1595320782--1895412537 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1595320782--1895412537 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1595320782--1895412537 ">
+
+    <div class="cmp-text">
+        <p>Push the line in this team-based respawn mode where players always deploy from their team’s base. Eliminate enemies to score, with eliminations earned outside of the base counting for more, encouraging teams to push forward and spread out through the map. Players gain a small window of invincibility after spawning and teams change sides once one team earns half of the max score limit. The first team to reach the score limit wins.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1619547740" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-025L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-025L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Team Deathmatch</h4>
+<p> </p>
+<p><i>Standard Mode · Core · Hardcore</i></p>
+<p><i>Match time: 10 Minutes · Score Limit: 100 · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-025.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-025.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_773955783-810280453 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_773955783-810280453 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_773955783-810280453 ">
+
+    <div class="cmp-text">
+        <p>Eliminate enemy players until the score limit is reached to win.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1470003095" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-026L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-026L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Domination</h4>
+<p> </p>
+<p><i>Standard Mode · Core · Hardcore</i></p>
+<p><i>Match time: Unlimited · Score Limit: 200 · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1017476937--697220970 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1017476937--697220970 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1017476937--697220970 ">
+
+    <div class="cmp-text">
+        <p>Capture, hold, and defend objectives to earn points. First team to the score limit wins.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1346798230" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-027L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-027L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Hardpoint</h4>
+<p> </p>
+<p><i>Standard Mode · Core · Hardcore</i></p>
+<p><i>Match time: 5 Minutes · Score Limit: 250 · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-027.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-027.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1819589564--467309133 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1819589564--467309133 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1819589564--467309133 ">
+
+    <div class="cmp-text">
+        <p>Capture the rotating Hardpoint and hold it against attack. The first team to reach the score limit wins.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_2090179395" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-028L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-028L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Kill Confirmed</h4>
+<p> </p>
+<p><i>Standard Mode · Core · Hardcore</i></p>
+<p><i>Match time: 10 Minutes · Score Limit: 75 · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-028.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-028.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_38284025--1238030383 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_38284025--1238030383 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_38284025--1238030383 ">
+
+    <div class="cmp-text">
+        <p>Recover dog tags to score for your team and deny enemy scores.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1626205255" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-029L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-029L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Free-For-All</h4>
+<p> </p>
+<p><i>Standard Mode · Core · Hardcore</i></p>
+<p><i>Match time: 10 Minutes · Score Limit: 30 · Party Size: 1</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-029.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-029.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_179098048--453725615 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_179098048--453725615 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_179098048--453725615 ">
+
+    <div class="cmp-text">
+        <p>Eliminate everyone. The first player to reach the score limit ends the game. The top three players win.<br />
+</p>
+<p> </p>
+<p> </p>
+<h3><a id="Tactical"></a>Round-Based Tactical Modes</h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_514270126" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-030L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-030L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>New Mode: Collateral</h4>
+<p> </p>
+<p><i>Standard Mode · Core</i></p>
+<p><i>Match time: 2 Minutes per Round · Score Limit: 6 · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-030.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-030.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_968047530--368448781 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_968047530--368448781 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_968047530--368448781 ">
+
+    <div class="cmp-text">
+        <p>Start with a Pistol and $800 and earn extra cash to spend on better gear between rounds in this exciting new mode blending Search &amp; Destroy mechanics with a Buy Phase system that lets players improve their loadouts as the match progresses. Teams alternate between attacking and defending two bomb sites, and the better you do, the more cash you’ll earn to spend during the pre-round Buy Phase. Get rewarded for planting and defusing bombs, eliminating players — with varying levels of payout for different kinds of kills — and winning the round.<br />
+</p>
+<p> </p>
+<p>There are no respawns and no custom loadouts. When you die, you lose your loadout and start over, but you keep the cash you’ve earned. The Buy Menu features the following options, including the ability for teams to pitch in for a UAV going into the next round:</p>
+<p> </p>
+<ul>
+<li><b>Armor and Perks: </b>Armor Vest, Battle Hardened, Lethal Reach, Fast Hands, Ghost<b></b></li>
+<li><b>Equipment: </b>Flash Grenade, Molotov Cocktail, Frag Grenade, Stim, Smoke Wall, Riot Shield</li>
+<li><b>Pistols: </b>Krait P68<b> </b>Silenced Pistol, Mojave .357Revolver, Sang 9mm Akimbo Pistols, .50 GS Power Pistol</li>
+<li><b>Standard Issue: </b>Rezi 12<b> </b>Shotgun, FiNN Light Machine Gun, Oris 8.6 Marksman Rifle, X-58 Nyx Silenced SMG, Wz. 55 Striga Agile SMG</li>
+<li><b>Tier 1: </b>MAR-9 Marksman Rifle, Kastov 762 High Damage Rifle, Hyeon Burst Assault Rifle, M4 Silenced Rifle, KG-7 Vulcan Sniper Rifle</li>
+<li><b>Team Buy: </b>UAV</li>
+</ul>
+<p> </p>
+<p>When purchasing new weapons, drop some extra cash for an upgrade, adding the displayed attachments to the weapon to further improve its lethality.</p>
+<p> </p>
+<p>Every dollar counts and every decision matters. The first team to take six rounds wins the match.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1547419970" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-031L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-031L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Search &amp; Destroy</h4>
+<p> </p>
+<p><i>Standard Mode · Core · Hardcore</i></p>
+<p><i>Match time: 2 Minutes per Round · Score Limit: 6 · Party Size: 1-6</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-031.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-031.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_18005892--493292534 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_18005892--493292534 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_18005892--493292534 ">
+
+    <div class="cmp-text">
+        <p>The classic high-stakes, round-based tactical game mode where teams alternate between attacking and defending two bomb sites. There are no respawns here, turning every encounter into a high-tension fight. Win the round by planting or defusing the bomb, or alternately by eliminating the entire enemy team.<br />
+</p>
+<p> </p>
+<p>Planting and defusing the bomb leaves the acting Operator defenseless for several seconds, so bring backup and plan your objective plays accordingly. The first team to win six rounds wins the match.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1281990013" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-032L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-032L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Gunfight</h4>
+<p> </p>
+<p><i>Standard Mode · Core · 2v2 / 3v3 / 10v10</i></p>
+<p><i>Match time: 50 Seconds per Round · Score Limit: 6 · Party Size: 2, 3 or 10</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-032.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-032.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1946701994-340792109 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1946701994-340792109 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1946701994-340792109 ">
+
+    <div class="cmp-text">
+        <p>Eliminate the enemy or secure the Overtime Flag. All Operators begin each round with the same Loadout which changes every two rounds. The first side to reach the round limit wins the match.<br />
+</p>
+<p><b> </b></p>
+<p> </p>
+<h3><a id="War"></a>Ground War</h3>
+<h4> </h4>
+<h4>New Mode: Combat Outpost</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-033.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-033.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_2024383004--1841238931 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_2024383004--1841238931 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_2024383004--1841238931 ">
+
+    <div class="cmp-text">
+        <p><i>Alternate Mode · Core</i></p>
+<p><i>Match time: 20 Minutes · Score Limit: 1500 · Party Size: 4, 32v32</i></p>
+<p> </p>
+<p>Combat Outpost reimagines Domination for Ground War, expanding the familiar three-flag battle into a large-scale conflict across a sprawling battleground. Capture Outposts to earn a steady stream of points while expanding your team's available spawn locations, allowing friendly forces to reinforce the front line and maintain pressure across the map.<br />
+</p>
+<p> </p>
+<p>The battle doesn't end once an Outpost is secured. Operators can reinforce captured positions to unlock increasingly powerful team rewards, from Local UAV coverage and a JLTV airdrop to a Light Tank delivered straight to your Headquarters. With Capture and Reinforce objectives often overlapping, Combat Outpost rewards teams who can seize territory, defend key positions, and leverage heavy ordinance.</p>
+<p> </p>
+<p> </p>
+<h3><a id="Party"></a>Party Mode</h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1916153000" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-034L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-034L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Gun Game</h4>
+<p> </p>
+<p><i>Alternate Mode · Core</i></p>
+<p><i>Match time: 10 Minutes · Score Limit: 15 · Party Size: 1</i></p>
+</div>
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_37541169--2043428979 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_37541169--2043428979 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_37541169--2043428979 ">
+
+    <div class="cmp-text">
+        <p>Eliminate players with your weapons to advance to the next weapon. First to eliminate with each weapon wins.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1052991055-1981337218 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1052991055-1981337218 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1052991055-1981337218 ">
+
+    <div class="cmp-text">
+        <h3>Proving Grounds</h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1964506645" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-035L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-035L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><h4>Proving Grounds</h4>
+<p> </p>
+<p><i>Launch</i></p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-035.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-035.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_965340191-1349682731 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_965340191-1349682731 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_965340191-1349682731 ">
+
+    <div class="cmp-text">
+        <p><a id="Grounds"></a>Master the <i style="">Modern Warfare 4</i><span style=""> movement system in the Proving Grounds, a dedicated training course that will guide you through movement Tutorials and timed Courses. Strive for an S Rating in every Course and take those skills into Multiplayer, turning you into a formidable force before you’ve even played your first match.</span></p>
+<p> </p>
+<p> </p>
+<h3><a id="Modes"></a>Pre-Season 1 Modes</h3>
+<p> </p>
+<p>Plus, look out for two extra Multiplayer modes arriving just in time for Halloween in the leadup to Season 1, including:</p>
+<p> </p>
+<p> </p>
+<h4>Possession (Pre-Season 1)</h4>
+<p><i>New Mode</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_1454849841" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-036L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-036L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><p>For the Halloween season, Possession is a fast, visceral party mode moshpit. Eliminate enemy players to possess them, transmigrating to their location and stealing their Loadout. Eliminate enemies to fly across the map to get on the Hardpoint, or to clear a Search and Destroy bombsite. But beware, you’ll always possess an eliminated enemy, so check your targets before committing to the kill.</p>
+</div>
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_431720066-1721177830 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_431720066-1721177830 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_431720066-1721177830 ">
+
+    <div class="cmp-text">
+        <h4>Infected (Pre-Season 1)<br />
+</h4>
+<p><i>Returning Mode</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c_845641064" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-037L.png" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-037L.png" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><p>It’s Survivors vs. the Infected in this team-based party mode where one player is randomly assigned to the Infected team at the start of the match. Every time the Infected player eliminates a Survivor, that player joins the swarm of the Infected. If you’re Infected, eliminate as many as you can to bolster your ranks. If you’re a Survivor, hold out as long as you can against the hordes of Infected.</p>
+</div>
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_591198436-1615582605 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_591198436-1615582605 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_591198436-1615582605 ">
+
+    <div class="cmp-text">
+        <h3>Pre-order Modern Warfare 4 Today<br />
+</h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-038.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-maps-modes/MW4-RFLMAPSMODES-038.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1823115960-124349837 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1823115960-124349837 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1823115960-124349837 ">
+
+    <div class="cmp-text">
+        <p>Stay tuned to the latest official <i>Modern Warfare 4</i> information by checking the Call of Duty Blog through launch and beyond.</p>
+<p> </p>
+<p>Pre-orders are available now at participating retailers, in-game, on platform stores, or at <a href="https://www.callofduty.com/playnow/modernwarfare4">CallofDuty.com</a>.</p>
+<p> </p>
+<p> </p>
+<p><i>©/TM/®</i> <i>2026 Activision Publishing, Inc.</i></p>
+<p><i> </i></p>
+<p><i>For more information, please visit </i><a href="http://www.callofduty.com/"><i>www.callofduty.com</i></a><i> and </i><a href="http://www.youtube.com/callofduty"><i>www.youtube.com/callofduty</i></a><i>, and follow </i><a href="https://twitter.com/activision"><i>@Activision,</i></a><i> </i><a href="https://twitter.com/CallofDuty"><i>@CallofDuty,</i></a><i> </i><a href="https://x.com/CODLiveSeasons"><i>@CODLiveSeasons</i></a><i>, and </i><a href="https://x.com/InfinityWard">@InfinityWard</a><i> on X, Instagram, and Facebook. For Call of Duty Updates, follow </i><a href="https://twitter.com/CODUpdates"><i>@CODUpdates</i></a><i> on X.</i></p>
+<p> </p>
+<p><i>Join </i><a href="http://discord.gg/CallofdutyOfficial"><i>Call of Duty's Official Discord</i></a><i> to get the latest updates and maybe even meet your next squadmate!</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+
+                
+                <div class="top-cta-container">
+                    <div class="sideline left"></div>
+                    <div class="top-cta">
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <a href="#main-content" class="atvi-cta-item">Back to Top</a>
+                    </div>
+                    <div class="sideline right"></div>
+                </div>
+            </div>
+
+            
+            <div class="side-cta-wrapper">
+
+                <div class="cta">
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+
+                    
+                    
+                        
+                        
+                        
+
+                        
+                        <a class="ad-banner-cta" href="https://www.callofduty.com/playnow/modernwarfare4">
+                            <div class="ad-banner-img-wrapper">
+                                <img alt="ad image" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/Rex_Reveal_Blog-Item.webp"/>
+                            </div>
+
+                            
+                                
+    
+
+    
+
+    
+
+    
+        <span class="btn" id="post-buy-btn" data-label="mw4" data-action="preorder mw4" href="https://www.callofduty.com/playnow/modernwarfare4">
+            <span class="mobile-up" style="text-wrap-style: balance">Get MW4</span>
+            <span class="mobile-down">Get MW4</span>
+        </span>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+    
+
+                            
+                        </a>
+
+                        
+                        
+
+                        
+                        
+                        
+
+                        
+                        
+
+                        
+                        
+                    
+                    
+
+                    
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="related-wrapper">
+
+
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/promotions/verdansk-replay/components/pages/home/article-related-posts/clientlibs.22d0c191430b22422469cf2e74935a0b.css" type="text/css">
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-related-posts/clientlibs.22d0c191430b22422469cf2e74935a0b.css" type="text/css">
+<script src="/apps/atvi/callofduty/promotions/verdansk-replay/components/pages/home/article-related-posts/clientlibs.627477bc2256c1f38115f2083ac1f5ec.js"></script>
+<script src="/apps/atvi/callofduty/editorial/components/article-related-posts/clientlibs.991f23139c8d212e29348dc525a77969.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article-related-posts" class="article-related-posts-container ">
+    <div class="section-header">
+        <h2>Related Articles</h2>
+    </div>
+
+    <div class="news-list">
+        <ul>
+            <li>
+    
+    
+    
+    
+    
+
+	
+	
+        <div class="blog-card-item blog-card-md " data-game="mw4" data-tag="news,news-announcements">
+	
+
+        <div class="card-inner">
+
+            <div class="graphics">
+
+				
+                
+
+                    <a data-produrl="https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now" href="/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now" aria-labelledby="title-https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now">
+
+                
+
+                <div class="bg">
+
+                    
+                	
+
+                    
+                    
+                        
+
+                        <img aria-hidden="true" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/campaign-live/MW4-CAMPAIGNLIVE-TOUT.jpg" alt="Modern Warfare 4: Campaign Now Live" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/campaign-live/MW4-CAMPAIGNLIVE-TOUT.jpg" class="blog-image"/>
+                    
+
+                </div>
+
+                
+					</a>
+                
+            </div>
+
+            <div class="text">
+
+                <div class="date-line">
+					
+    
+
+    <ul class="game-list">
+        <li class="game-tile mw4">
+
+			
+            
+
+			
+            <a href="https://www.callofduty.com/blog/modernwarfare4">MW4</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    </ul>
+
+
+					
+
+    
+         
+    
+        
+    
+        <div data-month="10" data-loc="en" data-date="October 16, 2026" data-date-loc="October 16, 2026" class="news-published">
+            <span class="date-ph" data-i18n-template="{0} days ago">...</span> 
+        </div>
+    
+
+                </div>
+
+                <div class="title" id="title-https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now">
+                    
+
+                        <a href="/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now">
+							Modern Warfare 4: Campaign Now Live
+						</a>
+                    
+                </div>
+
+                
+
+                
+
+    <ul class="tag-list">
+        <li class="tag-item" data-value="news">
+            
+            News
+        </li>
+    
+        <li class="tag-item" data-value="news-announcements">
+            
+            Announcements
+        </li>
+    </ul>
+
+
+
+            </div>
+        </div>
+    </div>
+
+</li>
+            <li>
+    
+    
+    
+    
+    
+
+	
+	
+        <div class="blog-card-item blog-card-md " data-game="mw4" data-tag="news,news-announcements,dmz">
+	
+
+        <div class="card-inner">
+
+            <div class="graphics">
+
+				
+                
+
+                    <a data-produrl="https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class" href="/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class" aria-labelledby="title-https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class">
+
+                
+
+                <div class="bg">
+
+                    
+                	
+
+                    
+                    
+                        
+
+                        <img aria-hidden="true" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-ops-and-weapons/MW4-RFL-OPS-WEAPONS-TOUT.jpg" alt="Modern Warfare 4: Operators and Weapons Full Details" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-ops-and-weapons/MW4-RFL-OPS-WEAPONS-TOUT.jpg" class="blog-image"/>
+                    
+
+                </div>
+
+                
+					</a>
+                
+            </div>
+
+            <div class="text">
+
+                <div class="date-line">
+					
+    
+
+    <ul class="game-list">
+        <li class="game-tile mw4">
+
+			
+            
+
+			
+            <a href="https://www.callofduty.com/blog/modernwarfare4">MW4</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    </ul>
+
+
+					
+
+    
+         
+    
+        
+    
+        <div data-month="10" data-loc="en" data-date="October 19, 2026" data-date-loc="October 19, 2026" class="news-published">
+            <span class="date-ph" data-i18n-template="{0} days ago">...</span> 
+        </div>
+    
+
+                </div>
+
+                <div class="title" id="title-https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class">
+                    
+
+                        <a href="/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class">
+							Modern Warfare 4: Operators and Weapons Full Details
+						</a>
+                    
+                </div>
+
+                
+
+                
+
+    <ul class="tag-list">
+        <li class="tag-item" data-value="news">
+            
+            News
+        </li>
+    
+        <li class="tag-item" data-value="news-announcements">
+            
+            Announcements
+        </li>
+    
+        <li class="tag-item" data-value="dmz">
+            
+            DMZ
+        </li>
+    </ul>
+
+
+
+            </div>
+        </div>
+    </div>
+
+</li>
+            <li>
+    
+    
+    
+    
+    
+
+	
+	
+        <div class="blog-card-item blog-card-md " data-game="mw4" data-tag="news,news-announcements,dmz">
+	
+
+        <div class="card-inner">
+
+            <div class="graphics">
+
+				
+                
+
+                    <a data-produrl="https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige" href="/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige" aria-labelledby="title-https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige">
+
+                
+
+                <div class="bg">
+
+                    
+                	
+
+                    
+                    
+                        
+
+                        <img aria-hidden="true" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-progression/MW4-RFL-PROGRESSION-TOUT.jpg" alt="Modern Warfare 4: Progression and Prestige" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/rfl-progression/MW4-RFL-PROGRESSION-TOUT.jpg" class="blog-image"/>
+                    
+
+                </div>
+
+                
+					</a>
+                
+            </div>
+
+            <div class="text">
+
+                <div class="date-line">
+					
+    
+
+    <ul class="game-list">
+        <li class="game-tile mw4">
+
+			
+            
+
+			
+            <a href="https://www.callofduty.com/blog/modernwarfare4">MW4</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    </ul>
+
+
+					
+
+    
+         
+    
+        
+    
+        <div data-month="10" data-loc="en" data-date="October 19, 2026" data-date-loc="October 19, 2026" class="news-published">
+            <span class="date-ph" data-i18n-template="{0} days ago">...</span> 
+        </div>
+    
+
+                </div>
+
+                <div class="title" id="title-https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige">
+                    
+
+                        <a href="/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige">
+							Modern Warfare 4: Progression and Prestige
+						</a>
+                    
+                </div>
+
+                
+
+                
+
+    <ul class="tag-list">
+        <li class="tag-item" data-value="news">
+            
+            News
+        </li>
+    
+        <li class="tag-item" data-value="news-announcements">
+            
+            Announcements
+        </li>
+    
+        <li class="tag-item" data-value="dmz">
+            
+            DMZ
+        </li>
+    </ul>
+
+
+
+            </div>
+        </div>
+    </div>
+
+</li>
+        </ul>
+    </div>
+</div>
+
+
+</div>
+    </div>
+
+    
+
+    
+    
+    <!-- Author-only publishing panel -->
+        
+    
+    
+</main>
+
+
+
+
+    <div class="atvi-xfpage page basicpage">
+
+<section class="experience-fragment-container ">
+	
+
+	
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="cod-footer aem-GridColumn aem-GridColumn--default--12">            
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/global/components/structure/v2023/cod-footer/clientlibs.50f892f087b18204e7590fc75a2edfea.css" type="text/css"><script type="text/javascript" src="/apps/atvi/callofduty/global/components/structure/v2023/cod-footer/clientlibs.fe79ab00f5d0e5fad2180abf8b46135f.js" defer></script>
+
+
+
+
+
+
+
+<footer role="contentInfo" class="cod-global-footer ">
+
+	<div class="inner-footer">
+
+		<div class="legal-links">
+			
+                <ul>
+                    <li>
+						<a href="https://www.activision.com/legal" target="_blank">
+                        	Legal
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/terms-of-use" target="_blank">
+                        	Terms of Use
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/privacy-policy" target="_blank">
+                        	Privacy Policy
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://careers.activision.com" target="_blank">
+                        	Careers
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/cookie-policy" target="_blank">
+                        	Cookie Policy
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://support.activision.com" target="_blank">
+                        	Support
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.callofduty.com/values" target="_blank">
+                        	Code of Conduct
+                    	</a>
+					</li>
+                </ul>
+            
+		</div>
+
+		<div class="studio-links">
+			
+                <ul>
+                    <li class="atvi-logo">
+                        <a href="https://www.activision.com" target="_blank" aria-label="Visit the Activision website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/activision-logo.png" alt="Activision logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="treyarch-logo">
+                        <a href="https://www.treyarch.com" target="_blank" aria-label="Visit the Treyarch website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/treyarch-logo.png" alt="Treyarch Logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="shg-logo">
+                        <a href="https://www.sledgehammergames.com" target="_blank" aria-label="Visit the Sledgehammer Games website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/shg-logo.png" alt="Sledgehammer Games Logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="hms-logo">
+                        <a href="https://www.highmoonstudios.com" target="_blank" aria-label="Visit the Highmoon Studios website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/high-moon-logo.png" alt="High Moon Studios logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="digital-logo">
+                        <a href="https://www.digital-legends.com" target="_blank" aria-label="Visit the Digital Legends Entertainment website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/digital-legends-logo.png" alt="Digital Legends Entertainment logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="shanghai-logo">
+                        <a href="https://www.activision.com/company/locations/shanghai" target="_blank" aria-label="Visit the Activision Shanghai Studio profile page">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/atvi-shanghai-logo.png" alt="Shanghai Studio logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="iw-logo">
+                        <a href="https://www.infinityward.com" target="_blank" aria-label="Visit the Infinity Ward website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/iw-logo-white.webp" alt="Infinity Ward logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="raven-logo">
+                        <a href="https://www.ravensoftware.com" target="_blank" aria-label="Visit the Raven Software website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/raven-logo.png" alt="Raven logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="solid-state-logo">
+                        <a href="https://www.activision.com/solidstate" target="_blank" aria-label="Visit the Solid State Studios website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/solid-state-logo.png" alt="Solid State Studios logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="dw-logo">
+                        <a href="https://www.demonware.net" target="_blank" aria-label="Visit the Demonware website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/demonware-logo.png" alt="Demonware logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="beenox-logo">
+                        <a href="https://www.beenox.com" target="_blank" aria-label="Visit the Beenox website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/beenox-logo.png" alt="Beenox logo" loading="lazy"/>
+                        </a>
+                    </li>
+                </ul>
+            
+		</div>
+
+        
+		<div class="rating-links">
+			<ul>
+                <li class="na-logo">
+                	<a target="_blank" class="esrb-pc" href="https://www.esrb.org/EPCConfirm/832/" aria-label="Visit the Activision ESRB Privacy Certified Profile">
+  <!-- <img
+              src="https://imgs.callofduty.com/content/dam/atvi/global/ratings/esrb/esrb-privacy.jpg"
+              alt="ESBR Privacy Certified Logo"
+              loading="lazy"
+            /> -->
+
+            <img src="/content/dam/atvi/activision/home/footer/Privacy_Certified_Globe_color_2022.png" alt="ESBR Privacy Certified Logo" loading="lazy"/>                    </a>
+                </li>
+				<li class="na-logo">
+                    
+						<a class="rating-logo" aria-label="Visit the rating board website" href="https://www.esrb.org"><img src="https://imgs.callofduty.com/content/dam/atvi/global/ratings/esrb/cod-hub-esrb-en.png" alt="Mature 17+: Blood and Gore, Intense Violence, Strong Language, Suggestive Themes, Use of Drugs, In-game Purchases / Users Interact" loading="lazy"/></a>
+					
+                </li>
+            </ul>
+		</div>
+
+		<div class="copyright">
+
+            
+            
+            <p>©/TM/<b>®</b> 2026 Activision Publishing, Inc.</p>
+
+
+			
+		</div>
+
+		<div class="cookie-settings">
+			<button id="ot-sdk-btn" aria-label="Configure cookie settings" class="ot-sdk-show-settings">Cookie Settings</button>
+		</div>
+
+		<div class="footer-locale-selector">
+			<div>
+    
+
+
+
+
+
+
+<div class="atvi-locale-selector  open-up " data-selectedLocale="en" role="navigation" aria-label="locale-selector.ariaLabel">
+    <h2 class="visually-hidden">Choose your region</h2>
+
+    <p class="cur-locale-selector-btn">
+        <button id="locale-selector-toggle" aria-haspopup="listbox" aria-controls="locale-selector-list" aria-expanded="false" class="flag-button flag-en" aria-label="Selected region - United States">
+            <span class="visually-hidden">Selected region -
+                United States</span>
+            <span class="flag-icon" aria-hidden="true">United States</span>
+            
+        </button>
+    </p>
+
+    <div class="locale-panel" id="locale-selector-list" role="listbox">
+        <div class="locale-panel-inner-container">
+            <div class="locale-panel-header">
+                <p class="selected-region-text">
+                    <span class="label">Selected region:</span>
+                    <span class="locale-string">United States</span>
+                </p>
+                <p class="close-btn">
+                    <button type="button" aria-label="Close Menu">
+                        <span class="visually-hidden">Close Menu</span>+
+                    </button>
+                </p>
+            </div>
+
+            
+
+            
+
+            <ul>
+                <li class="active flag-en" data-lang="en" role="option" aria-selected>
+                    <a href="/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="United States">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United States
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_gb" data-lang="en_gb" role="option">
+                    <a href="/uk/en/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="United Kingdom">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United Kingdom
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_ca" data-lang="en_ca" role="option">
+                    <a href="/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="English Canada">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            English Canada
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_au" data-lang="en_au" role="option">
+                    <a href="/au/en/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Australia">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Australia
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-fr" data-lang="fr" role="option">
+                    <a href="/fr/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Francais">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Francais
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-fr_ca" data-lang="fr_ca" role="option">
+                    <a href="/ca/fr/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Canada Français">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Canada Français
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-de" data-lang="de" role="option">
+                    <a href="/de/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Deutschland">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Deutschland
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-it" data-lang="it" role="option">
+                    <a href="/it/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Italia">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Italia
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-es" data-lang="es" role="option">
+                    <a href="/es/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="España">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            España
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-es_mx" data-lang="es_mx" role="option">
+                    <a href="/mx/es/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="México">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            México
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-pt_br" data-lang="pt_br" role="option">
+                    <a href="/br/pt/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Brasil">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Brasil
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ar" data-lang="ar" role="option">
+                    <a href="/ar/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="Arabic">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Arabic
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ja" data-lang="ja" role="option">
+                    <a href="/ja/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="日本語">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            日本語
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ko" data-lang="ko" role="option">
+                    <a href="/ko/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="한국">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            한국
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-zh_cn" data-lang="zh_cn" role="option">
+                    <a href="/cn/zh/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="简体中文">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            简体中文
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-zh_tw" data-lang="zh_tw" role="option">
+                    <a href="/tw/zh/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes" aria-label="繁體中文">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            繁體中文
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+
+</div>
+		</div>
+
+	</div>
+
+</footer>
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</section></div>
+
+
+
+</div>
+
+    
+</div>
+</div>
+
+    
+
+        
+        
+
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+    
+    
+    
+
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+        
+
+
+
+
+		
+		
+
+        <script type="text/javascript">
+            if (typeof _satellite !== 'undefined') {
+       			 _satellite.pageBottom(); // Execute if _satellite exists
+      		}
+    	</script>
+
+    </body>
+
+
+</html>
