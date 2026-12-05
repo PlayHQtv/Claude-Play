@@ -1,3 +1,2 @@
-fetch/files/api/min.json https://callofduty.fandom.com/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=Ministry%20MW4
-fetch/files/api/ovf.json https://callofduty.fandom.com/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size&generator=search&gsrnamespace=6&gsrlimit=30&gsrsearch=Overflow%20MW4
-fetch/files/pages/rel.html https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement
+fetch/files/maps2/Ministry.jpg https://static.wikia.nocookie.net/callofduty/images/0/03/Ministry_Promo_MW4.jpg/revision/latest?cb=20261201185018
+fetch/files/maps2/Overflow.jpg https://static.wikia.nocookie.net/callofduty/images/b/b0/Overflow_Promo_MW4.jpg/revision/latest?cb=20261201185020
