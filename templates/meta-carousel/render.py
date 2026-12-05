@@ -241,7 +241,7 @@ def gun_html(img, br, glow=None, top=520, height=320, maxh=290):
 def weapon_slide(w, d):
     tiles = ''.join(
         f'<div class="t hud"><span class="num">{i + 1:02d}</span><div class="ic"><img src="/assets/icons/{a["type"]}.svg"></div>'
-        + (f'<div class="tx"><b class="shrink" data-size="27" data-max="226">{E(a["name"])}</b>' if len(a["name"]) <= 16 else f'<div class="tx"><b style="font-size:23px;white-space:normal;max-width:206px;line-height:1.08">{E(a["name"])}</b>')
+        + (f'<div class="tx"><b class="shrink" data-size="27" data-max="226">{E(a["name"])}</b>' if len(a["name"]) <= 18 else f'<div class="tx"><b style="font-size:23px;white-space:normal;max-width:206px;line-height:1.08">{E(a["name"])}</b>')
         + f'<small>{E(a["label"])}</small></div></div>'
         for i, a in enumerate(w['attachments'][:5]))
     if w.get('apex'):
