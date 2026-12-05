@@ -1,0 +1,421 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "MAPS + MODES",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "reference": true,
+ "topic_keys": [
+  "mw4 maps",
+  "all mw4 maps",
+  "mw4 modes",
+  "mw4 game modes"
+ ],
+ "overlap_ok": {
+  "2026-11-09-mw4-graphics": "that post showed 8 map screenshots for graphics; this reference lists all 28 multiplayer maps with type, size and playable modes (user order 05.12.2026)"
+ },
+ "cover": {
+  "bleed": "mp_rooftops.jpg",
+  "bleed_top": 640,
+  "kicker": "MW4 MULTIPLAYER · ALL 26 MAPS",
+  "big": "EVERY MAP",
+  "small": "+ THE MODES",
+  "stamp": "6V6 · GUNFIGHT · GROUND WAR",
+  "swipe": "SWIPE FOR THE FULL LIST ›"
+ },
+ "slides": [
+  {
+   "sec": "CORE 6V6 · LAUNCH MAPS 1/2",
+   "title": "6V6 MAPS",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 2,
+     "h": 190,
+     "nm": 30,
+     "sb": 20,
+     "gap": 14,
+     "tiles": [
+      {
+       "img": "mp_cachette.jpg",
+       "name": "CACHETTE",
+       "sub": "French rail yard turned into an armory"
+      },
+      {
+       "img": "mp_coal.jpg",
+       "name": "COAL",
+       "sub": "Launch map · 6v6"
+      },
+      {
+       "img": "mp_lithium.jpg",
+       "name": "LITHIUM",
+       "sub": "Mexican lithium refinery under attack"
+      },
+      {
+       "img": "mp_lotus.jpg",
+       "name": "LOTUS",
+       "sub": "South Korean fishing village"
+      },
+      {
+       "img": "mp_mumbai.jpg",
+       "name": "MUMBAI",
+       "sub": "Hideout around a Victorian market"
+      },
+      {
+       "img": "mp_munition.jpg",
+       "name": "MUNITION",
+       "sub": "North Korean command base"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "CORE 6V6 · LAUNCH MAPS 2/2",
+   "title": "6V6 MAPS",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 2,
+     "h": 190,
+     "nm": 30,
+     "sb": 20,
+     "gap": 14,
+     "tiles": [
+      {
+       "img": "mp_nautical.jpg",
+       "name": "NAUTICAL",
+       "sub": "Burning South Korean ferry at dawn"
+      },
+      {
+       "img": "mp_reactoru92.jpg",
+       "name": "REACTOR U92",
+       "sub": "Reactor complex in meltdown"
+      },
+      {
+       "img": "mp_rooftops.jpg",
+       "name": "ROOFTOPS",
+       "sub": "Snowy rooftops of a New York hotel"
+      },
+      {
+       "img": "mp_sentry.jpg",
+       "name": "SENTRY",
+       "sub": "Russian military base in a whiteout"
+      },
+      {
+       "img": "mp_silkworm.jpg",
+       "name": "SILKWORM",
+       "sub": "Dense South Korean shopping district"
+      },
+      {
+       "img": "mp_transit213.jpg",
+       "name": "TRANSIT 213",
+       "sub": "Overgrown bus lot in western India"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "CORE 6V6 · ADDED AFTER LAUNCH",
+   "title": "NEW 6V6 MAPS",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 2,
+     "h": 190,
+     "nm": 30,
+     "sb": 20,
+     "gap": 14,
+     "tiles": [
+      {
+       "img": "mp_shipment.jpg",
+       "name": "SHIPMENT",
+       "sub": "The classic small map is back",
+       "badge": "OCT 27",
+       "unit": ""
+      },
+      {
+       "img": "mp_backstab.jpg",
+       "name": "BACKSTAB",
+       "sub": "Snowy town with abandoned tanks",
+       "badge": "S1",
+       "unit": ""
+      },
+      {
+       "img": "mp_canyon.jpg",
+       "name": "CANYON",
+       "sub": "Rock walls, river, cave and a mesa",
+       "badge": "S1",
+       "unit": ""
+      },
+      {
+       "img": "mp_shoothouse.jpg",
+       "name": "SHOOT HOUSE",
+       "sub": "Classic 3-lane map, snowy North Korea",
+       "badge": "S1",
+       "unit": ""
+      },
+      {
+       "img": "mp_ministry.jpg",
+       "name": "MINISTRY",
+       "sub": "Summit at a Paris embassy",
+       "badge": "RELOADED",
+       "unit": ""
+      },
+      {
+       "img": "mp_overflow.jpg",
+       "name": "OVERFLOW",
+       "sub": "Factory, farmland + rocket launchers",
+       "badge": "RELOADED",
+       "unit": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "GROUND WAR · 32V32",
+   "title": "GROUND WAR",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 200,
+     "nm": 32,
+     "sb": 20,
+     "gap": 14,
+     "tiles": [
+      {
+       "img": "mp_imjinfarmland.jpg",
+       "name": "IMJIN FARMLAND",
+       "sub": "Fields, rivers and a mill outside Hajin"
+      },
+      {
+       "img": "mp_wolvesstadium.jpg",
+       "name": "WOLVES STADIUM",
+       "sub": "City fight around the stadium in Hajin"
+      },
+      {
+       "img": "mp_forest.jpg",
+       "name": "FOREST",
+       "sub": "Wooded hillside with a guard tower"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "GUNFIGHT",
+   "title": "GUNFIGHT MAPS",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 2,
+     "h": 170,
+     "nm": 30,
+     "sb": 20,
+     "gap": 14,
+     "tiles": [
+      {
+       "img": "mp_cafe.jpg",
+       "name": "CAFE",
+       "sub": "2v2 · Paris courtyard with a fountain"
+      },
+      {
+       "img": "mp_library.jpg",
+       "name": "LIBRARY",
+       "sub": "2v2 · Wood-paneled state library"
+      },
+      {
+       "img": "mp_nyc.jpg",
+       "name": "NYC",
+       "sub": "2v2 · Wintry downtown stage at night"
+      },
+      {
+       "img": "mp_smuggler.jpg",
+       "name": "SMUGGLER",
+       "sub": "2v2 · Rail yard with climbable train cars"
+      }
+     ]
+    },
+    {
+     "cols": 1,
+     "h": 170,
+     "nm": 30,
+     "sb": 20,
+     "tiles": [
+      {
+       "img": "mp_killblock.jpg",
+       "name": "KILL BLOCK",
+       "sub": "3v3 + 10v10 Gunfight · layouts change"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "MULTIPLAYER MODES · RESPAWN",
+   "title": "RESPAWN MODES",
+   "blocks": [
+    {
+     "rules": [
+      [
+       "TEAM DEATHMATCH",
+       "Get kills until the score limit is reached."
+      ],
+      [
+       "DOMINATION",
+       "Hold the flags to score."
+      ],
+      [
+       "HARDPOINT",
+       "Hold the rotating zone."
+      ],
+      [
+       "KILL CONFIRMED",
+       "Grab dog tags to confirm kills."
+      ],
+      [
+       "FREE-FOR-ALL",
+       "Every player for themselves."
+      ],
+      [
+       "FRONTLINE",
+       "Spawn at your base and push out."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "MULTIPLAYER MODES · NEW IN MW4",
+   "title": "NEW MODES",
+   "blocks": [
+    {
+     "rules": [
+      [
+       "INFLATION",
+       "Kills drop cash, rich players get marked."
+      ],
+      [
+       "HIJACK",
+       "Plant the Data Spike at their base."
+      ],
+      [
+       "COLLATERAL",
+       "S&D with a cash buy phase."
+      ],
+      [
+       "COMBAT OUTPOST",
+       "Ground War Domination: capture outposts."
+      ],
+      [
+       "COUNTER ATTACK",
+       "Season 1 Reloaded: blow up the enemy Comm Station."
+      ],
+      [
+       "EVENT MODES",
+       "Stay Frosty + Snowball Fight in the War on Christmas event."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "MULTIPLAYER MODES · CLASSICS",
+   "title": "MORE MODES",
+   "blocks": [
+    {
+     "rules": [
+      [
+       "SEARCH & DESTROY",
+       "One life per round, plant or defuse."
+      ],
+      [
+       "GUNFIGHT",
+       "Everyone gets the same loadout."
+      ],
+      [
+       "GUN GAME",
+       "Every kill gives you the next gun."
+      ],
+      [
+       "GRIND",
+       "Season 1: bank enemy dog tags."
+      ],
+      [
+       "DROP ZONE",
+       "Season 1: hold zones, get airdrops."
+      ],
+      [
+       "HARDCORE",
+       "Less HUD, friendly fire, no health regen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "WHICH MODES ON WHICH MAPS",
+   "title": "MAP → MODE",
+   "blocks": [
+    {
+     "rules": [
+      [
+       "6V6 MAPS",
+       "Respawn modes, S&D and Collateral."
+      ],
+      [
+       "NEW 6V6 MAPS",
+       "Shipment, Backstab, Canyon, Shoot House, Ministry, Overflow."
+      ],
+      [
+       "GUNFIGHT MAPS",
+       "Cafe, Library, NYC, Smuggler: 2v2."
+      ],
+      [
+       "KILL BLOCK",
+       "3v3 and 10v10 Gunfight."
+      ],
+      [
+       "GROUND WAR",
+       "Imjin Farmland, Wolves Stadium, Forest: Combat Outpost."
+      ],
+      [
+       "HARDCORE",
+       "Hardcore rules on the 6v6 maps."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "white": "BEST",
+  "gold": "MAP?",
+  "sub": "DROP YOUR FAVORITE MAP + MODE",
+  "save_kicker": "YOUR MW4 MAP CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 + WARZONE GUIDES",
+  "cutout": {
+   "img": "cut_cx_ghost.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "All MW4 maps and modes 🔥 Every Modern Warfare 4 multiplayer map with its type: 12 Core 6v6 launch maps, Shipment, Backstab, Canyon, Shoot House, Ministry and Overflow, 3 Ground War maps, 4 Gunfight maps and Kill Block, plus the multiplayer modes and which mode runs on which map. What is your favorite map? Comment below 👇 Save this & send it to your squad!\n#mw4 #mw4maps #mw4modes #mw4multiplayer #shipment",
+ "first_comment": "What's the best map in MW4? 👇",
+ "tiktok_title": "All MW4 maps and modes",
+ "source": "Tier 1: callofduty.com 'Ready for Launch: Multiplayer Maps and Modes Confirmed' (21.10.2026): 12 Core 6v6 maps + Shipment (27.10.), 3 Ground War 32v32 maps, 4 Gunfight 2v2 maps, Kill Block 3v3/10v10 Gunfight; map descriptions; launch modes (Inflation, Hijack, Frontline, TDM, Domination, Hardpoint, Kill Confirmed, FFA, Collateral, S&D, Gunfight, Combat Outpost 32v32, Gun Game, Hardcore rules). Season 1 blog (06.11.): Backstab, Canyon, Shoot House; Grind + Drop Zone. Season 1 Reloaded blog (02.12.): Ministry, Overflow, Counter Attack. Images: official loading screens (Call of Duty Wiki file mirror), Ministry/Overflow from the Reloaded post (official).",
+ "notes": "REFERENCE post prepared 05.12. – scheduled only after the user decides. Coal description: official blog text for Coal duplicates the Cachette text, so only 'Launch map' is used. Hallway/Stairway (wiki 'Deck the Hallway') skipped: not confirmed by an official source yet."
+}

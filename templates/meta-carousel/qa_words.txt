@@ -392,3 +392,15 @@ colours
 noir
 synthwave
 warfighter
+skybreaker
+submachine
+blixem
+unthrottled
+strigas
+cachette
+backstab
+imjin
+cafe
+nyc
+favourite
+favorite
