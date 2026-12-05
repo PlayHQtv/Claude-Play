@@ -42,42 +42,42 @@
      "gap": 14,
      "tiles": [
       {
-       "img": "ax_han_x20_skybreaker_apex.png",
+       "img": "wx_han_x20_skybreaker_apex.png",
        "name": "HAN X20 SKYBREAKER",
        "sub": "<em>HAN 86 · LV 72</em><br>20mm airburst launcher vs cover",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_m4_hurricane_apex.png",
+       "img": "wx_m4_hurricane_apex.png",
        "name": "M4 HURRICANE",
        "sub": "<em>M4 · LV 72</em><br>High-capacity 5.7x28mm conversion",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_m16_burst.jpg",
+       "img": "wx_m16_burst.png",
        "name": "M16 BURST",
        "sub": "<em>M4 · EVENT PASS</em><br>Burst-fire M16, free Event Pass",
-       "fit": "",
+       "fit": "ct gl",
        "badge": "NEW",
        "unit": ""
       },
       {
-       "img": "ax_hyeon_hyperburst_apex.png",
+       "img": "wx_hyeon_hyperburst_apex.png",
        "name": "HYEON HYPERBURST",
        "sub": "<em>HYEON BURST · LV 68</em><br>Fast 3-round burst, then full-auto",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_patriot_xmr_volt_apex.png",
+       "img": "wx_patriot_xmr_volt_apex.png",
        "name": "PATRIOT XMR VOLT",
        "sub": "<em>PATRIOT XMR · LV 72</em><br>Underbarrel stun-dart launcher",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_kastov_arc_apex.png",
+       "img": "wx_kastov_arc_apex.png",
        "name": "KASTOV ARC",
        "sub": "<em>KASTOV 762 · LV 68</em><br>RF pulse stuns enemies + gear",
-       "fit": "ct"
+       "fit": "ct gl"
       }
      ]
     }
@@ -96,36 +96,36 @@
      "gap": 14,
      "tiles": [
       {
-       "img": "ax_kastov_545.png",
+       "img": "wx_kastov_545.png",
        "name": "KASTOV 545",
        "sub": "<em>KASTOV 762 · WAGER EVENT</em><br>5.45 rounds: faster, less recoil",
-       "fit": "ct",
+       "fit": "ct gl",
        "badge": "NEW",
        "unit": ""
       },
       {
-       "img": "ax_oden_sentinel.png",
+       "img": "wx_oden_sentinel.png",
        "name": "ODEN SENTINEL",
        "sub": "<em>ODEN · LV 65</em><br>Semi-auto sniper conversion",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_axion_reaver.png",
+       "img": "wx_axion_reaver.png",
        "name": "AXION CLEARCUT",
        "sub": "<em>AXION · LV 69</em><br>Chainsaw grip for hipfire",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_cronen_maelstrom.png",
+       "img": "wx_cronen_maelstrom.png",
        "name": "CRONEN MAELSTROM",
        "sub": "<em>CRONEN SQUALL · LV 67</em><br>Guided missile you steer",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_cronen_osprey.png",
+       "img": "wx_cronen_osprey.png",
        "name": "CRONEN HELIX MK. II",
        "sub": "<em>CRONEN OSPREY · LV 70</em><br>Binary fire: pull and release",
-       "fit": "ct",
+       "fit": "ct gl",
        "badge": "NEW",
        "unit": ""
       }
@@ -146,40 +146,40 @@
      "gap": 14,
      "tiles": [
       {
-       "img": "ax_iso_trace.png",
+       "img": "wx_iso_trace.png",
        "name": "ISO TRACE",
        "sub": "<em>ISO NIGHTSHADE · LV 64</em><br>Tracks hit enemies on the optic",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_vel_46_snap_apex.png",
+       "img": "wx_vel_46_snap_apex.png",
        "name": "VEL 46 SNAP",
        "sub": "<em>VEL 46 · LV 60</em><br>Sling for super fast swaps",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_wz55_striga_rampage.png",
+       "img": "wx_wz55_striga_rampage.png",
        "name": "WZ.55 STRIGA RAMPAGE",
        "sub": "<em>WZ.55 STRIGA · LV 60</em><br>Akimbo: two Strigas at once",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_ppsh41_ember.png",
+       "img": "wx_ppsh41_ember.png",
        "name": "PPSH-41 EMBER",
        "sub": "<em>PPSH-41 · LV 62</em><br>Underbarrel incendiary burst",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_x58_void.png",
+       "img": "wx_x58_void.png",
        "name": "X-58 VOID",
        "sub": "<em>X-58 NYX · LV 53</em><br>Subsonic: quiet, no kill skulls",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_csg35.png",
+       "img": "wx_csg35.png",
        "name": "CSG CROSSFIRE",
        "sub": "<em>CSG-35 · LV 42</em><br>Akimbo: dual-wield CSG-35s",
-       "fit": "ct",
+       "fit": "ct gl",
        "badge": "NEW",
        "unit": ""
       }
@@ -200,42 +200,42 @@
      "gap": 14,
      "tiles": [
       {
-       "img": "ax_rezi_12_enforcer_apex.png",
+       "img": "wx_rezi_12_enforcer_apex.png",
        "name": "REZI 12 ENFORCER",
        "sub": "<em>REZI 12 · LV 60</em><br>Pump action + explosive slugs",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_warlord_lumen.png",
+       "img": "wx_warlord_lumen.png",
        "name": "WARLORD LUMEN",
        "sub": "<em>WARLORD · LV 60</em><br>Blinding strobe while aiming",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_jak_barrage.jpg",
+       "img": "wx_jak_barrage.png",
        "name": "JAK BARRAGE",
        "sub": "<em>JAK 12 · PREMIUM PASS</em><br>Sticky explosives (Blixem blueprint)",
-       "fit": "",
+       "fit": "ct gl",
        "badge": "NEW",
        "unit": ""
       },
       {
-       "img": "ax_finn_adverse.png",
+       "img": "wx_finn_adverse.png",
        "name": "FINN ADVERSE",
        "sub": "<em>FINN LMG · LV 59</em><br>Faster fire rate, can overheat",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_type_73_assault.png",
+       "img": "wx_type_73_assault.png",
        "name": "TYPE 73 ASSAULT",
        "sub": "<em>TYPE 73 · LV 65</em><br>Top mag with explosive rounds",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_apoc338.png",
+       "img": "wx_apoc338.png",
        "name": "APOC-338 PRAETOR",
        "sub": "<em>APOC-338 · LV 56</em><br>Heavy 10-round belt, semi-auto",
-       "fit": "ct"
+       "fit": "ct gl"
       }
      ]
     }
@@ -254,40 +254,40 @@
      "gap": 14,
      "tiles": [
       {
-       "img": "ax_mar9.png",
+       "img": "wx_mar9.png",
        "name": "MAR-9 AUTO",
        "sub": "<em>MAR-9 · LV 73</em><br>Full-auto MAR-9, high fire rate",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_oris_86_razor.png",
+       "img": "wx_oris_86_razor.png",
        "name": "ORIS 8.6 RAZOR",
        "sub": "<em>ORIS 8.6 · LV 70</em><br>Blade module, 3 throwing knives",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_mosin_harpoon.png",
+       "img": "wx_mosin_harpoon.png",
        "name": "MOSIN HARPOON",
        "sub": "<em>MOSIN-NAGANT · LV 69</em><br>Bayonet you can launch",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_kg7_vulcan.png",
+       "img": "wx_kg7_vulcan.png",
        "name": "KG-7 DRILLCHARGE",
        "sub": "<em>KG-7 VULCAN · LV 75</em><br>Drill rounds that explode in cover",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_astaroth_57.png",
+       "img": "wx_astaroth_57.png",
        "name": "ASTAROTH .57 INFILTRATOR",
        "sub": "<em>ASTAROTH .57 · LV 54</em><br>Sees enemies through walls",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_signal_50.png",
+       "img": "wx_signal_50.png",
        "name": "SIGNAL INFERNO",
        "sub": "<em>SIGNAL 50 · LV 74</em><br>Incendiary .50 cal rounds",
-       "fit": "ct"
+       "fit": "ct gl"
       }
      ]
     }
@@ -306,28 +306,28 @@
      "gap": 14,
      "tiles": [
       {
-       "img": "ax_sang_breach.png",
+       "img": "wx_sang_breach.png",
        "name": "SANG BREACH",
        "sub": "<em>SANG 9MM · LV 38</em><br>Underbarrel 12-gauge shot",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_krait_p68_commando_apex.png",
+       "img": "wx_krait_p68_commando_apex.png",
        "name": "KRAIT P68 COMMANDO",
        "sub": "<em>KRAIT P68 · LV 38</em><br>Off-hand knife, better melee",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_gs_magna_apex.png",
+       "img": "wx_gs_magna_apex.png",
        "name": "GS MAGNA",
        "sub": "<em>.50 GS · LV 37</em><br>Full-auto .50 GS",
-       "fit": "ct"
+       "fit": "ct gl"
       },
       {
-       "img": "ax_mojave_357.png",
+       "img": "wx_mojave_357.png",
        "name": "MOJAVE LAWLESS",
        "sub": "<em>MOJAVE .357 · LV 44</em><br>Fan the hammer for fast hipfire",
-       "fit": "ct"
+       "fit": "ct gl"
       }
      ]
     },
@@ -368,6 +368,6 @@
  "caption": "MW4 apex attachments 🔥 All 33 Apex Attachments in Modern Warfare 4 with the official gunsmith image, the weapon, the unlock level and what each one does, including the 5 new ones since launch: Cronen Helix Mk. II, CSG Crossfire, Kastov 545, M16 Burst and JAK Barrage. Which Apex is your favorite? Comment below 👇 Save this & send it to your squad!\n#mw4 #mw4apex #apexattachments #mw4weapons #mw4loadout",
  "first_comment": "Which Apex attachment is the best in MW4? 👇",
  "tiktok_title": "MW4 apex attachments: all 33 explained",
- "source": "Tier 1: callofduty.com 'Ready for Launch: Operators, Weapons...' 19.10.2026 (28 launch Apex: names, max weapon levels, descriptions; Axion Apex = Clearcut, wiki/gunsmith file name Axion Reaver); War on Christmas Event Pass (Reloaded blog 02.12.: M16 Burst Apex for the M4 free track, 'Blixem' JAK 12 blueprint with JAK Barrage premium). Wiki: Kastov 545 attachment (Apex for Kastov 762, Wager Match 10 rewards, 5.45 rechamber: better recoil + fire rate), Cronen Osprey (Cronen Helix Mk.II binary fire, 60 rounds; max level 70 per vgtimes/lfcarry), CSG-35 (Apex CSG Crossfire). Tier 2: dotesports (CSG Crossfire = dual-wield akimbo), warzoneloadout (CSG Crossfire unlock level 42). Images: Call of Duty Wiki gunsmith files (official in-game); base-weapon gunsmith image where no Apex image exists (Helix, Crossfire, Praetor, MAR-9 Auto, Drillcharge, Infiltrator, Inferno, Lawless); M16 Burst + JAK Barrage official promo art, cropped above the baked-in logo; 'UNDERBARREL' UI labels removed by inpainting.",
+ "source": "Tier 1: callofduty.com 'Ready for Launch: Operators, Weapons...' 19.10.2026 (28 launch Apex: names, max weapon levels, descriptions; Axion Apex = Clearcut, wiki/gunsmith file name Axion Reaver); War on Christmas Event Pass (Reloaded blog 02.12.: M16 Burst Apex for the M4 free track, 'Blixem' JAK 12 blueprint with JAK Barrage premium). Wiki: Kastov 545 attachment (Apex for Kastov 762, Wager Match 10 rewards, 5.45 rechamber: better recoil + fire rate), Cronen Osprey (Cronen Helix Mk.II binary fire, 60 rounds; max level 70 per vgtimes/lfcarry), CSG-35 (Apex CSG Crossfire). Tier 2: dotesports (CSG Crossfire = dual-wield akimbo), warzoneloadout (CSG Crossfire unlock level 42). Images: Call of Duty Wiki gunsmith files (official in-game); base-weapon gunsmith image where no Apex image exists (Helix, Crossfire, Praetor, MAR-9 Auto, Drillcharge, Infiltrator, Inferno, Lawless); all weapons cut out from the official gunsmith images (background removed) and placed on identical canvases with the same scale and gold edge glow (user 05.12.: uniform look); M16 Burst + JAK Barrage tiles use the official M4 / JAK 12 renders because no Apex gunsmith image exists.",
  "notes": "REFERENCE post prepared 05.12. – scheduled only after the user decides (Monday unlock-guide test)."
 }
