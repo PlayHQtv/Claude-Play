@@ -69,3 +69,5 @@
 - 2026-12-04 07:55 Berlin: user "18 Uhr Post anpassen" -> Best AR MW4 rebuilt for the post-Reloaded meta (codmunity + warzoneloadout 03.12.: Axion #1, Hyeon Burst #2, Osprey #3, M4 to A), TTK slide S tier 0-10/10-40/40-80 m, QA 0/0, verifier PASS, Metricool updated (new id 453670982), byte check 7/7. Also deleted 17 leftover s1r_* slides of the published Reloaded post from playhq/tmp.
 
 - 04.12. 14:52: MW4 Complete Unlock Guide (16 slides, design example) scheduled Mon 07.12. 18:00 (id 454137482), byte check 16/16 identical. ISO Nightshade nerf + builds (7 slides, promo cover, ISO Trace gunsmith image, build_render slides) scheduled Sat 05.12. 18:00 (id 454154900); JAK 12 build moved from Sat 18:00 to Mon 07.12. 10:00 (new id 454154761, uuid unchanged) to keep max 2 posts/day.
+
+- 2026-12-05: Reference posts scheduled — Apex attachments (8 slides) Tue 08.12. 17:57, Maps & modes (11 slides) Thu 10.12. 18:06. Byte check 19/19 identical, tmp assets deleted. Note: fetch/urls.txt lines need the format `<target path> enc:...`.
