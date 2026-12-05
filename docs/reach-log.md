@@ -88,3 +88,10 @@
 - Scheduled: Sat 05.12. 18:00 Best JAK 12 build (new Reloaded gun, MP + DMZ), Sun 06.12. 10:00 MW4 DMZ PvE explained (Neutral vs Contested, official blog + patch notes), Sun 06.12. 18:00 Best Axion build MW4 + Warzone (3 Warzone builds; MP builds of 22.11. not repeated). All QA 0/0, verifier PASS after fixes, byte checks OK.
 - Rejected this run: Axion/Hyeon Burst MP "updated" builds (codmunity MP builds unchanged since 22.11./18.11. = overlap), M16 Burst build (no official M16 render yet), Type 73 (parked overlap).
 - Learned: right after a season patch the meta sites re-rank within 24 h -> every scheduled ranking/build post must be re-checked against the new tiers the morning after a patch (Best AR needed a full rebuild).
+
+## 2026-12-05 – autopilot run (no alarm, nothing new scheduled)
+- Slots: all filled through 07.12. (05.12. BTS mocap video 10:00 + ISO Nightshade 18:00, 06.12. DMZ PvE explained 10:00 + Axion MW4 + Warzone 18:00, 07.12. JAK 12 build 10:00 + every unlock 18:00; the 05.12./07.12. posts were rearranged by the user's live session on 04.12.). Carousel captions pass qa.py --caption.
+- Numbers (same-age CoD medians from reach-snapshots.csv: @1 382, @2 460, @3 529): MW4 prestige explained 1,512 @1 (3.96x, 97 % For You), Best AR 520 after ~14 h (1.36x), AK74u 686 @3 (1.30x), Juggernaut 569 @2–3, Reloaded news 9,190 @2. No post < 50 %, no ~0-view post. Search-share criterion formally hit again (Best AR 27 %, prestige 2 %, BTS video 6 %; all young / non-build) -> no action, the next build posts (Axion, JAK 12) are search topics.
+- Learned: evergreen MP explainers with big search terms (prestige, tips and tricks, perks) now start strongest via For You (1.1–1.5k @1–3) -> keep 1 such explainer every 2–3 days next to the daily meta build.
+- News (last 24 h): no new MW4/WZ patch or hotfix after the Dec 2 Reloaded update -> scheduled facts still current.
+- Note for the user: the 05.12. 10:00 BTS video (user-made) carries #callofduty, which the hashtag rule counts as too broad – left unchanged (not created by the autopilot).
