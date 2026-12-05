@@ -1,2 +1,0 @@
-fetch/files/maps2/Ministry.jpg https://static.wikia.nocookie.net/callofduty/images/0/03/Ministry_Promo_MW4.jpg/revision/latest?cb=20261201185018
-fetch/files/maps2/Overflow.jpg https://static.wikia.nocookie.net/callofduty/images/b/b0/Overflow_Promo_MW4.jpg/revision/latest?cb=20261201185020
