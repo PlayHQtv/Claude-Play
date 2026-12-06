@@ -1,6 +1,3 @@
-fetch/files/ev_frosty.webp https://www.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-008.webp
-fetch/files/q_KlausMW.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=Klaus%20MW4
-fetch/files/q_BlackCoal.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=Black%20Coal
-fetch/files/q_SantasSix.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=Santa%27s%20Six
-fetch/files/q_Talonhawk.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=Talonhawk
-fetch/files/q_WaronChristmas.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=War%20on%20Christmas
+fetch/files/ev_klaus.png https://static.wikia.nocookie.net/callofduty/images/c/c8/Klaus_Operator_Default_MW4.png/revision/latest?cb=20261202181515
+fetch/files/ev_talonhawk.png https://static.wikia.nocookie.net/callofduty/images/6/63/ZLR_Talonhawk_Gunsmith_MW4.png/revision/latest?cb=20261203215529
+fetch/files/ev_talonhawk_promo.jpg https://static.wikia.nocookie.net/callofduty/images/6/6e/ZLR_Talonhawk_Promo_MW4.jpg/revision/latest?cb=20261028181115
