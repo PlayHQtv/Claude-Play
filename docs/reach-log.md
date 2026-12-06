@@ -95,3 +95,10 @@
 - Learned: evergreen MP explainers with big search terms (prestige, tips and tricks, perks) now start strongest via For You (1.1–1.5k @1–3) -> keep 1 such explainer every 2–3 days next to the daily meta build.
 - News (last 24 h): no new MW4/WZ patch or hotfix after the Dec 2 Reloaded update -> scheduled facts still current.
 - Note for the user: the 05.12. 10:00 BTS video (user-made) carries #callofduty, which the hashtag rule counts as too broad – left unchanged (not created by the autopilot).
+
+## 2026-12-06 – autopilot run (formal alarm on a user-made video only, nothing new scheduled)
+- Slots: all filled through 08.12. (06.12. DMZ PvE 10:07 + Axion MW4 + Warzone 17:54, 07.12. JAK 12 10:04 + every unlock 18:08, 08.12. settings 09:53 + Apex 17:57; 09.12. snipers 18:04, 09.12. 10:00 is for the next run). Re-checked captions (qa.py caption OK) and the Dec 3 MW4 notes (DMZ PvE Dog Tag cash value lowered, PvP Lieutenant key drop fix, no MP weapon tuning) -> scheduled facts still current, no post mentions Dog Tag cash.
+- Numbers (same-age CoD medians @1 382, @2 460, @3 529): ISO Nightshade 459 @1 (1.20x), BTS mocap video 716 @1 (1.87x, 96 % For You), prestige explained 1,825 @2 (3.97x), Best AR 928 @2 (2.02x), Reloaded news 9,298 @3.
+- Formal ALARM: Dunn BTS video (user-made, 03.12.) 253 @3 = 0.48x. Cause: video BTS format without search demand (7 % search), not an autopilot topic. Fix: none needed in scheduled posts (no BTS/video posts scheduled); the second BTS video (05.12.) started much better (716 @1) -> no rule change.
+- News (last 24 h): only the War on Christmas Event Track progress fix + bonus XP (05.12., medium -> no post). Upcoming: DMZ Christmas Truce 07.12., Stay Frosty + Snowball Fight 09.12. (candidate for a same-day news post on 09.12. if the official blog gives details).
+- Learned: explainer posts keep dominating at day 2 (prestige 3.97x, Best AR 2.02x) -> the reference/explainer slots of 07.–09.12. fit the strategy.
