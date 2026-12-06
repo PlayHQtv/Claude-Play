@@ -54,7 +54,8 @@
       {
        "img": "wr_type_73.png"
       }
-     ]
+     ],
+     "bare": true
     },
     {
      "settings": [
@@ -95,7 +96,8 @@
       {
        "img": "wr_type73_assault.png"
       }
-     ]
+     ],
+     "bare": true
     },
     {
      "settings": [

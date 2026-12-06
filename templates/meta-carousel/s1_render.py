@@ -85,6 +85,9 @@ CSS = """
 .cx .tl .vi.gl{filter:drop-shadow(0 0 14px rgba(255,196,64,.35)) drop-shadow(0 18px 18px rgba(0,0,0,.8))}
 .cx .tl .vi::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,var(--y),rgba(255,212,0,0))}
 .cx .tl .vi.nl::after{display:none}
+.cx .tl.bare{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:0}
+.cx .tl.bare::before,.cx .tl.bare::after{display:none!important}
+.cx .tl.bare .vi::after{display:none}
 .cx .tl b{display:block;font-family:Anton;font-weight:400;font-size:var(--nm,32px);line-height:1.06;color:#f3f3f3;padding:12px 16px 0}
 .cx .tl small{display:block;font-weight:700;font-size:var(--sb,20px);line-height:1.25;letter-spacing:1.5px;color:#cfcfcf;padding:6px 16px 0}
 .cx .tl small em{font-style:normal;color:var(--y)}
@@ -262,7 +265,7 @@ def cx_tiles(b):
         fit = t.get('fit', b.get('fit', ''))
         pos = f'background-position:{t["pos"]};' if t.get('pos') else ''
         bd = (f'<div class="bd{" rd" if t.get("red") else ""}">{E(t["badge"])}' + (f'<i>{E(t["unit"])}</i>' if t.get('unit') else '') + '</div>') if t.get('badge') else ''
-        out += (f'<div class="tl hud">{bd}<div class="vi {fit}" style="height:{h}px;{pos}background-image:url(/_build/s1/{t["img"]})"></div>'
+        out += (f'<div class="tl {"bare" if b.get("bare") else "hud"}">{bd}<div class="vi {fit}" style="height:{h}px;{pos}background-image:url(/_build/s1/{t["img"]})"></div>'
                 + (f'<b>{E(t["name"])}</b>' if t.get('name') else '') + (f'<small>{t["sub"]}</small>' if t.get('sub') else '') + '</div>')
     return f'<div class="cx{" cen" if b.get("center") else ""}" style="position:relative;left:0;grid-template-columns:repeat({cols},1fr);{var}{"gap:%dpx;" % b["gap"] if b.get("gap") else ""}">{out}</div>'
 
