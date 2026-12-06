@@ -1,0 +1,145 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "LMG",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "type 73 apex mw4",
+  "type 73 assault apex",
+  "type 73 buff mw4"
+ ],
+ "overlap_ok": {
+  "2026-11-27-best-type-73-build-mw4": "that draft was never published (parked); this post replaces it in the new explained format after the Dec 2 Apex damage buff (CSI 'type 73 mw4' 164K)",
+  "2026-11-24-best-lmg-mw4": "LMG ranking had an older Type 73 build without the Apex"
+ },
+ "cover": {
+  "kicker": "APEX DAMAGE +32% · DEC 2 BUFF",
+  "big": "TYPE 73",
+  "small": "APEX BUILD",
+  "sub": "BUFFS EXPLAINED · 2 BUILDS + CODES",
+  "gun": "mw4/gsc_Type73_Assault.png",
+  "rows": [
+   [
+    "APEX MAX DAMAGE",
+    "25 → 33"
+   ],
+   [
+    "APEX MID RANGE",
+    "43 → 58 M"
+   ],
+   [
+    "BEST BUILD",
+    "META"
+   ]
+  ],
+  "swipe": "SWIPE FOR THE BUILDS ›"
+ },
+ "slides": [
+  {
+   "sec": "OFFICIAL PATCH NOTES · MULTIPLAYER",
+   "title": "WHAT CHANGED",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 320,
+     "fit": "ct gl",
+     "tiles": [
+      {
+       "img": "wr_type_73.png"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "APEX MAX DAMAGE · DEC 2",
+       "25 → 33",
+       "Type 73 Assault Apex hits 32% harder"
+      ],
+      [
+       "APEX MID RANGE · NOV 19",
+       "43 → 58 M",
+       "Apex keeps its mid damage 35% further"
+      ],
+      [
+       "MAX DAMAGE · NOV 19",
+       "22 → 23",
+       "Base Type 73 buff"
+      ],
+      [
+       "MIN DAMAGE · NOV 19",
+       "19 → 20",
+       "Better at long range too"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "THE APEX ATTACHMENT",
+   "title": "TYPE 73 ASSAULT",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 420,
+     "fit": "ct gl",
+     "tiles": [
+      {
+       "img": "wr_type73_assault.png"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "UNLOCK",
+       "LEVEL 64",
+       "Weapon level of the Type 73"
+      ],
+      [
+       "AMMO",
+       "30 EXPLOSIVE",
+       "Iconic top-mounted magazine, 30 rounds"
+      ],
+      [
+       "WHY RUN IT",
+       "33 MAX DAMAGE",
+       "Dec 2 buff: 25 → 33. Both builds here use it"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "white": "WHICH BUILD",
+  "gold": "DO YOU RUN?",
+  "sub": "VERSATILE OR CLOSE RANGE?",
+  "save_kicker": "YOUR TYPE 73 CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 META",
+  "cutout": {
+   "img": "cut_cx_jukwon.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "Best Type 73 build MW4 after the buff 🔥 The Type 73 Assault Apex got +32% max damage on Dec 2 (25 → 33) on top of the Nov 19 range buff. Here is what changed, how the Apex with 30 explosive rounds works and the 2 best Type 73 Apex builds with codes: versatile (L04-KSMFT-I99S1-1) and close range (L04-KSM3Z-RTE51-1). Which build do you run? Comment below 👇 Save this & send it to your squad!\n#mw4 #type73 #mw4loadout #mw4lmg #type73build",
+ "first_comment": "Versatile or close range: which Type 73 build do you run? 👇",
+ "tiktok_title": "Best Type 73 Apex build MW4 after the buff",
+ "build_after": 3,
+ "source": "Tier 1: callofduty.com MW4 Season 1 patch notes: Dec 2 (Reloaded) Type 73 Assault Apex max damage 25 → 33; Nov 19 Type 73 max damage 22 → 23, min 19 → 20, Type 73 Assault mid damage range 1 43.13 m → 58.42 m. Tier 2: codmunity.gg/weapon/mw4/type-73 (MP loadouts updated 04/12/2026: #1 Versatile Apex L04-KSMFT-I99S1-1 = Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Assault-L9 Wood Grip, Bruen Renegade Grip, Type 73 Assault, weapon level 64, Meta; Close Range Apex L04-KSM3Z-RTE51-1 = No Stock, Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Bruen Renegade Grip, Type 73 Assault, level 64, Contender; Apex description: iconic top-mounted magazine, 30 explosive rounds); warzoneloadout.games (Type 73 Assault unlock level 64). Images: official Type 73 render + Type 73 Assault gunsmith image, cut out on identical transparent canvases.",
+ "notes": "Built 06.12.2026 in the new format (user: 'Der Typ 73 ist nicht im neuen Format'). Warzone build of the old draft dropped (Warzone data from 07.11. not re-verified). Old Metricool draft (parked 28.12.) stays a draft."
+}

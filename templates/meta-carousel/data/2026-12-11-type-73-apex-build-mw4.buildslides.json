@@ -1,0 +1,124 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "rank_label": "BUILD",
+ "badge": "MULTIPLAYER",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "cover": {
+  "kicker": "APEX DAMAGE +32% · DEC 2 BUFF",
+  "big": "TYPE 73",
+  "small": "APEX BUILD",
+  "sub": "BUFFS EXPLAINED · 2 BUILDS + CODES",
+  "swipe": "SWIPE FOR THE BUILDS ›",
+  "image": "mw4/gsc_Type73_Assault.png"
+ },
+ "cta": {
+  "white": "WHICH BUILD",
+  "gold": "DO YOU RUN?",
+  "sub": "VERSATILE OR CLOSE RANGE?",
+  "follow_sub": "FOR DAILY MW4 META",
+  "cutout": {
+   "img": "cut_cx_jukwon.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "weapons": [
+  {
+   "rank": 1,
+   "image": "mw4/gsc_Type73_Assault.png",
+   "short": "VERSATILE",
+   "title_white": "TYPE",
+   "title_gold": "73",
+   "class": "LMG",
+   "class_note": "META · WEAPON LEVEL 64",
+   "tagline": "VERSATILE",
+   "brightness": 1.2,
+   "build_code": "L04-KSMFT-I99S1-1",
+   "apex": "TYPE 73 ASSAULT",
+   "attachments": [
+    {
+     "type": "muzzle",
+     "label": "MUZZLE",
+     "name": "GAUGE-12 MONO"
+    },
+    {
+     "type": "laser",
+     "label": "LASER",
+     "name": "SCHLAGER VISIV-5"
+    },
+    {
+     "type": "optic",
+     "label": "OPTIC",
+     "name": "SZ SRE-7"
+    },
+    {
+     "type": "reargrip",
+     "label": "REAR GRIP",
+     "name": "ASSAULT-L9 WOOD GRIP"
+    },
+    {
+     "type": "underbarrel",
+     "label": "UNDERBARREL",
+     "name": "BRUEN RENEGADE GRIP"
+    }
+   ],
+   "sources": "codmunity.gg/weapon/mw4/type-73 MP #1 Versatile (Apex), code L04-KSMFT-I99S1-1, weapon level 64, updated 21/11/2026",
+   "badge": "MULTIPLAYER"
+  },
+  {
+   "rank": 2,
+   "image": "mw4/gsc_Type73_Assault.png",
+   "short": "CLOSE RANGE",
+   "title_white": "TYPE",
+   "title_gold": "73",
+   "class": "LMG",
+   "class_note": "CONTENDER · WEAPON LEVEL 64",
+   "tagline": "CLOSE RANGE",
+   "brightness": 1.2,
+   "build_code": "L04-KSM3Z-RTE51-1",
+   "apex": "TYPE 73 ASSAULT",
+   "attachments": [
+    {
+     "type": "muzzle",
+     "label": "MUZZLE",
+     "name": "GAUGE-12 MONO"
+    },
+    {
+     "type": "laser",
+     "label": "LASER",
+     "name": "SCHLAGER VISIV-5"
+    },
+    {
+     "type": "optic",
+     "label": "OPTIC",
+     "name": "SZ SRE-7"
+    },
+    {
+     "type": "stock",
+     "label": "STOCK",
+     "name": "NO STOCK"
+    },
+    {
+     "type": "underbarrel",
+     "label": "UNDERBARREL",
+     "name": "BRUEN RENEGADE GRIP"
+    }
+   ],
+   "sources": "codmunity MP #2 Close Range (Apex), code L04-KSM3Z-RTE51-1, weapon level 64, updated 20/11/2026",
+   "badge": "MULTIPLAYER"
+  }
+ ],
+ "note": "Only weapon slides 02/03 are used; cover + CTA come from the s1 data file."
+}
