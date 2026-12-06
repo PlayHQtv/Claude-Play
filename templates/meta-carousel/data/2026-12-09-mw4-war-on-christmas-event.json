@@ -1,0 +1,227 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "EVENT",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "mw4 war on christmas",
+  "war on christmas event pass",
+  "mw4 christmas event",
+  "mw4 event pass rewards"
+ ],
+ "overlap_ok": {
+  "2026-12-03-mw4-season-1-reloaded": "Reloaded overview had one event line; this is the full Event Pass list (free + premium), the in-season schedule and the new modes, posted on the day Stay Frosty + Snowball Fight go live"
+ },
+ "cover": {
+  "bleed": "ev_klaus_cover.jpg",
+  "bleed_top": 600,
+  "kicker": "SEASON 1 RELOADED · LIVE NOW",
+  "big": "WAR ON CHRISTMAS",
+  "big_max": 820,
+  "small": "ALL REWARDS + DATES",
+  "stamp": "NEW KLAUS OPERATOR + FREE JAK 12",
+  "swipe": "SWIPE FOR EVERY REWARD ›"
+ },
+ "slides": [
+  {
+   "sec": "EVENT PASS · FREE TRACK",
+   "title": "10 FREE REWARDS",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 140,
+     "nm": 32,
+     "sb": 21,
+     "gap": 14,
+     "fit": "ct gl",
+     "tiles": [
+      {
+       "img": "wr_jak_12.png",
+       "name": "JAK 12",
+       "sub": "<em>REWARD 10 · NEW SHOTGUN</em><br>Full-auto shotgun, free for everyone"
+      },
+      {
+       "img": "wr_m16_burst.png",
+       "name": "M16 BURST",
+       "sub": "<em>REWARD 8 · APEX FOR THE M4</em><br>Turns the M4 into an M16-style burst rifle"
+      }
+     ]
+    },
+    {
+     "rules": [
+      [
+       "MELEE",
+       "Reward 4: new ZLR Talonhawk melee"
+      ],
+      [
+       "ALSO",
+       "Black Coal operator skin, Joy Thief charm, BP token, DMZ Survival Kit, sticker, emblem, 1h Double XP"
+      ]
+     ]
+    },
+    {
+     "foot": "EARN XP IN ANY MODE TO PROGRESS"
+    }
+   ]
+  },
+  {
+   "sec": "EVENT PASS · PREMIUM TRACK",
+   "title": "9 PREMIUM REWARDS",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 250,
+     "fit": "",
+     "tiles": [
+      {
+       "img": "ev_klaus.png",
+       "pos": "50% 18%",
+       "name": "KLAUS",
+       "sub": "<em>REWARD 1 · NEW OPERATOR</em>"
+      }
+     ]
+    },
+    {
+     "rules": [
+      [
+       "BLIXEM",
+       "JAK 12 blueprint + JAK Barrage Apex"
+      ],
+      [
+       "FIR WARNING",
+       "M4 blueprint with the M16 Burst Apex"
+      ],
+      [
+       "SANTA'S SIX",
+       "Operator skin, the last reward"
+      ],
+      [
+       "ALSO",
+       "SERE Kit, calling card, frag skin, gun screen, loading screen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "WAR ON CHRISTMAS · SCHEDULE",
+   "title": "EVENT DATES",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 130,
+     "fit": "ct gl",
+     "tiles": [
+      {
+       "img": "wr_stayfrosty.png"
+      }
+     ]
+    },
+    {
+     "settings": [
+      [
+       "DEC 4 · MULTIPLAYER",
+       "TINY MAPS",
+       "Stairway and Hallway"
+      ],
+      [
+       "DEC 7 · DMZ",
+       "CHRISTMAS TRUCE",
+       "Two squads, one exfil helicopter"
+      ],
+      [
+       "DEC 9 · MULTIPLAYER",
+       "2 NEW MODES",
+       "Stay Frosty + Snowball Fight go live"
+      ],
+      [
+       "DEC 11 · DMZ",
+       "CONTRABAND",
+       "Seasonal Contraband appears"
+      ],
+      [
+       "DEC 16 · WARZONE",
+       "SUPPLY CRATES",
+       "Seasonal Supply Crates drop in Hajin"
+      ]
+     ]
+    },
+    {
+     "foot": "FREE TRIAL: DEC 18–21 · MP PLAYLIST, FULL DMZ, 2 CAMPAIGN MISSIONS"
+    }
+   ]
+  },
+  {
+   "sec": "HOW THE NEW MODES WORK",
+   "title": "NEW MODES",
+   "gap": 14,
+   "blocks": [
+    {
+     "cols": 1,
+     "h": 140,
+     "fit": "ct gl",
+     "tiles": [
+      {
+       "img": "cut_snowsniper_fb.png"
+      }
+     ]
+    },
+    {
+     "rules": [
+      [
+       "STAY FROSTY",
+       "Push a snowball into the enemy goal. Stack 3 into a snowman to win"
+      ],
+      [
+       "SNOWBALL FIGHT",
+       "Pick up ice bricks that do damage, first to the score limit wins"
+      ],
+      [
+       "CHRISTMAS TRUCE",
+       "DMZ: two squads exfil on one helicopter, each needs a Lieutenant Dog Tag holder"
+      ],
+      [
+       "SLAY DROP",
+       "Warzone: presents drop from the sky, some of them explode"
+      ],
+      [
+       "RESOLUTION: KILL",
+       "Kills in any mode climb a leaderboard: LMG blueprint + vehicle camo"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "white": "WHAT DO YOU",
+  "gold": "GRIND FIRST?",
+  "sub": "JAK 12, M16 BURST OR KLAUS?",
+  "save_kicker": "YOUR WAR ON CHRISTMAS CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 + WARZONE NEWS",
+  "cutout": {
+   "img": "cut_cx_valeria.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "MW4 War on Christmas event 🎄 Every Event Pass reward in Modern Warfare 4 Season 1 Reloaded: 10 free rewards including the new JAK 12 shotgun, the M16 Burst Apex for the M4 and the ZLR Talonhawk melee, 9 premium rewards including the new Klaus operator, plus the full event schedule and how Stay Frosty, Snowball Fight and Christmas Truce work. What are you grinding first? Comment below 👇 Save this & send it to your squad!\n#mw4 #waronchristmas #mw4event #jak12 #mw4rewards",
+ "first_comment": "JAK 12, M16 Burst or Klaus: what are you grinding first? 👇",
+ "tiktok_title": "MW4 War on Christmas: all rewards + dates",
+ "source": "Tier 1: callofduty.com blog 'Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded' (Dec 2026): War on Christmas Event Pass free track (Black Coal, Joy Thief, BP token, ZLR Talonhawk, DMZ Survival Kit, Deer Terror, Stuffer, M16 Burst Apex for M4, 1-hour Double XP, JAK 12) + premium track (Klaus, DMZ SERE Kit, Blixem JAK 12 w/ JAK Barrage, Wrap it Up, Fir Warning M4 w/ M16 Burst, Mighty Pine, Snow Day, Do Not Shake, Santa's Six), 'earn XP across modes', Scheduled Operations Dec 4/7/9/11/16 (Dec 2 Hajin snowballs omitted on the slide), Stay Frosty + Snowball Fight rules, Christmas Truce, Slay Drop, Resolution: Kill (LMG blueprint + vehicle camo), free trial Dec 18 10AM PT – Dec 21 10AM PT (first two campaign missions, select MP playlist, full DMZ). Images: official JAK 12 render, M16 Burst Apex gunsmith cut-out, Stay Frosty mode icon (blog), Klaus operator art + ZLR Talonhawk promo (Call of Duty Wiki), official snow sniper art cut-out.",
+ "notes": "Prepared 06.12.2026. Black Coal / Santa's Six images not available -> text only. Talonhawk gunsmith cut-out failed (axe head lost) -> text row."
+}

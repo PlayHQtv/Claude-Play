@@ -1,0 +1,185 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "OPERATOR",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "reece mw4",
+  "mw4 reece",
+  "reece operator mw4",
+  "how to unlock reece mw4"
+ ],
+ "overlap_ok": {
+  "2026-12-xx-mw4-complete-unlock-guide": "unlock guide showed Reece only as one tile; this is the dedicated Reece guide (CSI 'reece mw4' 62.5K +1000 %)"
+ },
+ "cover": {
+  "lineup": [
+   {
+    "img": "cx_skin_reece_dreadtiger.png",
+    "scale": 1.08
+   }
+  ],
+  "h": 560,
+  "overlap": 0,
+  "lineup_top": 640,
+  "kicker": "MW4 + DMZ OPERATOR",
+  "big": "REECE",
+  "big_max": 520,
+  "small": "HOW TO UNLOCK",
+  "small_max": 700,
+  "sub": "UNLOCK · ALL SKINS · FINISHING MOVE",
+  "swipe": "SWIPE FOR ALL SKINS ›"
+ },
+ "slides": [
+  {
+   "sec": "DMZ OPERATOR · REECE",
+   "title": "HOW TO UNLOCK",
+   "gap": 14,
+   "blocks": [
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_reece_default.png",
+       "name": "REECE",
+       "sub": "DMZ PLAYER LEVEL 4"
+      }
+     ],
+     "h": 470,
+     "overlap": 0
+    },
+    {
+     "settings": [
+      [
+       "UNLOCK",
+       "DMZ LEVEL 4",
+       "DMZ Player Level, not the Dog Tag level"
+      ],
+      [
+       "FINISHING MOVE",
+       "HAMMER DOWN",
+       "Unlocks together with Reece"
+      ],
+      [
+       "MODES",
+       "MP · DMZ · WZ",
+       "One operator for all three modes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "EVERY REECE SKIN",
+   "title": "ALL 4 SKINS",
+   "gap": 14,
+   "blocks": [
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_reece_default.png",
+       "name": "REECE",
+       "sub": "DMZ LEVEL 4"
+      },
+      {
+       "img": "cx_skin_reece_dreadtiger.png",
+       "name": "DREADED TIGER",
+       "sub": "BETA LEVEL 20"
+      },
+      {
+       "img": "cx_skin_reece_sable.png",
+       "name": "SABLE",
+       "sub": "PRESTIGE 9 · LV 50"
+      },
+      {
+       "img": "cx_skin_reece_sableprime.png",
+       "name": "SABLE PRIME",
+       "sub": "CLASSIC P9"
+      }
+     ],
+     "h": 560,
+     "overlap": -36
+    },
+    {
+     "rules": [
+      [
+       "BETA",
+       "Hit Level 20 in the beta? Dreaded Tiger may already be yours"
+      ],
+      [
+       "CLASSIC",
+       "Classic P9 also adds Sable Prime"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "sec": "MORE DMZ OPERATORS",
+   "title": "UNLOCK NEXT",
+   "gap": 14,
+   "blocks": [
+    {
+     "lineup": [
+      {
+       "img": "cx_skin_coffey_default.png",
+       "name": "COFFEY",
+       "sub": "DMZ LEVEL 9"
+      },
+      {
+       "img": "cx_skin_simone_default.png",
+       "name": "SIMONE",
+       "sub": "DMZ LEVEL 15"
+      },
+      {
+       "img": "cx_skin_hector_default.png",
+       "name": "HECTOR",
+       "sub": "DMZ LEVEL 19"
+      }
+     ],
+     "h": 560,
+     "overlap": -36
+    },
+    {
+     "rules": [
+      [
+       "SIMONE",
+       "Finishing move: Close Range"
+      ],
+      [
+       "HECTOR",
+       "Finishing move: Sucker Punch"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "cta": {
+  "white": "WHICH REECE",
+  "gold": "SKIN IS BEST?",
+  "sub": "DEFAULT, DREADED TIGER OR SABLE?",
+  "save_kicker": "YOUR MW4 OPERATOR CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 + WARZONE GUIDES",
+  "cutout": {
+   "img": "cut_cx_ghost.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "How to unlock Reece in MW4 🔓 Reece is a DMZ operator in Modern Warfare 4: reach DMZ Player Level 4 to unlock him and his Hammer Down finishing move. Here are all 4 Reece skins and how to get them (Dreaded Tiger, Sable, Sable Prime) plus the next DMZ operators Coffey, Simone and Hector. Which Reece skin do you run? Comment below 👇 Save this & send it to your squad!\n#mw4 #reece #mw4operators #mw4dmz #mw4skins",
+ "first_comment": "Which Reece skin is the best? 👇",
+ "tiktok_title": "How to unlock Reece in MW4 + all skins",
+ "source": "Tier 1: callofduty.com 'Ready for Launch: Modern Warfare 4 Progression and Prestige' (Oct 2026): Prestige 9 operator skins for Reece, Regular 'Sable' / Classic 'Sable Prime', unlocked at Prestige 9 Level 50. Tier 2: allthings.how MW4 operator guide (Reece = Shadow Company, DMZ Player Level 4, Hammer Down finishing move, Dreaded Tiger = Level 20 in the beta, Classic P9 gives base + Prime; DMZ operators unlock by DMZ Player Level, not Dog Tag level), u7buy / playnews.gg / Dexerto FR / gamesatlas (Reece DMZ level 4, Coffey 9, Simone 15, Hector 19; Simone Close Range, Hector Sucker Punch). Images: official operator skin renders (cut-outs from the unlock guide set).",
+ "notes": "Prepared 06.12.2026 (CSI 'reece mw4' 62,518 +1000 %). Coiled / Hunter's Veil / Rockslide images exist in cache but their unlock source is unverified -> not used."
+}
