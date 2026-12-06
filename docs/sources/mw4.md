@@ -20,11 +20,13 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - MW4 Intel – tier lists
 - Digital Foundry – graphics/performance only
 - Creator builds (only with credit, cross-checked): JustHazzardous, Astroboost
+- wzstats.gg – Warzone + MW4 MP builds, TTK/stats comparator (promoted 06.12.2026: 3+ correct uses that matched codmunity/warzoneloadout/official notes: KG-7, Warlord, Axion WZ; MW4 MP stats page Dec 04 matches the Dec 2 notes)
+- timesaver.gg – patch-note + event trackers, cross-check only (promoted 06.12.2026: 3 correct uses: patch summaries 26.11./29.11. and the War on Christmas schedule + Event Pass rewards, all matching the official Reloaded blog)
 - GameSpot – settings menus + guides (promoted 29.11.2026: 5+ correct uses that matched official menus / other Tier 2: Warzone settings, color settings, aim assist, movement settings, tips & tricks, KG-7 build)
 
 ## Candidates (evaluate, do not use alone)
 - Stat/TTK databases (e.g. sym.gg, TrueGameData) – for damage/TTK numbers, check MW4 coverage first
-- wzstats.gg – Warzone meta pick rates, check MW4 coverage first
+- (wzstats.gg promoted to Tier 2 on 06.12.2026, see above)
 - Fandom/CoD wiki pages for MW4 – weapon unlock levels, names (cross-check)
 - TikTok Creator Search Insights (user screenshots in docs/trends/) – topic demand, not facts
 
@@ -46,8 +48,14 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 04.12.2026: botlobbies.com/warzone-meta – Warzone tier board with builds, data from wzstats (updated hourly); good to confirm the current wzstats build when wzstats itself is cached/blocked (candidate).
 - 04.12.2026: codmetahub.com Warzone – daily meta ranking snapshot (cross-check of #1 gun only, candidate).
 
+- 06.12.2026: killstreaks.com – independent CoD stat database sourced to official patch notes, MP and Warzone rulesets kept separate, structured before/after patch diffs + TTK calculator. 1 correct use (Axion Warzone Reloaded values = official Dec 2 notes). Good for buff/nerf bars and TTK posts (cross-check).
+- 06.12.2026: codmetahub.com MW4 multiplayer ranking (31 weapons, tiers + builds, data sync daily) – 2nd use (Axion #1 MP + Warzone = codmunity/warzoneloadout); 1 more for Tier 2.
+- 06.12.2026: botlobbies.com/warzone-meta – 2nd use (Axion #1, CSG-35 #1 close range = wzstats data); 1 more for Tier 2.
+- 06.12.2026: games.gg MW4 guides – War on Christmas rewards + schedule matched the official blog 1:1 (1 use; event/reward lists cross-check).
+- 06.12.2026: mw4.gg operator/skin database – only community votes for "meta" (not usable for meta claims); news summaries stay cross-check only.
+
 ## Never
-- Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, AI-generated "news" sites, sources with watermarks we would show.
+- Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, boosting/blueprint shops with guides (e.g. unplayed.gg – sells weapon-leveling boosts; added 06.12.2026), AI-generated "news" sites, sources with watermarks we would show.
 
 ## Log
 - 24.11.2026: file created from the sources used 02.–24.11.
@@ -56,3 +64,4 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 28.11.2026: candidates added (Mobalytics/mw4intel/metaradar tier lists; CaC launch blog as Tier 1 equipment reference).
 - 29.11.2026: hardcoresnd.com news – exact summary of Infinity Ward X fix posts, flags what is only on X vs in the official patch notes (cross-check only)
 - 29.11.2026 (weekly): GameSpot promoted to Tier 2; candidates added (codmunity TTK + stats comparator, wzstats MW4 stats, codmunity Warzone meta); vendor/leak Reloaded sites added to Never.
+- 06.12.2026 (weekly): wzstats + timesaver promoted to Tier 2; candidates added (killstreaks.com, games.gg); codmetahub + botlobbies at 2 uses; unplayed.gg (boost shop) added to Never. No clear error found this week -> nothing dropped.

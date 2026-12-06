@@ -23,6 +23,7 @@ Always answer the user in German. The user wants to do as little as possible him
 - The verifier checks image-topic match and misattribution (e.g. the Argonaut helmet is not The Captain's).
 
 ## CURRENT RULES NOVEMBER 2026 – these OVERRIDE older sections below
+- (06.12.2026 weekly run) Non-build posts: caption line 1 + TikTok title START with the exact search phrase ("Best MW4 settings", "MW4 snipers") – test 06.–20.12., see SEARCH-PHRASE-FIRST TITLES. bin/prep.sh also runs uniform_check.py (NOT UNIFORM = stop, fix the images).
 
 ### Format and schedule
 - **Carousels only.** User 07.11.: "Wir bleiben erstmal bei Karussell Content".
@@ -502,6 +503,15 @@ firstCommentText stays ONE short question. TikTok title = search term. Spell che
 - No Warzone build on the slides -> keep "Best <gun> build MW4" + MP tags (never promise Warzone content the post doesn't have).
 - Reason: Warzone-targeted builds (VEL 46, ISO Nightshade, Mosin) ~1,085 views at day 3 vs MP-only builds ~545; CSI "meta warzone mw4" 1.03M. Measured 06.12./13.12.: keep if day-3 median ≥ +20 % and search share ≥ MP-only median, else roll back.
 - `qa.py --caption` now also fails on: not exactly 5 hashtags, broad tags (#callofduty, #fyp, #gaming …), duplicate tags, caption body outside 250–650 characters.
+
+### SEARCH-PHRASE-FIRST TITLES for non-build posts (weekly reach change 06.12.2026 – TEST until 20.12., see docs/reach-log.md)
+- Every explainer / reference / settings / ranking post: caption line 1 AND TikTok title START with the exact phrase people type in TikTok search (docs/trends/), e.g. "Best MW4 settings", "MW4 snipers", "MW4 maps", "MW4 unlock guide". Never start with "<topic> explained", "Every … in one post" or a hook; extra words come after the phrase ("Best MW4 settings: controller, KBM + PC").
+- Reason (data 06.12.): "Best perks MW4" 37 % and "How to level up weapons fast in MW4" 67 % search share vs "MW4 prestige explained" 3 % and "MW4 tips and tricks" 3 %; explainers win via For You, but their search tail is missing.
+- Build posts keep the WARZONE TARGETING test wording (two tests, two post types, no overlap).
+- Measured 13.12./20.12.: search share + views at day 3 and day 7 of the changed posts (unlock guide 07.12., settings 08.12., snipers 09.12., maps 10.12.) vs earlier explainers at the same age (tips 3 %, prestige 3 %, best AR 24 %, perks 37 %, weapon XP 67 %). Keep if median search share at day 7 ≥ 25 % with day-3 views not below the explainer median; else roll back.
+
+## Automatic check added 06.12.2026 – uniform weapon images
+- bin/prep.sh runs `uniform_check.py <data.json>` and stops with "NOT UNIFORM" when: a tile grid with weapon images mixes opaque (grey gunsmith) images with cut-outs; a contain-fit weapon cut-out fills < 75 % of its tile (canvas made for another tile aspect → tiny gun); weapon cut-outs in one grid differ in fill by > 0.15; or the cover gun is not a transparent cut-out while the tiles use cut-outs. Emblem/camo grids are not flagged. Tested 06.12.: the pre-fix sniper data (05.12.) fails with 4 errors, all current data files pass.
 
 ## REACH OPTIMIZATION – CONTINUOUS (user 24.11.2026: "Verbessere dich auch kontinuierlich selbstständig was die Reichweiten Optimierung angeht")
 - Weekly scheduled task "Reichweiten-Optimierung" (Sunday evening) + a quick check in every autopilot run.
