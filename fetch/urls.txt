@@ -1,0 +1,6 @@
+fetch/files/ev_frosty.webp https://www.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-008.webp
+fetch/files/q_KlausMW.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=Klaus%20MW4
+fetch/files/q_BlackCoal.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=Black%20Coal
+fetch/files/q_SantasSix.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=Santa%27s%20Six
+fetch/files/q_Talonhawk.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=Talonhawk
+fetch/files/q_WaronChristmas.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=30&prop=imageinfo&iiprop=url|size&gsrsearch=War%20on%20Christmas
