@@ -9,6 +9,8 @@ python3 -c "import spellchecker, cv2" 2>/dev/null || pip install -q --break-syst
 B=$(grep -oE '"[^"]*\.(png|jpe?g|webp)"' $D | tr -d '"' | xargs -r -n1 basename | grep -Ef <(grep -v '^#' img_blocklist.txt) || true); [ -z "$B" ] || { echo "BLOCKED IMAGE (baked-in logo): $B - stop"; exit 1; }
 python3 topic_check.py $D || { echo "TOPIC OVERLAP - stop"; exit 1; }
 # uniform weapon images: no grey gunsmith photos next to cut-outs, no tiny guns from a canvas of another tile aspect (repeated 05.12.)
+# rules of 09.12.2026 (anatomy builds, CTA v2 + standing operator, wallpaper, caption lint) - hard gate
+python3 rules_check.py $R $D || { echo "RULES ERROR - stop"; exit 1; }
 python3 uniform_check.py $D || { echo "NOT UNIFORM - stop"; exit 1; }
 python3 dupcheck.py $D | sed 's/^/dup: /' || echo "dup: WARNING - cover hero image was already used in an earlier post (pick another unless intended)"
 python3 $R.py $D $O >/dev/null 2>&1
