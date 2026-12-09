@@ -398,6 +398,13 @@ def cta(d):
             + '<img src="/assets/logo.png" style="position:absolute;left:60px;top:900px;width:120px">'
             + '<div style="position:absolute;left:205px;top:912px;font-family:Anton;font-size:62px;line-height:1;letter-spacing:3px">FOLLOW <span style="background:linear-gradient(170deg,var(--g1),var(--g2) 45%,var(--g3));-webkit-background-clip:text;color:transparent">@PLAYHQTV</span></div>'
             + f'<div style="position:absolute;left:207px;top:985px;font-weight:700;color:#cfcfcf;letter-spacing:6px;font-size:22px">{E(c["follow_sub"])}</div>')
+    # COMMENT CARD = STANDARD (user 09.12.2026 picked variant 2): fills the empty lower left and asks for comments
+    if not c.get('no_comment_card'):
+        body += ('<div class="t hud" style="position:absolute;left:60px;width:600px;top:1075px;height:120px;flex-direction:column;align-items:flex-start;justify-content:center;padding:0 34px">'
+                 f'<small style="font-size:19px;letter-spacing:5px;color:var(--g2);font-weight:700">{E(c.get("comment_kicker", "DROP YOUR ANSWER"))}</small><b style="font-family:Anton;font-size:46px;letter-spacing:2px;line-height:1.1">IN THE COMMENTS</b></div>'
+                 '<div style="position:absolute;left:62px;top:1222px;display:flex;gap:14px">'
+                 + ''.join(f'<span style="border:1.5px solid rgba(233,192,98,.6);border-radius:9px;padding:10px 20px;font-weight:700;font-size:23px;letter-spacing:5px;color:#ececec;background:rgba(0,0,0,.4)">{x}</span>' for x in ('BUILDS', 'NEWS', 'TIPS'))
+                 + '</div>')
     if c.get('cutout'):  # behind everything (user 15.11.2026: MW4 cut-outs against empty slides)
         body = R.cutout_html(c['cutout']) + body
     return page(body, {**d, 'footer': ''})
