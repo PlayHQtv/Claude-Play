@@ -1,9 +1,6 @@
-fetch/files/ds_q1.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size&gsrsearch=Deathstalker
-fetch/files/ds_q2.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size&gsrsearch=Fulton%20Drop%20Marker
-fetch/files/ds_q3.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size&gsrsearch=SERE%20Kit%20MW4
-fetch/files/ds_q4.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size&gsrsearch=Ballistic%20Gel%20Vest
-fetch/files/ds_q5.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size&gsrsearch=Secure%20Backpack%20MW4
-fetch/files/ds_q6.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size&gsrsearch=Med%20Kit%20MW4
-fetch/files/ds_q7.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size&gsrsearch=SAM%20Site%20Hajin
-fetch/files/ds_q8.json https://callofduty.fandom.com/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=50&prop=imageinfo&iiprop=url|size&gsrsearch=Agentic%20Targeting%20Core
-fetch/files/ds_q9.json https://callofduty.fandom.com/api.php?action=query&format=json&list=search&srlimit=20&srsearch=Deathstalker%20Modern%20Warfare%204
+fetch/files/ds_board.png https://static.wikia.nocookie.net/callofduty/images/e/e9/Deathstalker_BountyBoard_DMZ_MW4.png/revision/latest?cb=20261128010015
+fetch/files/ds_infil.png https://static.wikia.nocookie.net/callofduty/images/0/03/Hajin_Infil_Overview_Season1_DMZ_MW4.png/revision/latest?cb=20261128012137
+fetch/files/ds_load.jpg https://static.wikia.nocookie.net/callofduty/images/9/9d/Hajin_LoadingScreen_MW4_WZ2.jpg/revision/latest?cb=20261106235002
+fetch/files/ds_launch.jpg https://static.wikia.nocookie.net/callofduty/images/0/05/Hajin_Launch_DMZ_MW4.jpg/revision/latest?cb=20261113204753
+fetch/files/ds_pre.jpg https://static.wikia.nocookie.net/callofduty/images/f/f3/Hajin_PreRelease_DMZ_MW4.jpg/revision/latest?cb=20261005162731
+fetch/files/ds_wiki.json https://callofduty.fandom.com/api.php?action=parse&format=json&page=Deathstalker&prop=wikitext
