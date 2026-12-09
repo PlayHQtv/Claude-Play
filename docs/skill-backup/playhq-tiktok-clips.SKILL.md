@@ -697,3 +697,8 @@ Analysis 19.11. (50 posts, Metricool): "Best <gun> build MW4" posts = 4k–11k v
 
 ## FIXED SLOT PLAN 12.–15.12.2026 (user 09.12.2026: "Plane sinnvoll fest ein")
 The newest docs/trends/2026-12-09.md has a FIXED SLOT PLAN table. The autopilot follows it slot by slot (news first is the only override; listed fallbacks for fact problems). Sat 12.12. ~10:00 is RESERVED for the Meta Anatomy task – never fill it from the autopilot.
+
+## RULES GATE (user 09.12.2026: "Für alle Posts müssen nun die neuen Regeln gelten und keine Fehler passieren")
+- bin/prep.sh now runs templates/meta-carousel/rules_check.py <renderer> <data> before rendering and stops on any error: wallpaper + topic_keys present; build posts only via anatomy_render with a WHY line per weapon (build_render/"weapons" = error); CTA v2 (no no_comment_card, no chips); CTA cut-out = official operator render at right 20 / top 1000 / w 360; caption lint OK; tiktok_title + first_comment present.
+- Not automatable, still mandatory per post: standing pose of the CTA operator, official images on every slide, informative slides, full-size visual check, verifier PASS, pre-slot re-check of the real Metricool media.
+- Checked 10.12.: all 4 scheduled posts (Reece, Maps & modes, Deathstalker, Type 73) pass the gate.
