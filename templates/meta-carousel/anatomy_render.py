@@ -77,6 +77,7 @@ def main(path, out):
     d = json.load(open(path)); os.makedirs(out, exist_ok=True)
     pages = [('01_cover', S1.cover(d))] + [(f'{i + 2:02d}_slide', S1.slide(s, d)) for i, s in enumerate(d.get('slides', []))]
     pages += [(f'{len(pages) + i + 1:02d}_anatomy', anatomy(a, d)) for i, a in enumerate(d['anatomy'])]
+    pages += [(f'{len(pages) + i + 1:02d}_slide', S1.slide(s, d)) for i, s in enumerate(d.get('slides_after', []))]
     pages.append((f'{len(pages) + 1:02d}_cta', S1.cta(d)))
     if os.environ.get('ONLY'):
         keep = {x.zfill(2) for x in os.environ['ONLY'].split(',')}; pages = [p for p in pages if p[0][:2] in keep]
