@@ -51,7 +51,9 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 06.12.2026: killstreaks.com – independent CoD stat database sourced to official patch notes, MP and Warzone rulesets kept separate, structured before/after patch diffs + TTK calculator. 1 correct use (Axion Warzone Reloaded values = official Dec 2 notes). Good for buff/nerf bars and TTK posts (cross-check).
 - 06.12.2026: codmetahub.com MW4 multiplayer ranking (31 weapons, tiers + builds, data sync daily) – 2nd use (Axion #1 MP + Warzone = codmunity/warzoneloadout); 1 more for Tier 2.
 - 06.12.2026: botlobbies.com/warzone-meta – 2nd use (Axion #1, CSG-35 #1 close range = wzstats data); 1 more for Tier 2.
-- 06.12.2026: games.gg MW4 guides – War on Christmas rewards + schedule matched the official blog 1:1 (1 use; event/reward lists cross-check).
+- 06.12.2026: games.gg MW4 guides – War on Christmas rewards + schedule matched the official blog 1:1 (2 uses: + 09.12. Deathstalker Threat Briefing rewards + SAM site method matched the official blog/deep dive; event/reward lists cross-check).
+- 09.12.2026: dmztracker.gg/bosses – DMZ boss pages with dated source lists (Deathstalker: turrets, SAM counter, drops); matched official text (1 use).
+- 09.12.2026: callofduty.com DMZ Deep Dive Hajin "Locations of Interest" boards (blog body images MW4-DMZ-TOUR-OF-HAJIN-049..051) – official SAM Site / Exfil / UAV Tower / Compound screenshots for topic-matched DMZ slides (crop inside the frame, no labels).
 - 06.12.2026: mw4.gg operator/skin database – only community votes for "meta" (not usable for meta claims); news summaries stay cross-check only.
 
 ## Never

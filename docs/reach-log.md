@@ -134,3 +134,10 @@
 - REFERENCE TEST day 1 (unlock guide, 07.12. 18:08, ~13 h old): 316 views vs build posts day-1 median 365 (0.87x), For You 81 % vs build median 67 %, 1 share, 6 likes; new followers 07.12. = 30 (best day of the week, shared with the JAK 12 build). Too young for a verdict -> day-3 comparison on 10.12.
 - News (last 24 h): nothing new (Stay Frosty + Snowball Fight 09.12. are already in the 09.12. War on Christmas post).
 - Learned: explainers keep the For You lead (DMZ PvE 5.4x at day 2); fresh-gun builds (JAK 12) still beat old-gun builds at day 1.
+
+## 2026-12-09 – autopilot run (no alarm, 1 post scheduled)
+- Slots: 09.12. War on Christmas 09:57 + snipers 18:04, 10.12. Reece 10:03 + maps 18:06, 11.12. Type 73 Apex 17:56 were filled; NEW 11.12. 09:56 "MW4 Deathstalker" (DMZ Threat Briefing guide, event ends 15.12.; DMZ explainers win For You). QA 0/0, verifier PASS after one fix (slide 4 showed NuriGO Mall instead of a SAM site -> official SAM Site image from the Hajin deep dive), byte check 7/7, playhq/tmp cleaned.
+- Overlap note: one step (SAM site vs Deathstalker) repeats tip #9 of the 31.10. "DMZ mistakes 2" post as part of a new event guide -> flagged to the user, not added to overlap_ok.
+- Numbers (CoD same-age medians @1 423, @2 478, @3 562, @4 663): Best MW4 settings 3,796 @1 (8.97x, 96 % For You = best non-launch day 1 ever), unlock guide 756 @2 (1.58x), JAK 12 872 @2 (1.82x, 78 % search), DMZ PvE 2,668 @3 (4.74x), Apex reference 410 at ~14 h (0.97x), Axion MW4 + Warzone 458 @3 (0.81x). No post < 50 %, no ~0-view post -> no alarm.
+- News (last 24 h): Dec 7 MW4 + Warzone patch (Ranked Preseason uses curated CDL default classes, Christmas Truce live with the "Printed" camo, Warzone movement audio louder, bug fixes) = medium -> no post; scheduled facts still current (no weapon tuning).
+- Learned: big evergreen explainers with an exact search term (settings) explode on For You at day 1; the settings winner (>1,500 in 24 h) has no clean follow-up topic left (KBM/controller already inside it) -> no part 2.

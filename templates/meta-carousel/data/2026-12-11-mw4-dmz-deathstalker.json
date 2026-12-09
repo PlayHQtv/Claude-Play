@@ -1,0 +1,238 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "DMZ",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "mw4 deathstalker",
+    "deathstalker threat briefing",
+    "dmz deathstalker",
+    "agentic targeting core"
+  ],
+  "cover": {
+    "kicker": "DMZ THREAT BRIEFING · EVENT",
+    "big": "DEATHSTALKER",
+    "small": "GUIDE",
+    "sub": "HOW TO KILL IT · ALL 5 REWARDS",
+    "img": "ds_promo_c.jpg",
+    "chips": [
+      "SAM SITES",
+      "LAUNCHERS",
+      "10 EXFILS",
+      "ENDS DEC 15"
+    ],
+    "swipe": "SWIPE FOR THE GUIDE ›"
+  },
+  "slides": [
+    {
+      "sec": "THE BOSS",
+      "title": "A FLYING COMMANDER",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 400,
+          "tiles": [
+            {
+              "img": "cx_ksb_deathstalker.jpg",
+              "pos": "50% 45%"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "WHAT",
+              "Armored chopper with dual machine gun turrets. It roams over Hajin."
+            ],
+            [
+              "WHEN",
+              "Threat Briefing: Deathstalker runs December 3 to 15."
+            ],
+            [
+              "GOAL",
+              "Shoot it down, loot its core, exfil with it. Repeat for more rewards."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "STEP 1 · FIND IT",
+      "title": "NO FIXED SPAWN",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 527,
+          "tiles": [
+            {
+              "img": "ds_map_c.jpg",
+              "pos": "50% 50%"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "ICON",
+              "Find the DEATHSTALKER icon on the Tac Map and ping it."
+            ],
+            [
+              "ROAMS",
+              "Commanders roam Hajin and show up in many places. Track its route."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "STEP 2 · SHOOT IT DOWN",
+      "title": "SAM SITE FIRST",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 320,
+          "tiles": [
+            {
+              "img": "ds_samsite.jpg",
+              "pos": "50% 45%"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "CAPTURE",
+              "Hack the SAM Site's control computer as a Side Op, then defend it."
+            ],
+            [
+              "AUTO FIRE",
+              "Your SAM Site then targets enemy aircraft by itself. NuriGO West has one."
+            ],
+            [
+              "STAY CLOSE",
+              "Move too far away and enemy forces can take the site back."
+            ],
+            [
+              "NO SAM?",
+              "Bring Launchers and heavy weapons for the armor, and fight from hard cover."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "STEP 3 · LOOT + EXFIL",
+      "title": "GRAB THE CORE",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 400,
+          "tiles": [
+            {
+              "img": "ds_exfil.jpg",
+              "pos": "50% 50%"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "CORE",
+              "Search the debris for an Agentic Targeting Core."
+            ],
+            [
+              "EXFIL",
+              "Only an exfil with the Core counts. Progress adds up over deployments."
+            ],
+            [
+              "SQUAD",
+              "The whole squad gets credit when one player exfils with the part."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "ALL 5 REWARDS",
+      "title": "EXFIL REWARDS",
+      "gap": 12,
+      "blocks": [
+        {
+          "rules": [
+            [
+              "EXFIL 1",
+              "2x Fulton Drop Marker"
+            ],
+            [
+              "EXFIL 3",
+              "2x Med Kit"
+            ],
+            [
+              "EXFIL 5",
+              "2x 3-Plate Ballistic Gel Vest"
+            ],
+            [
+              "EXFIL 7",
+              "2x Medium Secure Backpack"
+            ],
+            [
+              "EXFIL 10",
+              "Advanced SERE Kit"
+            ]
+          ]
+        },
+        {
+          "head": "NEXT: RESUPPLY RUN X01",
+          "cols": 1,
+          "h": 180,
+          "tiles": [
+            {
+              "img": "x01_clean.jpg",
+              "pos": "50% 35%"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "DEC 15 – JAN 5",
+              "Trade X01 supplies for gear. Finish every order for an Advanced SERE Kit."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "white": "HOW MANY",
+    "gold": "CORES?",
+    "sub": "HOW FAR ARE YOU ON THE DEATHSTALKER TRACK?",
+    "save_kicker": "YOUR DEATHSTALKER CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 META + TIPS",
+    "cutout": {
+      "img": "cut_redeye_fb.png",
+      "right": -60,
+      "top": 1030,
+      "w": 540,
+      "fade": 75,
+      "bright": 1.25,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com 'Modern Warfare 4 and Warzone Season 1 Reloaded' blog (01.12.2026): Threat Briefing: Deathstalker Dec 3-15, flying Deathstalker Commander over Hajin, 'Use Launchers and heavy weapons to down the armored chopper', search the debris for an Agentic Targeting Core, exfil over multiple sessions, rewards Exfil 1 Fulton Drop Marker x2 / 3 Med Kit x2 / 5 3-Plate Ballistic Gel Vest x2 / 7 Medium Secure Backpack x2 / 10 Advanced SERE Kit; Resupply Run: X01 Dec 15 - Jan 5. MW4 Season 1 patch notes Dec 2 (Threat Briefing: Deathstalker, loot and exfil Agentic Targeting Cores). callofduty.com Season 1 blog (28.10.): 'All Squad members receive credit if one of them exfils with a scavenged part from a Commander'. callofduty.com DMZ Deep Dive Part 1 Hajin (05.10.): Commanders roam Hajin and can appear in many locations; SAM Sites captured as a Side Op at the control computer, defend until complete, battery automatically targets enemy aircraft, 'particularly useful against Deathstalkers', move too far away and enemy forces can reacquire the site. Call of Duty Wiki Deathstalker page: helicopter-sized autonomous drone with dual machinegun turrets (DMZ blog description), same vehicle as the MP killstreak. Tier 2: games.gg + allthings.how (DEATHSTALKER Tac Map icon + ping, NuriGO West SAM site works), dmzcodex (reward list). Images: official Reloaded DMZ promo (Call of Duty Wiki 'DMZ SeasonOneReloaded Promo2 MW4', cropped above the baked-in logos), Deathstalker killstreak menu art (same vehicle per wiki), official Hajin pre-release map (crop without the DMZ logo / HAJIN title), official Hajin Season 1 infil overview, official SAM Site + Exfil images from the callofduty.com DMZ Deep Dive Hajin Locations of Interest boards (cropped inside the frames, no labels), X01 screenshot.",
+  "notes": "Prepared 09.12.2026 (autopilot) for Fri 11.12. ~10:00. DMZ explainers win For You (DMZ PvE explained 2,668 @3 = 4.7x). Event-specific guide, time-limited (ends 15.12.). Overlap note: the 31.10. 'DMZ mistakes 2' post had one tip 'pull the Deathstalker over a SAM site'; here the SAM site is one step of a new event guide (flagged in the report). The Deathstalker killstreak art was a small tile in the unlock guide; never a cover. Board render (Deathstalker BountyBoard) rejected: rotor blades cut at the image edges. Verifier 09.12.: FAIL only on slide 4 image (NuriGO Mall instead of a SAM site) -> official SAM Site image; slide 5 official Exfil image; slide 6 Resupply wording + X01 strip fixed.",
+  "caption": "MW4 Deathstalker 🚁 How to beat the Deathstalker in Modern Warfare 4 DMZ: the Threat Briefing runs in Hajin until December 15. Find the flying Commander on the Tac Map, capture a SAM Site or bring Launchers, loot the Agentic Targeting Core and exfil with it. 10 exfils unlock all 5 rewards, up to the Advanced SERE Kit. How many cores do you have? Comment below 👇 Save this for your next deploy & send it to your squad!\n#mw4 #mw4dmz #deathstalker #dmztips #dmzevent",
+  "first_comment": "How many Agentic Targeting Cores have you exfilled? 👇",
+  "tiktok_title": "MW4 Deathstalker: DMZ Threat Briefing guide + rewards"
+}
