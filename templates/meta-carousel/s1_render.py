@@ -398,8 +398,17 @@ def cta(d):
             + '<img src="/assets/logo.png" style="position:absolute;left:60px;top:900px;width:120px">'
             + '<div style="position:absolute;left:205px;top:912px;font-family:Anton;font-size:62px;line-height:1;letter-spacing:3px">FOLLOW <span style="background:linear-gradient(170deg,var(--g1),var(--g2) 45%,var(--g3));-webkit-background-clip:text;color:transparent">@PLAYHQTV</span></div>'
             + f'<div style="position:absolute;left:207px;top:985px;font-weight:700;color:#cfcfcf;letter-spacing:6px;font-size:22px">{E(c["follow_sub"])}</div>')
-    # COMMENT CARD = STANDARD (user 09.12.2026 picked variant 2): fills the empty lower left and asks for comments
-    if not c.get('no_comment_card'):
+    # COMMENT CARD = STANDARD (user 09.12.2026 picked variant 2; "sieht seltsam aus" -> tidied): a glass button the same size as
+    # SAVE THIS directly under it (two CTAs as one group, centred), FOLLOW block moves down; no loose chips.
+    v = os.environ.get('CTA_V', 'g')
+    if not c.get('no_comment_card') and v == 'g':
+        bubble = ('<svg width="44" height="40" viewBox="0 0 44 40" style="flex:none"><path d="M6 4h32a4 4 0 0 1 4 4v18a4 4 0 0 1-4 4H18l-9 8v-8H6a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4z" '
+                  'fill="none" stroke="#e9c062" stroke-width="3" stroke-linejoin="round"/><circle cx="14" cy="17" r="2.6" fill="#e9c062"/><circle cx="22" cy="17" r="2.6" fill="#e9c062"/><circle cx="30" cy="17" r="2.6" fill="#e9c062"/></svg>')
+        body = body.replace('top:900px;width:120px', 'top:1040px;width:120px').replace('left:205px;top:912px', 'left:205px;top:1052px').replace('left:207px;top:985px', 'left:207px;top:1125px')
+        body += ('<div class="t hud" style="position:absolute;left:150px;width:640px;top:830px;height:110px;justify-content:center;gap:22px;z-index:4">'
+                 + bubble + f'<div class="tx" style="padding:0"><small style="font-size:19px;letter-spacing:5px;color:var(--g2);font-weight:700">{E(c.get("comment_kicker", "DROP YOUR ANSWER"))}</small>'
+                 '<b style="display:block;font-family:Anton;font-size:44px;letter-spacing:2px;line-height:1.05;color:#f3f3f3">IN THE COMMENTS</b></div></div>')
+    elif not c.get('no_comment_card'):
         body += ('<div class="t hud" style="position:absolute;left:60px;width:600px;top:1075px;height:120px;flex-direction:column;align-items:flex-start;justify-content:center;padding:0 34px">'
                  f'<small style="font-size:19px;letter-spacing:5px;color:var(--g2);font-weight:700">{E(c.get("comment_kicker", "DROP YOUR ANSWER"))}</small><b style="font-family:Anton;font-size:46px;letter-spacing:2px;line-height:1.1">IN THE COMMENTS</b></div>'
                  '<div style="position:absolute;left:62px;top:1222px;display:flex;gap:14px">'
