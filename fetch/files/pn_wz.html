@@ -1,0 +1,6994 @@
+
+
+     
+
+    
+
+
+<!DOCTYPE HTML>
+<html lang="en">
+
+	
+
+
+    
+	
+
+	
+	
+
+  <head>
+
+	
+	
+
+	<script>
+
+        var curUrl = window.location.href;
+
+		var isDev = window.location.host.includes("dev") || window.location.host.includes("preview") || window.location.host.includes("test");
+        var isStage = window.location.host.includes("stage");
+        var codDomain = isDev ? 'profile-dev' : isStage ? 'profile-stage' : 'profile';
+       // var domain = isDev || isStage || window.location.host.includes("profile") ? "s-dev" : "s";
+        var domain = isDev ? 's-dev': isStage ? 's-stage' : "s";
+        var siteId, fetchUrl;
+
+        if(curUrl.includes("callofduty.com") > 0) {
+            siteId = "cod";
+            fetchUrl = "https://" + codDomain + ".callofduty.com";
+        }
+        else if(curUrl.includes("crashbandicoot.com") > 0) {
+			siteId = "crash";
+            fetchUrl = "https://" + domain + ".crashbandicoot.com";
+        }
+        else if(curUrl.includes("tonyhawkthegame.com") > 0) {
+            siteId = "th";
+            fetchUrl = "https://" + domain + ".tonyhawkthegame.com";
+        }
+        else if(curUrl.includes("sekirothegame.com") > 0) {
+            siteId = "sekiro";
+            fetchUrl = "https://" + domain + ".sekirothegame.com";
+        }
+        else if(curUrl.includes("activision.com") > 0) {
+            siteId = "activision";
+            fetchUrl = "https://" + domain + ".activision.com";
+        }
+
+		var OneTrust = {
+				dataSubjectParams: {
+					id: "",
+					isAnonymous: false,
+					token : ""
+				}
+			};		
+			function otGetCookie (cookieName) {
+				var i = 0,
+					cookies = document.cookie.split(";"),
+					length = cookies.length,
+					trimRegex = /^\s+|\s+$/g,
+					cookiePair;
+
+				for (; i < length; i++) {
+					cookiePair = cookies[i].split('=');				
+					if (cookiePair[0].replace(trimRegex, '') === cookieName) return unescape(cookiePair[1]);
+				}
+			}
+			var loggedIn = otGetCookie("ACT_SSO_COOKIE") || otGetCookie("s_ACT_SSO_COOKIE") || false;
+			if(loggedIn) {
+
+				var xsrfToken = otGetCookie("XSRF-TOKEN");
+				var ssoCookieValue = otGetCookie("ACT_SSO_COOKIE");
+    			var headers = {
+        			'Cookie': "ACT_SSO_COOKIE=" + ssoCookieValue,
+					'X-XSRF-TOKEN': xsrfToken
+    			}
+
+				fetch(fetchUrl + "/" + siteId + "/regulations/onetrust/auth", {
+					method: "POST",
+            		credentials: 'include',
+            		mode: 'cors',
+					headers: headers
+				})
+				.then((response) => response.json())
+				.then((json) => { 
+					OneTrust = {
+						dataSubjectParams: {
+							id: json.userId,
+							isAnonymous: false,
+							token : json.token
+						}
+					};
+					console.log("OneTrust: ",OneTrust);
+				})
+        		.catch(error => {
+                    // Handle errors
+                    console.error('Fetch error:', error); 
+                });
+			}
+			window.addEventListener("OneTrustGroupsUpdated", handleOneTrustGroupsUpdated);
+		    function handleOneTrustGroupsUpdated() {
+				if(loggedIn) {
+        			var xsrfToken = otGetCookie("XSRF-TOKEN");
+                    var ssoCookieValue = otGetCookie("ACT_SSO_COOKIE");
+                    var headers = {
+            			'Cookie': "ACT_SSO_COOKIE=" + ssoCookieValue,
+                        'X-XSRF-TOKEN': xsrfToken
+                    };
+					fetch(fetchUrl + "/" + siteId + "/regulations/onetrust/preferences?activeGroups=" + OnetrustActiveGroups, {
+							method: "POST",
+							credentials: 'include',
+                			mode: 'cors',
+							headers: headers
+					})
+            		.catch(error => {
+                        // Handle errors
+                        console.error('Fetch error:', error);
+                    });
+
+				}
+			}
+
+	</script>
+
+
+
+    <meta charset="UTF-8"/>
+
+    <meta name="country" content="US"/>
+
+    
+    
+
+	
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+	
+    	<script src="//cdn.optimizely.com/js/18240914759.js" type="text/plain" class="opt-anon-category-2"></script>
+    
+
+
+	
+    
+
+         <script>var dataLayer = dataLayer || [],
+    	         digitalData = {"page":{"pageInfo":{"charSet":"UTF-8","language":"EN","country":"US","site":"callofduty","pageName":"callofduty:patchnotes:home:2026:12:call-of-duty-mw4-warzone-season-1-reloaded-patch-notes","siteSection":"patchnotes","siteSubsection":"call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"},"pageCategory":{"primaryCategory":"patchnotes","pageType":"sub category","subCategory1":"home"},"targetEntity":{"locale":"en_US","brand":"callofduty","categoryId":"['patchnotes', 'patchnotes:home', 'callofduty:patchnotes:home:2026:12:call-of-duty-mw4-warzone-season-1-reloaded-patch-notes']","pageURL":"https://www.callofduty.com/content/atvi/callofduty/patchnotes/web/en/home/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes.html","id":"call-of-duty-mw4-warzone-season-1-reloaded-patch-notes","name":"Call of Duty: Warzone Season 1 Patch Notes"}}};
+    </script>
+
+    
+    
+
+     
+     
+    <base href="https://www.callofduty.com"/> 
+
+
+
+	
+    
+
+	
+		<script>
+			(function(w,d,s,l,i){
+    			w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+                var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+                j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;j.setAttributeNode(d.createAttribute('data-ot-ignore'));
+                j.addEventListener('load', function() { 
+                    var _ge = new CustomEvent('gtm_loaded', { bubbles: true }); 
+                    d.dispatchEvent(_ge);
+                });
+                f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-T6X8245');
+		</script>                                                                                                                                                                        
+    
+
+
+    
+    
+
+     <title>Call of Duty: Warzone Season 1 Patch Notes</title>
+
+
+    
+    
+
+    <meta name="template" content="cod-article-template"/>
+    
+
+
+
+    
+    
+
+    
+
+
+	
+        
+        
+            
+        
+    
+
+    
+
+	<link rel="image_src" href="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg"/>
+
+    <meta property="og:title" content="Call of Duty: Warzone Season 1 Patch Notes"/>
+    <meta property="og:url" content="https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"/>
+	
+	
+	<meta property="og:type" content="website"/>
+
+    <meta property="og:image" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg"/>
+    <meta property="og:image:url" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg"/>
+    <meta property="og:image:secure_url" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg"/>
+
+    <meta name="twitter:title" content="Call of Duty: Warzone Season 1 Patch Notes"/>
+    
+	
+    <meta name="twitter:image" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+	<meta name="twitter:site" content="@CallofDuty"/>
+    <meta name="twitter:url" content="https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"/>
+
+    <!-- END SHARE META TAGS -->
+
+
+    
+    
+		
+
+	 
+
+   
+
+	
+	
+
+	
+	
+
+	
+    <script type="application/ld+json">
+        {
+          "@context": "http://schema.org",
+          "@type": "VideoGame",
+          "author": {
+                "@type": "Organization", 
+                "name": [""]
+          },
+          "contentRating": "",
+          "datePublished": "",
+          "description": "",
+          "gamePlatform": [],
+          "genre": ["Action Shooter"],
+          "image": "",
+          "name": "",
+	      "contentLocation": [],
+		  "playMode": [],
+		  "isAccessibleForFree": "False",
+          "inLanguage": [
+                {
+                    "@type": "Language",
+                    "name": "English"
+                }
+            ],
+            "thumbnailUrl": "",
+            "publisher": {
+                "@type": "Organization",
+                "name": "Activision Publishing",
+                "sameAs": [
+                    "http://www.activision.com",
+                    "https://www.youtube.com/user/ActivisionGames",
+                    "http://en.wikipedia.org/wiki/Activision"
+                ]
+
+            },        
+            "applicationCategory": "Game",
+            "operatingSystem": [],
+            "url": "",
+            "isPartOf": {
+                "@type":"VideoGameSeries",
+                "name":""
+            }
+        }
+
+    	</script>
+
+    
+    <!-- END SCHEMA TAGS -->
+
+    
+    
+    
+
+	<script> 
+        var ATVI = ATVI || {},
+			wcmmode;
+		if (false) wcmmode = 'edit';
+		if (false) wcmmode = 'design';
+		if (!false && !false) wcmmode = '';
+		ATVI.pageMode = wcmmode;
+		ATVI.pageEnv = ('www.callofduty.com'.indexOf('cmsauthor') > -1) ? 'dev' : 'prod';
+		ATVI.pageLocale = 'en';
+	</script>
+
+
+
+    
+    
+
+   
+
+   
+    <script>
+		(function() {
+
+    		if(window.location.href.includes("callofduty")) {
+
+                var winUrl = window.location.hostname,
+                    url = 'https://profile.callofduty.com/resources/common/scripts/sso.bar.js',
+                    prev = 'https://profile-dev.callofduty.com/resources/common/scripts/sso.bar.js',
+                    stage = 'https://profile-stage.callofduty.com/resources/common/scripts/sso.bar.js',
+                    author = '',
+                    scriptTag = document.createElement('script');
+                if (winUrl.indexOf('preview.') > -1 || winUrl.indexOf('test.') > -1 && prev) url = prev; //switch between "prev" and "url" for support team.
+                if (winUrl.indexOf('stage.') > -1 && stage) url = stage;
+                if (winUrl.indexOf('dev.') > -1) url = prev;
+                if (winUrl.indexOf('cmsauthor') > -1 && author) url = author;
+                scriptTag.setAttribute('src', url);
+                scriptTag.id = 'sso-bar-script';
+                document.write(scriptTag.outerHTML);
+
+    		}
+        })();
+
+        var config = {
+			containerId: 'cdo-bar',
+    		locale: 'en',
+			cms: true,
+    		communityId: 'cod',
+    		customSupportPath: '' || null
+        };
+
+    </script>
+
+    
+    	<script>
+        	(function() {
+                var initSsoLibrary = function() {
+                    if (typeof SSO == "object") {
+                        window.ssobar = new SSO.Bar(config);
+                	} else {
+                    	setTimeout(function() {
+                        	initSsoLibrary();
+                        }, 250);
+                    }
+                };
+
+        		if(window.location.href.includes("callofduty")) initSsoLibrary();
+
+			})();
+      	  </script>
+		
+   
+
+
+
+    
+    
+
+    
+
+	
+
+    
+
+	
+
+    
+
+    
+
+    
+    
+<link rel="stylesheet" href="/apps/atvi/global/clientlibs.3bf3f28740b0f13f93c845b52b11a008.css" type="text/css"><script type="text/javascript" src="/apps/atvi/global/clientlibs.cb1995ba239b2be5a1306ba3cd861623.js"></script>
+
+
+
+    
+        
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/clientlibs/core.257470ee6e06943e6cbb36e96840a51d.css" type="text/css"><script type="text/javascript" src="/apps/atvi/callofduty/editorial/clientlibs/core.123e430e66af98b87a2d8b10d0e04115.js" defer></script>
+
+
+    
+
+    
+
+
+
+
+	
+    
+	
+	 
+	 
+	
+	 
+
+	
+
+	
+        
+        
+
+            
+            
+				<link rel="alternate" hreflang="en-us" href="https://www.callofduty.com/content/atvi/callofduty/patchnotes/web/en/home/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"/>
+                <link rel="alternate" hreflang="x-default" href="https://www.callofduty.com/content/atvi/callofduty/patchnotes/web/en/home/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+	
+    
+    
+
+  
+
+
+    
+    
+    
+    
+    
+    <link rel="icon" href="https://www.callofduty.com/favicon.ico"/>
+	<link rel="icon" type="image/vnd.microsoft.icon" href="https://www.callofduty.com/favicon.ico"/>
+    <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="https://www.callofduty.com/favicon.ico"/>
+
+
+
+    <meta http-equiv="X-UA-Compatible" content="IE=100"/>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+	<link rel="apple-touch-icon" href="https://www.activision.com/content/dam/atvi/global/apple-touch-icon.png"/>
+	<meta name="robots" content="max-image-preview:large"/>
+
+    
+	
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+
+    
+    
+        
+    
+
+    
+    
+
+    <!--adobe launch header scripts-->
+        
+
+    <!--end adobe launch scripts-->
+
+
+	
+	
+
+	
+    	<meta name="google-site-verification" content="R-Kg5wv2g0DjQEL5i4ty-Xud4GcIXzVycLyo3wloQxw" />
+    
+
+
+  </head>
+
+
+	
+    
+
+
+<body class=" ">
+
+
+		
+		
+
+    
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6X8245" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+	
+
+
+
+        
+        
+	
+
+
+    
+
+        
+        <div class="root responsivegrid">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-layout blog-layout aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/clientlibs/core.257470ee6e06943e6cbb36e96840a51d.css" type="text/css">
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-layout/clientlibs.9551a678eb49cabaee7007b626eef2e3.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/clientlibs/core.123e430e66af98b87a2d8b10d0e04115.js"></script>
+<script src="/apps/atvi/callofduty/editorial/components/article-layout/clientlibs.78ba7d92b6b61fc0362e808db88808cd.js"></script>
+
+
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-layout/clientlibsPatchnotes.efffbe4f5b6ba4d4a7fa8df26ae6a393.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/components/article-layout/clientlibsPatchnotes.d41d8cd98f00b204e9800998ecf8427e.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="atvi-xfpage page basicpage">
+
+<section class="experience-fragment-container ">
+	
+
+	
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="cod-single-header aem-GridColumn aem-GridColumn--default--12">
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/global/components/structure/v2023/cod-single-header/clientlibs.7020e1cb70742ce1bafdc86703c06be6.css" type="text/css">
+<script src="/apps/atvi/callofduty/global/components/structure/v2023/cod-single-header/clientlibs.01de6d0a1edef75f194ff13daf97ea2f.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    <header id="cod-single-header" role="banner" class="cod-game-header cod-search-header">
+        <a class="skip-to-main-content-link" href="#main">Skip To Main Content</a>
+
+        <div class="cod-header_inner-container">
+            
+            <div class="cod-header_mobile-menu" data-menu="close">
+                
+                <div class="cod-header_mobile-button">
+                    <button aria-label="Menu dropdown" role="button" aria-controls="mobile-dropdown" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span class="visually-hidden">Menu dropdown</span>
+                    </button>
+                </div>
+
+                
+                <div id="mobile-dropdown" class="cod-header_mobile-dropdown">
+                    <div class="cod-header_mobile-dropdown-inner-container">
+                        
+                        <div class="cod-header_mobile-secondary-menu">
+                            
+                            
+
+	 
+	
+
+	<a href="/blog" aria-label="Read news about Call of Duty">
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/nav-logos/cod-news-logo.png" alt="News logo"/>
+	</a>	
+
+
+
+                            
+                            
+
+                            
+                            
+
+	 
+
+	<ul role="menu" id="menubar2" aria-label="Call of Duty News Menu">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+	</ul>
+
+
+                        </div>
+
+                        
+                        <div class="cod-header_mobile-primary-menu">
+                            
+                            
+
+     
+    
+
+	<a href="https://www.callofduty.com" aria-label="Visit the Call of Duty home page">
+
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/cod-logo.svg" alt="Call of Duty logo"/>
+
+	</a>	
+
+
+
+                            
+                            
+
+	 
+	
+
+	<ul class="cod-header_global-list" role="menu">
+		<li role="menuitem" aria-haspopup="true" data-index="0" class="dd" aria-expanded="false">
+			<a data-entext="Games" aria-controls="submenu-games">Games <span class="expand-arrow"></span></a>
+    		<ul id="submenu-games" role="menu" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/modernwarfare4" data-entext="Modern Warfare 4">Modern Warfare 4 <span class="expand-arrow"></span></a>
+
+</li>
+                <li role="menuitem">
+
+	<a href="/warzone" data-entext="COD: Warzone">COD: Warzone <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/mobile" data-entext="Call of Duty Mobile">Call of Duty Mobile <span class="expand-arrow"></span></a>
+
+</li>
+    		</ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="true" data-index="1" class="dd" aria-expanded="false">
+			<a data-entext="News" aria-controls="submenu-news">News <span class="expand-arrow"></span></a>
+            <ul id="submenu-news" role="menu" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blog" data-entext="Blogs">Blogs <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/guides" data-entext="Guides">Guides <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/patchnotes" data-entext="Patch Notes">Patch Notes <span class="expand-arrow"></span></a>
+
+</li>
+            </ul>
+    	</li>
+		<li role="menuitem" data-index="2" aria-expanded="false">
+			
+
+	<a href="/store" data-entext="Store">Store <span class="expand-arrow"></span></a>
+
+
+            
+		</li>
+		<li role="menuitem" aria-haspopup="true" data-index="3" class="dd" aria-expanded="false">
+			<a data-entext="Esports" aria-controls="submenu-esports">Esports <span class="expand-arrow"></span></a>
+			<ul id="submenu-esports" role="menu" class="nav-expand-content">
+            	<li role="menuitem">
+					<a href="https://www.callofdutyleague.com/en-us/" aria-label="Visit the Call of Duty League website" target="_blank" data-entext="Call of Duty League">Call of Duty League</a>
+				</li>
+            	<li role="menuitem">
+					
+
+	<a href="/mobile/esports" data-entext="Call of Duty Mobile World Championship">Call of Duty Mobile World Championship <span class="expand-arrow"></span></a>
+
+
+				</li>
+            	<li role="menuitem">
+					<a href="https://www.worldseriesofwarzone.com/" aria-label="Visit the World Series of Warzone website" target="_blank" data-entext="World Series of Warzone">World Series of Warzone</a>
+				</li>
+            </ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="false" data-index="4">
+			<a href="https://support.activision.com" data-entext="Support" aria-label="Visit the Activision Support website" target="_blank">Support</a>
+		</li>
+		
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul role="menu" class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+    </ul>
+
+
+                        </div>
+
+                        
+                        <div class="cod-header_mobile-sso">
+                            <div class="logged-out">
+                                <a class="sso-login" href="https://profile.callofduty.com/cod/login" data-entext="Login">Login</a>
+                                <span>|</span>
+                                <a href="https://profile.callofduty.com/cod/signup" class="sso-signup" aria-label="Sign up for a Call of Duty account" data-entext="Sign Up">Sign Up</a>
+                            </div>
+
+                            <div class="logged-in" aria-expanded="false">
+                                <a class="sso-profile" href="https://profile.callofduty.com/cod/profile" aria-label="Visit your Call of Duty profile" data-entext="Profile">Profile</a>
+                                <span>|</span>
+                                <a class="sso-logout" href="https://profile.callofduty.com/do_logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+
+
+            </div>
+
+            
+            <div class="cod-header_primary-logo">
+                
+
+     
+    
+
+	<a href="https://www.callofduty.com" aria-label="Visit the Call of Duty home page">
+
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/cod-logo.svg" alt="Call of Duty logo"/>
+
+	</a>	
+
+
+            </div>
+
+            
+            <div class="cod-header_secondary-logo">
+                
+
+	 
+	
+
+	<a href="/blog" aria-label="Read news about Call of Duty">
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/nav-logos/cod-news-logo.png" alt="News logo"/>
+	</a>	
+
+
+            </div>
+
+            
+            
+
+            
+            <div class="cod-header_top-nav">
+                <div class="cod-header_desktop-nav_links">
+                    <nav>
+                        
+                        
+
+                        
+                        
+
+	 
+
+	<ul role="menu" id="menubar2" aria-label="Call of Duty News Menu">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+	</ul>
+
+
+                    </nav>
+                </div>
+            </div>
+
+            
+            <div class="cod-header_sso">
+                <div class="logged-out">
+                    
+                    <a href="https://profile.callofduty.com/cod/login" class="sso-login" aria-label="Log into your Call of Duty account" data-entext="Login">Login</a>
+                </div>
+
+                <div class="logged-in">
+                    <div class="account-name">
+                        <button aria-label="Call of Duty Account Settings" aria-expanded="false">
+                            <img src="/content/dam/atvi/callofduty/global/global-nav/profile_icon.png" alt="Profile Avatar logo"/>
+                            <span id="username"></span>
+                        </button>
+                    </div>
+
+                    <ul>
+                        <li>
+                            <a href="https://profile.callofduty.com/cod/profile" class="sso-profile" data-entext="Profile">Profile</a>
+                        </li>
+						
+                        <li>
+                            <a href="https://profile.callofduty.com/do_logout" class="sso-logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            
+            <div class="cod-header_locale-selector">
+                <div>
+    
+<link rel="stylesheet" href="/apps/atvi/global/components/content/atvi-locale-selector/clientlibs.f7dc4b2d1fe73813c0a90a67b45b024e.css" type="text/css">
+<script src="/apps/atvi/global/components/content/atvi-locale-selector/clientlibs.4a13c2ab7a8ee37f2f7bf5b7d87826e0.js"></script>
+
+
+
+
+
+
+<div class="atvi-locale-selector  open-down " data-selectedLocale="en" role="navigation" aria-label="locale-selector.ariaLabel">
+    <h2 class="visually-hidden">Choose your region</h2>
+
+    <p class="cur-locale-selector-btn">
+        <button id="locale-selector-toggle" aria-haspopup="listbox" aria-controls="locale-selector-list" aria-expanded="false" class="flag-button flag-en" aria-label="Selected region - United States">
+            <span class="visually-hidden">Selected region -
+                United States</span>
+            <span class="flag-icon" aria-hidden="true">United States</span>
+            <span class="flag-arrow"></span>
+        </button>
+    </p>
+
+    <div class="locale-panel" id="locale-selector-list" role="listbox">
+        <div class="locale-panel-inner-container">
+            <div class="locale-panel-header">
+                <p class="selected-region-text">
+                    <span class="label">Selected region:</span>
+                    <span class="locale-string">United States</span>
+                </p>
+                <p class="close-btn">
+                    <button type="button" aria-label="Close Menu">
+                        <span class="visually-hidden">Close Menu</span>+
+                    </button>
+                </p>
+            </div>
+
+            
+
+            
+
+            <ul>
+                <li class="active flag-en" data-lang="en" role="option" aria-selected>
+                    <a href="/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes" aria-label="United States">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United States
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+
+</div>
+            </div>
+
+            
+            <div class="cod-header_search" aria-expanded="false">
+                
+
+                
+
+                <form role="search" action="/blog/search">
+                    
+
+                    <button class="btn-search" type="submit" aria-label="Search">
+                        <img src="/content/dam/atvi/callofduty/cod-touchui/blog/common/search-icon.png" alt="Search"/>
+                    </button>
+                    <label for="search-input">Search</label>
+                    <input placeholder="Search Call of Duty News" type="search" id="search-input" name="search" spellcheck="false"/>
+                </form>
+            </div>
+
+            
+            <div class="cod-header_cta">
+                
+                <a href="/playnow/modernwarfare4" data-entext="Get Modern Warfare 4" aria-label="Get Modern Warfare 4">
+                    <span class="cod-header_cta-desktop">Get Modern Warfare 4</span>
+                    <span class="cod-header_cta-mobile">Get MW4</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+
+                <div id="mobile-sidebar" class="cod-header_mobile-sidebar"> 
+
+					<div class="cod-header_mobile-sidebar-inner-container">
+
+                        <div class="cod-header_mobile-sidebar_header">
+							<div class="cod-header_mobile-sidebar_header-back">
+
+                            </div>
+                            <button class="cod-header_mobile-sidebar_header-close">Close</button>
+                        </div>
+
+                        <div class="cod-header_mobile-sidebar_links">
+
+							<div class="menu-title"></div>
+							
+
+	 
+	
+
+	<ul class="cod-header_global-list" role="menu" aria-label="COD">
+		<li role="menuitem" aria-haspopup="true" data-index="0" class="dd" aria-expanded="false" data-menuname="Games">
+			<a data-entext="Games" aria-controls="submenu-games">Games <span class="expand-arrow"></span></a>
+    		<ul id="submenu-games" role="menu" aria-label="Games" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blackops7" data-entext="Black Ops 7">Black Ops 7 <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/blackops6" data-entext="Black Ops 6">Black Ops 6 <span class="expand-arrow"></span></a>
+
+</li>
+                <li role="menuitem">
+
+	<a href="/warzone" data-entext="COD: Warzone">COD: Warzone <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/mobile" data-entext="Call of Duty Mobile">Call of Duty Mobile <span class="expand-arrow"></span></a>
+
+</li>
+    		</ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="true" data-index="1" class="dd" aria-expanded="false" data-menuname="News">
+			<a data-entext="News" aria-controls="submenu-news">News <span class="expand-arrow"></span></a>
+            <ul id="submenu-news" role="menu" aria-label="News" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blog" data-entext="Blogs">Blogs <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/guides" data-entext="Guides">Guides <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/patchnotes" data-entext="Patch Notes">Patch Notes <span class="expand-arrow"></span></a>
+
+</li>
+            </ul>
+    	</li>
+		<li role="menuitem" data-index="2" aria-haspopup="false" data-menuname="Store">
+			
+
+	<a href="/store" data-entext="Store">Store <span class="expand-arrow"></span></a>
+
+
+		</li>
+		<li role="menuitem" aria-haspopup="true" data-index="3" class="dd" aria-expanded="false" data-menuname="Esports">
+			<a data-entext="Esports" aria-controls="submenu-esports">Esports <span class="expand-arrow"></span></a>
+			<ul id="submenu-esports" role="menu" aria-label="Esports" class="nav-expand-content">
+            	<li role="menuitem">
+					<a href="https://www.callofdutyleague.com/en-us/" aria-label="Visit the Call of Duty League website" target="_blank" data-entext="Call of Duty League">Call of Duty League</a>
+				</li>
+            	<li role="menuitem">
+					
+
+	<a href="/mobile/esports" data-entext="Call of Duty Mobile World Championship">Call of Duty Mobile World Championship <span class="expand-arrow"></span></a>
+
+
+				</li>
+            	<li role="menuitem">
+					<a href="https://www.worldseriesofwarzone.com/" aria-label="Visit the World Series of Warzone website" target="_blank" data-entext="World Series of Warzone">World Series of Warzone</a>
+				</li>
+            </ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="false" data-index="4">
+			<a href="https://support.activision.com" data-entext="Support" aria-label="Visit the Activision Support website" target="_blank">Support</a>
+		</li>
+        
+    </ul>
+
+    <ul role="menu" id="cod-header_mobile-sidebar_secondary" aria-label="News" class="nav-expand-content">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+	</ul>
+
+
+
+                        </div>
+
+                        <div class="cod-header_mobile-sidebar_sso">
+
+							<div class="logged-out">
+                                <a class="sso-login" href="https://profile.callofduty.com/cod/login" data-entext="Login">Login</a>
+                                <span>|</span>
+                                <a href="https://profile.callofduty.com/cod/signup" class="sso-signup" aria-label="Sign up for a Call of Duty account" data-entext="Sign Up">Sign Up</a>
+                            </div>
+
+                            <div class="logged-in">
+                                <a class="sso-profile" href="https://profile.callofduty.com/cod/profile" aria-label="Visit your Call of Duty profile" data-entext="Profile">Profile</a>
+                                <span>|</span>
+                                <a class="sso-logout" href="https://profile.callofduty.com/do_logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                
+
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</section></div>
+
+
+
+
+
+<main id="main-content" class="article-layout-content" data-article-type="patchnotes" data-article-layout="boxOut">
+    <div class="inner-container">
+        <div class="article-header-container">
+            
+            
+            
+            
+            
+
+            
+            
+    
+    
+
+    
+    <div class="graphics">
+        <div class="bg feature-img">
+            <img class="d-img" src="/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Main-Image-2.jpg"/>
+        </div>
+    </div>
+
+    
+    <div class="box-container">
+        
+        <h1 class="title">
+            Call of Duty: Warzone Season 1 Reloaded
+        </h1>
+
+        <!--*/ date-bylyine */-->
+        <div class="bylines mobile-up">
+            
+            <p class="dateline">December 02, 2026</p>
+            <p class="byline">
+                by Raven Software
+            </p>
+        </div>
+
+        <!--*/ tags */-->
+        <div class="tags">
+            
+            
+            
+
+    <ul class="tile-list">
+
+        <li class="tile game-tile warzone">
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            WZ
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+        </li>
+
+
+        <li class="tile tag-tile" data-value="patch-notes">
+			Patch Notes
+        </li>
+<li class="tile tag-tile" data-value="season-1">
+			Season 1
+        </li>
+
+
+    </ul>
+
+
+        </div>
+    </div>
+
+        </div>
+
+        <div class="article-body-container">
+            
+            <div class="side-nav-wrapper">
+                
+                
+                
+                    
+                    
+
+	<div class="side-nav-wrapper_inner-container">
+
+        <h6>Releases</h6>
+
+        <ul class="side-nav">
+            <li><a href="#dec7">December 7</a></li>
+        
+            <li><a href="#dec2">December 2</a></li>
+        </ul>
+	</div>
+
+
+                
+            </div>
+
+            
+            
+
+            <div class="body-content">
+                
+                
+    
+    
+    
+    
+
+    
+    
+
+    <div style="display:none" data-game="warzone"></div>
+
+    <!--*/ date-bylyine */-->
+    <div class="bylines mobile-down">
+        <p class="dateline">December 02, 2026</p>
+        <p class="byline">by Raven Software</p>
+    </div>
+
+    <div class="cta tablet-down-grid">
+        
+        
+
+        
+        
+
+        
+        
+
+        
+    </div>
+
+    <p class="subtitle"></p>
+
+    
+
+
+                
+                <div class="body-content-parsys">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/common/line_1.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/common/line_1.png" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-rich-text/clientlibs.da40d66e958bd6739f4759a2d6d0b0a3.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/components/article-rich-text/clientlibs.ce9412f9a242be04bd31ef61f3c00b8a.js"></script>
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_255280711-488221453 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_255280711-488221453 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_255280711-488221453 ">
+
+    <div class="cmp-text">
+        <h2 style="text-align: center;"><span class="raven-solid-stripe"><a id="dec7"></a>MONDAY DECEMBER 7</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_2133189011--1901227793 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_2133189011--1901227793 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_2133189011--1901227793 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade">AUDIO</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_62-2081296541 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_62-2081296541 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_62-2081296541 ">
+
+    <div class="cmp-text">
+        <ul>
+<li>Adjusted audio occlusion settings to improve audio consistency across maps.</li>
+<li>Slightly increased friendly and enemy movement audio, including footsteps, ascenders, and parachutes.</li>
+<li>Slightly decreased your own movement audio to make friendly and enemy audio easier to distinguish.</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_910694050--1982330368 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_910694050--1982330368 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_910694050--1982330368 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade">BUG FIXES</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_62_1033628474-1274441206 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_62_1033628474-1274441206 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_62_1033628474-1274441206 ">
+
+    <div class="cmp-text">
+        <ul>
+<li>Fixed an issue where trying to drag a downed enemy as they were eliminated could leave players unable to use Armor Plates until they respawned.</li>
+</ul>
+<ul>
+<li>Fixed an issue where Buy Stations showed the wrong discount when buying back a teammate with the Wingman perk in Resurgence.</li>
+</ul>
+<ul>
+<li>Fixed an issue where Buy Back discounts could stack, making Buy Backs cheaper than intended.</li>
+</ul>
+<ul>
+<li>Fixed an issue where players with a Loadout Drop and a Classified Weapon could lose the Specialist after redeploying.</li>
+</ul>
+<ul>
+<li>Fixed an issue where an incorrect icon appeared on the death screen after drowning.</li>
+</ul>
+<ul>
+<li>Fixed an issue where Shared Camo Challenges could fail to display the associated Weapon name.</li>
+</ul>
+<ul>
+<li>Fixed a visual issue where the missile on the Cronen Squall’s “Cronen Maelstrom” Apex Attachment could disappear during the reload animation when the Primary Weapon was out of ammo.</li>
+</ul>
+<ul>
+<li>Fixed multiple issues that could cause the game to crash, improving overall stability.</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/common/line_1.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/common/line_1.png" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1146958196--1368126138 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1146958196--1368126138 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1146958196--1368126138 ">
+
+    <div class="cmp-text">
+        <h2 style="text-align: center;"><span class="raven-solid-stripe"><a id="dec2"></a>WEDNESDAY DECEMBER 2</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_810623778--181363546 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_810623778--181363546 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_810623778--181363546 ">
+
+    <div class="cmp-text">
+        <h2 style="text-align: center;">CALL OF DUTY: WARZONE</h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_2052966892--1563518907 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_2052966892--1563518907 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_2052966892--1563518907 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade">EVENTS</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1512486674-1297081991 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1512486674-1297081991 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1512486674-1297081991 ">
+
+    <div class="cmp-text">
+        <h4><u>War on Christmas</u></h4>
+<h5> </h5>
+<p>Celebrate the holidays in this major community event, dropping new gameplay features throughout the holidays as part of the event’s Scheduled Operations, while earning themed rewards across the Event Pass.</p>
+<p> </p>
+<ul>
+<li><b>Scheduled Ops Event Pass</b><ul>
+<li>Earn XP to progress and unlock free rewards including the JAK 12 Shotgun and the ZLR Talonhawk Melee Weapon. </li>
+<li>Purchase the Premium Track to unlock the Klaus Operator and additional earnable rewards.</li>
+</ul>
+</li>
+</ul>
+<div> </div>
+<ul>
+<li><b>Ground Snow</b> <i>New Environmental Decor</i><ul>
+<li>Patches of melting snow can be found throughout the map, bringing a festive touch to Hajin.</li>
+</ul>
+</li>
+</ul>
+<div> </div>
+<ul>
+<li><b>Snowballs</b> <i>New Thematic Lethals </i><ul>
+<li>A new limited-time Lethal Equipment item found in Snowball Coolers scattered throughout the map.</li>
+<li>Snowballs function similarly to Throwing Knives but have a larger reserve capacity.</li>
+</ul>
+</li>
+</ul>
+<div> </div>
+<ul>
+<li><b>Slay Drop</b> <i>New Public Event</i><ul>
+<li>A festively wrapped aircraft will airdrop multiple Holiday Gift Crates into the field.</li>
+<li>Each Holiday Gift Crate has the potential to contain highly coveted rewards such as Specialist and Classified Weapons.<ul>
+<li>With multiple crates arriving throughout the event, don't be surprised if more than one Specialist makes its way into the match.</li>
+</ul>
+</li>
+<li>Not every gift is guaranteed to be nice, however. Holiday Gift Crates also have a chance to reveal some naughty surprises, so stay vigilant.</li>
+<li>There might even be a Weapon Camo awaiting players eager to unwrap their gifts.</li>
+<li>Slay Drop will be enabled two weeks after the launch of Season 01 Reloaded.</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_2061677658--793148434 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_2061677658--793148434 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_2061677658--793148434 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade">MODES</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Launchers-and-Snipers.jpg" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Launchers-and-Snipers.jpg" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1937137462-1899925992 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1937137462-1899925992 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1937137462-1899925992 ">
+
+    <div class="cmp-text">
+        <ul>
+<li><b>Snipers and Launchers</b><ul>
+<li>Combine the explosive power of Launchers with the deadly precision of Sniper Rifles in this limited-time mode taking place on Zodiac. </li>
+<li>Fine tune your long-range skills and watch out for splash damage from incoming rockets.</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<ul>
+<li><b>Extreme Resurgence </b><i>(In-Season)</i><b> </b><ul>
+<li>Increased Lobby Size<ul>
+<li>Increased the number of squads on Zodiac and Rebirth Island from 11 to 25 in Quads.</li>
+<li>Players can expect the same fast-paced Resurgence experience with significantly more competition throughout the match.</li>
+</ul>
+</li>
+<li>Increased Armor Plate Availability<ul>
+<li>Increased the quantity of available Armor Plates to accommodate the larger player count.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<ul>
+<li><b>Loaded Resurgence </b><i>(In-Season)</i><ul>
+<li>Drop into this limited-time Resurgence mode with your Loadout already equipped.</li>
+<li>Players retain their equipped Weapons when redeploying after an elimination.</li>
+<li>Earn additional Perks with each elimination, eventually unlocking the Specialist bonus.</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1200782130-1653358480 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1200782130-1653358480 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1200782130-1653358480 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="play"></a>PLAYLIST</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/MW4-WZ-S1R-Playlist-W1.jpg" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/MW4-WZ-S1R-Playlist-W1.jpg" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1709510217-539837669 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1709510217-539837669 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1709510217-539837669 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="weap"></a>BUY STATIONS</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_2038192989-1683534196 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_2038192989-1683534196 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_2038192989-1683534196 ">
+
+    <div class="cmp-text">
+        <ul>
+<li><b>Inventory</b><ul>
+<li>We've updated Buy Station inventories and pricing to improve access to Elite Perks and Weapon Augments while adjusting the availability of select Equipment.</li>
+<li><b>Added</b><ul>
+<li>All three Weapon Augments</li>
+</ul>
+</li>
+<li><b>Removed</b><ul>
+<li>Zipline Launcher</li>
+<li>Bomb Glider</li>
+</ul>
+</li>
+<li><b>Adjusted</b><ul>
+<li>Moved the two Elite Perks previously exclusive to Upgraded Buy Stations to Base Buy Stations.</li>
+<li>Moved Specialist from Base Buy Stations to Upgraded Buy Stations.</li>
+<li>Standardized the price of all Elite Perks and Weapon Augments to $6,000.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1906691266--1406567740 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1906691266--1406567740 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1906691266--1406567740 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="weap"></a>LOOT &amp; ECONOMY</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1857904882--1170756289 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1857904882--1170756289 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1857904882--1170756289 ">
+
+    <div class="cmp-text">
+        <ul>
+<li><b>Perk Availability</b><ul>
+<li>Updated the distribution of Perks across Supply Boxes, Contract rewards, and Ground Ops rewards.</li>
+<li>Legendary &amp; High Value Supply Boxes<ul>
+<li>Drill Instructor</li>
+<li>Survivor</li>
+</ul>
+</li>
+<li>Contracts &amp; Ground Ops<ul>
+<li>Incognito</li>
+<li>Deft Hands</li>
+</ul>
+</li>
+<li>Available Across Both Reward Sources<ul>
+<li>Adaptive</li>
+<li>Berserker</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<ul>
+<li><b style="">Zipline Launcher</b><ul>
+<li>Increased the spawn rate of the Zipline Launcher in loot to compensate for its removal from Buy Stations.</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<ul>
+<li><b>Weapon Availability</b><ul>
+<li>The following Weapons are now available in loot:<ul>
+<li>Cronen Osprey</li>
+<li>CFG-35</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_224317536--1310374751 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_224317536--1310374751 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_224317536--1310374751 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade">PERKS</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_826866276--204244716 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_826866276--204244716 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_826866276--204244716 ">
+
+    <div class="cmp-text">
+        <ul>
+<li><b>Wingman</b><ul>
+<li>The personal benefits provided by Wingman now persist after death.</li>
+</ul>
+</li>
+</ul>
+<blockquote>Players who have Wingman equipped through their Loadout, looted Perks, or Specialist at the time of their elimination will continue to benefit from reduced Buy Back costs and faster redeployment in Resurgence modes.</blockquote>
+<p> </p>
+<ul>
+<li><b>Hunter</b><ul>
+<li>Decreased the enemy detection radius from 30 meters to 22 meters.</li>
+</ul>
+</li>
+</ul>
+<blockquote>This adjustment affects the maximum distance at which nearby enemies can be detected by the Perk.</blockquote>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_71115134--893277911 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_71115134--893277911 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_71115134--893277911 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="weap"></a>EQUIPMENT</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_10_1267821417--886057404 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_10_1267821417--886057404 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_10_1267821417--886057404 ">
+
+    <div class="cmp-text">
+        <h4><u><b>Adjusted</b></u></h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1973167685--605074697 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1973167685--605074697 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1973167685--605074697 ">
+
+    <div class="cmp-text">
+        <p><b>» Battle Royale &amp; Resurgence «</b></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_938069006-1277172544 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_938069006-1277172544 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_938069006-1277172544 ">
+
+    <div class="cmp-text">
+        <ul>
+<li><b>Molotov</b><ul>
+<li>Molotovs thrown onto Vehicles will now burn their occupants as though they were directly struck by the Equipment.</li>
+</ul>
+</li>
+</ul>
+<blockquote>Compared to other explosives, Molotovs have had limited utility against Vehicles. This change provides players with a more effective way to force occupants out of a Vehicle.</blockquote>
+<p> </p>
+<ul>
+<li><b>C4</b><ul>
+<li>Increased the animation speed of the detonator, reducing the time required to detonate a deployed C4.</li>
+</ul>
+</li>
+</ul>
+<blockquote>The previous detonation timing made it difficult to airburst C4 in certain situations. By reducing this delay, we want to create more opportunities for skill mastery as players learn to time their detonations effectively.</blockquote>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_220646568--476793859 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_220646568--476793859 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_220646568--476793859 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="weap"></a>KILLSTREAKS</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1600980262-409740259 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1600980262-409740259 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1600980262-409740259 ">
+
+    <div class="cmp-text">
+        <ul>
+<li><b>Bomb Glider</b><ul>
+<li>The Bomb Glider no longer shares a call-in limit category with the Counter UAV and Turret Drone.</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<ul>
+<li><b>Impact Warhead</b><ul>
+<li>Increased the enemy warning radius from 25 meters to 45 meters.</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1680995626--165635308 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1680995626--165635308 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1680995626--165635308 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="weap"></a>CONTRACTS</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1734302267--1388306554 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1734302267--1388306554 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1734302267--1388306554 ">
+
+    <div class="cmp-text">
+        <ul>
+<li><b>Recon</b><ul>
+<li>Added a guaranteed non-UAV Killstreak to Contract loot rewards.</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<ul>
+<li><b>Most Wanted</b><ul>
+<li>Added a guaranteed non-UAV Killstreak to Contract loot rewards.</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<ul>
+<li><b>Scavenger</b><ul>
+<li>Increased the likelihood of receiving a Killstreak from the first and second Scavenger Supply Boxes.</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1447813833--1640484202 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1447813833--1640484202 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1447813833--1640484202 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="weap"></a>GROUND OPS</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1690248616--1288692030 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1690248616--1288692030 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1690248616--1288692030 ">
+
+    <div class="cmp-text">
+        <ul>
+<li><b>Safe Crack</b><ul>
+<li>Replaced the random Perk in the reward pool with a random Weapon Augment.</li>
+<li>Decreased the average amount of Cash rewarded.</li>
+<li>Decreased the total number of items rewarded.</li>
+</ul>
+</li>
+</ul>
+<blockquote>We've received feedback regarding the volume of loot that spills out of Safes, particularly when they're located in confined indoor spaces. This is further compounded by the physical size of certain rewards, such as Armor Satchels.<br />
+<br />
+With the introduction of Weapon Augments, we also felt that the overall value of Safe Crack rewards was higher than intended. We've consolidated select rewards into a single randomized drop to address both the physical volume of loot and the overall value of completing this Ground Op.</blockquote>
+<p> </p>
+<ul>
+<li><b>Radioactive Cache</b><ul>
+<li>Replaced the random Perk reward with a random Elite Perk.</li>
+<li>Replaced the Cash reward with a non-UAV Killstreak.</li>
+<li>The Radioactive Cache search area will now be displayed as a blue circle on the Minimap and Tac Map when a nearby player is in possession of a Geiger Counter.</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<ul>
+<li><b>Surveillance Tower</b><ul>
+<li>Pinging a Surveillance Tower will no longer automatically change its map icon to white.</li>
+<li>Active Surveillance Towers will now appear white on the Minimap and Tac Map exclusively for the squad that activated them.</li>
+<li>This change is intended to reduce friction when coordinating Surveillance Tower activations with squadmates.</li>
+</ul>
+</li>
+</ul>
+<blockquote>Our data indicates that player engagement with non-UAV Killstreaks, Elite Perks, and Weapon Augments is lower than we'd like. We recognize that UAVs are often the preferred purchase at Buy Stations, making it more difficult for these other items to compete for players' Cash.<br />
+<br />
+With these changes, we're introducing additional opportunities to acquire non-UAV Killstreaks through Contract and Ground Ops rewards. We're also improving access to Elite Perks and Weapon Augments through alternative loot sources, reduced pricing, and fewer restrictions at Buy Stations.</blockquote>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_593299583-263281979 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_593299583-263281979 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_593299583-263281979 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="weap"></a>WEAPONS</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-2081297997 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-2081297997 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-2081297997 ">
+
+    <div class="cmp-text">
+        <h4><u>New Weapons</u></h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Shotgun.jpg" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Shotgun.jpg" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_84-2081296605 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_84-2081296605 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_84-2081296605 ">
+
+    <div class="cmp-text">
+        <p><b>JAK 12</b> <i>Shotgun (In-Season)</i></p>
+<ul>
+<li><b>Available Criteria:</b> Unlockable via War on Christmas Event Pass.</li>
+<li>A fully automatic open-bolt shotgun driven by a recoil-mitigating gas system. Designed for sustained fire, it delivers a relentless volley of lead for superior room clearing.</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Tomahawk.jpg" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/wz/season-1-reloaded/Tomahawk.jpg" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_84_323239178-1948233612 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_84_323239178-1948233612 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_84_323239178-1948233612 ">
+
+    <div class="cmp-text">
+        <p><b>ZLR Talonhawk</b><i> Melee (In-Season)</i></p>
+<ul>
+<li><b>Available Criteria:</b> Unlockable via War on Christmas Event Pass.</li>
+<li>An exceptionally agile and versatile survival axe made of high-carbon steel with a reinforced handle for durability under extreme use.</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1616756651-1488726518 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1616756651-1488726518 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1616756651-1488726518 ">
+
+    <div class="cmp-text">
+        <h4><u>New Apex Attachemts</u></h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_84_161682056--2006600725 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_84_161682056--2006600725 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_84_161682056--2006600725 ">
+
+    <div class="cmp-text">
+        <p><b>JAK Barrage Apex Attachment</b> <i>(In-Season)</i></p>
+<ul>
+<li>Launch a salvo of adhesive explosives that stick to surfaces and targets before detonating with devastating results. Blocks Laser Attachments.<ul>
+<li>Weapon: JAK 12</li>
+</ul>
+</li>
+</ul>
+<p> </p>
+<p><b>M16 Burst Apex Attachment</b> <i>(In-Season)</i></p>
+<ul>
+<li>Equip the M16 Apex Attachment to trade full-auto fire for controlled bursts. A Marine Corps classic, the M16 is a hard-hitting, burst-fire rifle designed for improved range and stability at medium to long distances.<ul>
+<li>Weapon: M4</li>
+<li>Unlockable via War on Christmas Event Pass.</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1203582176--36355945 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1203582176--36355945 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1203582176--36355945 ">
+
+    <div class="cmp-text">
+        <h4><u>Weapon Adjustments</u></h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_44_522530235-1310077593 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_44_522530235-1310077593 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_44_522530235-1310077593 ">
+
+    <div class="cmp-text">
+        <p>We’re happy with the diversity we’re seeing across the Warzone weapon meta. While the Cronen Osprey has emerged as a clear outlier, our broader focus remains on ensuring a wide range of weapons feel viable and competitive.<br />
+<br />
+As part of that effort, we’ve reduced flinch and firing sway across all Modern Warfare 4 weapons and increased ADS speeds for slower Sniper Rifles to improve their overall handling and responsiveness.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_44-2081296481 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_44-2081296481 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_44-2081296481 ">
+
+    <div class="cmp-text">
+        <div><b>MW4 Weapons</b></div>
+<div> </div>
+<ul>
+<li>Reduced weapon sway when firing full auto weapons by ~30%</li>
+<li>Reduced recieved flinch by ~20%</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="table aem-GridColumn aem-GridColumn--default--12">
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/strategy-guide/components/blog/table/clientlibs.a03d0318d535fcb01fe552ec1cc7b4b4.css" type="text/css">
+<script src="/apps/atvi/callofduty/strategy-guide/components/blog/table/clientlibs.d41d8cd98f00b204e9800998ecf8427e.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-component table-container" data-accent="#F96800">
+
+    
+	<style>
+		.table-component {
+            --default-accent-color: #3ECCED;
+            --default-accent-color-40: #3ECCED66;
+            --default-accent-color-50: #3ECCED80;
+		}
+
+		[data-accent="#F96800"] {
+            --custom-accent-color: #F96800;
+            --custom-accent-color-40: #F9680066;
+            --custom-accent-color-50: #F9680080;
+        }
+	</style>
+
+	<div class="table-inner-container">
+
+        <div class="table__header">
+			<div class="table__header--title">
+                <h4>Assault Rifle Adjustments</h4>
+			</div>
+		</div>
+
+        <div class="table__content has-header-row row-padding-large stacked">
+
+            
+            
+                <div class="table__row table__row-0">
+                    
+						
+                        <div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-0 table__cell--col-1">
+                                <span class="header">Weapon</span>
+                            </div>
+                        
+                    
+						
+                        <div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-0 table__cell--col-2">
+                                <span class="header">Adjustments</span>
+                            </div>
+                        
+                    
+				</div>
+            
+
+			
+            
+
+                <div class="table__row table__row-1" data-row="C9">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-1 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--2032940101 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--2032940101 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--2032940101 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">AXION</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/Axion.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/Axion.png" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-1 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_448203832--916375851 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_448203832--916375851 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_448203832--916375851 ">
+
+    <div class="cmp-text">
+        <table cellspacing="0" cellpadding="0" border="1">
+<tbody><tr><td><b>Damage Profiles</b></td>
+<td>ㅤ</td>
+<td><b>Pre-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+<td>ㅤ</td>
+<td><b>Post-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+</tr><tr><td>Max Damage</td>
+<td>ㅤ</td>
+<td>40</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>40</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Max Damage Range</td>
+<td>ㅤ</td>
+<td>38 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>38 m</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Mid Damage 1</td>
+<td>ㅤ</td>
+<td>34</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>34</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Mid Damage Range 1</td>
+<td>ㅤ</td>
+<td>54.99 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>59.99 m</td>
+<td>ㅤ</td>
+<td><b><span class="color-green">9%↑</span></b></td>
+</tr><tr><td>Min Damage</td>
+<td>ㅤ</td>
+<td>30</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>32</td>
+<td>ㅤ</td>
+<td><b><span class="color-green">7%↑</span></b></td>
+</tr></tbody></table>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-223970906 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-223970906 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-223970906 ">
+
+    <div class="cmp-text">
+        <h5> </h5>
+<h5>Additional Adjustments<br />
+ </h5>
+<ul>
+<li>Gun Kick reduced by 8%</li>
+<li>View Kick reduced by 10%</li>
+<li>Bullet Velocity increased from 880m/s to 900m/s</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-2">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-2 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-2007290650 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-2007290650 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-2007290650 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">CRONEN OSPREY</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/CronenOsprey.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/CronenOsprey.png" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-2 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--30765639 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--30765639 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--30765639 ">
+
+    <div class="cmp-text">
+        <table cellspacing="0" cellpadding="0" border="1">
+<tbody><tr><td><b>Damage Profiles</b></td>
+<td>ㅤ</td>
+<td><b>Pre-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+<td>ㅤ</td>
+<td><b>Post-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+</tr><tr><td>Max Damage</td>
+<td>ㅤ</td>
+<td>31</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>30</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">3%↓</span></b></td>
+</tr><tr><td>Max Damage Range</td>
+<td>ㅤ</td>
+<td>34.9 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>34.9 m</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Mid Damage 1</td>
+<td>ㅤ</td>
+<td>28</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>26</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">7%↓</span></b></td>
+</tr><tr><td>Mid Damage Range 1</td>
+<td>ㅤ</td>
+<td>52.02 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>52.02 m</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Min Damage</td>
+<td>ㅤ</td>
+<td>26</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>24</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">8%↓</span></b></td>
+</tr><tr><td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr><tr><td><b>Location Modifiers</b></td>
+<td>ㅤ</td>
+<td><b>Pre-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+<td>ㅤ</td>
+<td><b>Post-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+</tr><tr><td>Headshot</td>
+<td>ㅤ</td>
+<td>1.23</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>1.15</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">7%↓</span></b></td>
+</tr></tbody></table>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_2042178118-1418360968 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_2042178118-1418360968 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_2042178118-1418360968 ">
+
+    <div class="cmp-text">
+        <h5> </h5>
+<h5>Additional Adjustments<br />
+ </h5>
+<ul>
+<li>Recoil increased by 8%</li>
+<li>Bullet Velocity decreased from 900m/s to 870m/s</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-3">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-3 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_826275085-465341395 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_826275085-465341395 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_826275085-465341395 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">PATRIOT XMR</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="COD Article Image">
+
+    
+    
+        <div class="article-image-container img-lazy-container">
+
+            
+
+            
+				
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/PatriotXMR.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/PatriotXMR.png" class="lazy " alt style=" "/>
+
+    
+
+				
+            
+
+            
+            
+        </div>
+        
+    
+
+
+</div></div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-3 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--285502184 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--285502184 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--285502184 ">
+
+    <div class="cmp-text">
+        <h5>Weapon Adjustments<br />
+ </h5>
+<ul>
+<li>Gun Kick Reduced by 10%</li>
+<li>View Kick Reduced by 15%</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1631463002-186865963 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1631463002-186865963 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1631463002-186865963 ">
+
+    <div class="cmp-text">
+        <h5>Attachment Adjustments<br />
+ </h5>
+<ul>
+<li><b>SO 898F 19</b><ul>
+<li>Recoil Control benefit improved from 10% to 18%</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+		</div>
+
+	</div>
+
+</div></div>
+<div class="table aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-component table-container" data-accent="#F96800">
+
+    
+	<style>
+		.table-component {
+            --default-accent-color: #3ECCED;
+            --default-accent-color-40: #3ECCED66;
+            --default-accent-color-50: #3ECCED80;
+		}
+
+		[data-accent="#F96800"] {
+            --custom-accent-color: #F96800;
+            --custom-accent-color-40: #F9680066;
+            --custom-accent-color-50: #F9680080;
+        }
+	</style>
+
+	<div class="table-inner-container">
+
+        <div class="table__header">
+			<div class="table__header--title">
+                <h4>SMG Adjustments</h4>
+			</div>
+		</div>
+
+        <div class="table__content has-header-row row-padding-large stacked">
+
+            
+            
+                <div class="table__row table__row-0">
+                    
+						
+                        <div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-0 table__cell--col-1">
+                                <span class="header">Weapon</span>
+                            </div>
+                        
+                    
+						
+                        <div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-0 table__cell--col-2">
+                                <span class="header">Adjustments</span>
+                            </div>
+                        
+                    
+				</div>
+            
+
+			
+            
+
+                <div class="table__row table__row-1" data-row="C9">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-1 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--423295557 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--423295557 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--423295557 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">ISO NIGHTSHADE</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/ISONightshade.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/ISONightshade.png" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-1 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_448203832--2137919275 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_448203832--2137919275 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_448203832--2137919275 ">
+
+    <div class="cmp-text">
+        <table cellspacing="0" cellpadding="0" border="1">
+<tbody><tr><td><b>Damage Profiles</b></td>
+<td>ㅤ</td>
+<td><b>Pre-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+<td>ㅤ</td>
+<td><b>Post-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+</tr><tr><td>Max Damage</td>
+<td>ㅤ</td>
+<td>34</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>32</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">6%↓</span></b></td>
+</tr><tr><td>Max Damage Range</td>
+<td>ㅤ</td>
+<td>14 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>12.52 m</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">11%↓</span></b></td>
+</tr><tr><td>Mid Damage 1</td>
+<td>ㅤ</td>
+<td>30</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>29</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">3%↓</span></b></td>
+</tr><tr><td>Mid Damage Range 1</td>
+<td>ㅤ</td>
+<td>24 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>21.01 m</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">12%↓</span></b></td>
+</tr><tr><td>Min Damage</td>
+<td>ㅤ</td>
+<td>23</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>23</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr></tbody></table>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-1833615450 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-1833615450 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-1833615450 ">
+
+    <div class="cmp-text">
+        <h5> </h5>
+<h5>Additional Adjustments<br />
+ </h5>
+<ul>
+<li>ADS speed slowed from 175ms to 185ms</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-2">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-2 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--678032102 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--678032102 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--678032102 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">WZ.55 STRIGA</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/Wz55STRIGA.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/Wz55STRIGA.png" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-2 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-1578878905 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-1578878905 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-1578878905 ">
+
+    <div class="cmp-text">
+        <table cellspacing="0" cellpadding="0" border="1">
+<tbody><tr><td><b>Damage Profiles</b></td>
+<td>ㅤ</td>
+<td><b>Pre-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+<td>ㅤ</td>
+<td><b>Post-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+</tr><tr><td>Max Damage</td>
+<td>ㅤ</td>
+<td>45</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>44</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">2%↓</span></b></td>
+</tr><tr><td>Max Damage Range</td>
+<td>ㅤ</td>
+<td>12.6 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>12.6 m</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Mid Damage 1</td>
+<td>ㅤ</td>
+<td>41</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>39</td>
+<td>ㅤ</td>
+<td><span class="color-red"><b>5%↓</b></span></td>
+</tr><tr><td>Mid Damage Range 1</td>
+<td>ㅤ</td>
+<td>22.99 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>21.51 m</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">6%↓</span></b></td>
+</tr><tr><td>Min Damage</td>
+<td>ㅤ</td>
+<td>32</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>32</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr></tbody></table>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-3">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-3 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_826275085--756202029 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_826275085--756202029 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_826275085--756202029 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">PPSH-41</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="COD Article Image">
+
+    
+    
+        <div class="article-image-container img-lazy-container">
+
+            
+
+            
+				
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/PPSh41.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/PPSh41.png" class="lazy " alt style=" "/>
+
+    
+
+				
+            
+
+            
+            
+        </div>
+        
+    
+
+
+</div></div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-3 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-1324142360 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-1324142360 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-1324142360 ">
+
+    <div class="cmp-text">
+        <table cellspacing="0" cellpadding="0" border="1">
+<tbody><tr><td><b>Damage Profiles</b></td>
+<td>ㅤ</td>
+<td><b>Pre-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+<td>ㅤ</td>
+<td><b>Post-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+</tr><tr><td>Max Damage</td>
+<td>ㅤ</td>
+<td>28</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>28</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Max Damage Range</td>
+<td>ㅤ</td>
+<td>10.01 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>11 m</td>
+<td>ㅤ</td>
+<td><b><span class="color-green">10%↑</span></b></td>
+</tr><tr><td>Mid Damage 1</td>
+<td>ㅤ</td>
+<td>25</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>25</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Mid Damage Range 1</td>
+<td>ㅤ</td>
+<td>19.99 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>20.98 m</td>
+<td>ㅤ</td>
+<td><b><span class="color-green">5%↑</span></b></td>
+</tr><tr><td>Min Damage</td>
+<td>ㅤ</td>
+<td>19</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>19</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr></tbody></table>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_48209398-226449346 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_48209398-226449346 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_48209398-226449346 ">
+
+    <div class="cmp-text">
+        <h5> </h5>
+<h5>Additional Adjustments<br />
+ </h5>
+<ul>
+<li>Gun Kick reduced by 8%</li>
+<li>View Kick reduced by 5%</li>
+<li>ADS speed improved from 210ms to 200ms</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-4">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-4 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--1187505192 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--1187505192 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--1187505192 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">CSG-35</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="COD Article Image">
+
+    
+    
+        <div class="article-image-container img-lazy-container">
+
+            
+
+            
+				
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/CSG35.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/CSG35.png" class="lazy " alt style=" "/>
+
+    
+
+				
+            
+
+            
+            
+        </div>
+        
+    
+
+
+</div></div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-4 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-1069405815 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-1069405815 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-1069405815 ">
+
+    <div class="cmp-text">
+        <table cellspacing="0" cellpadding="0" border="1">
+<tbody><tr><td><b>Damage Profiles</b></td>
+<td>ㅤ</td>
+<td><b>Pre-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+<td>ㅤ</td>
+<td><b>Post-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+</tr><tr><td>Max Damage</td>
+<td>ㅤ</td>
+<td>26</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>27</td>
+<td>ㅤ</td>
+<td><b><span class="color-green">4%↑</span></b></td>
+</tr><tr><td>Max Damage Range</td>
+<td>ㅤ</td>
+<td>11 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>11.48 m</td>
+<td>ㅤ</td>
+<td><b><span class="color-green">4%↑</span></b></td>
+</tr><tr><td>Mid Damage 1</td>
+<td>ㅤ</td>
+<td>24</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>24</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Mid Damage Range 1</td>
+<td>ㅤ</td>
+<td>20.02 m</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>20.02 m</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr><tr><td>Min Damage</td>
+<td>ㅤ</td>
+<td>19</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>19</td>
+<td>ㅤ</td>
+<td>No Change</td>
+</tr></tbody></table>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1545043457--1554972812 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1545043457--1554972812 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1545043457--1554972812 ">
+
+    <div class="cmp-text">
+        <h5> </h5>
+<h5>Additional Adjustments<br />
+ </h5>
+<ul>
+<li>Gun Kick reduced by 5%</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-5">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-5 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--1442241737 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--1442241737 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--1442241737 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">VEL 46</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="COD Article Image">
+
+    
+    
+        <div class="article-image-container img-lazy-container">
+
+            
+
+            
+				
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/VEL46.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/VEL46.png" class="lazy " alt style=" "/>
+
+    
+
+				
+            
+
+            
+            
+        </div>
+        
+    
+
+
+</div></div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-5 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-814669270 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-814669270 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-814669270 ">
+
+    <div class="cmp-text">
+        <table cellspacing="0" cellpadding="0" border="1">
+<tbody><tr><td><b>Location Modifiers</b></td>
+<td>ㅤ</td>
+<td><b>Pre-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+<td>ㅤ</td>
+<td><b>Post-patch</b></td>
+<td>ㅤ</td>
+<td> </td>
+</tr><tr><td>Neck</td>
+<td>ㅤ</td>
+<td>1</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>0.95</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">5%↓</span></b></td>
+</tr><tr><td>Upper Torso</td>
+<td>ㅤ</td>
+<td>1</td>
+<td>ㅤ</td>
+<td>→</td>
+<td>ㅤ</td>
+<td>0.95</td>
+<td>ㅤ</td>
+<td><b><span class="color-red">5%↓</span></b></td>
+</tr></tbody></table>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+		</div>
+
+	</div>
+
+</div></div>
+<div class="table aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-component table-container" data-accent="#F96800">
+
+    
+	<style>
+		.table-component {
+            --default-accent-color: #3ECCED;
+            --default-accent-color-40: #3ECCED66;
+            --default-accent-color-50: #3ECCED80;
+		}
+
+		[data-accent="#F96800"] {
+            --custom-accent-color: #F96800;
+            --custom-accent-color-40: #F9680066;
+            --custom-accent-color-50: #F9680080;
+        }
+	</style>
+
+	<div class="table-inner-container">
+
+        <div class="table__header">
+			<div class="table__header--title">
+                <h4>Sniper Rifle Adjustments</h4>
+			</div>
+		</div>
+
+        <div class="table__content has-header-row row-padding-large stacked">
+
+            
+            
+                <div class="table__row table__row-0">
+                    
+						
+                        <div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-0 table__cell--col-1">
+                                <span class="header">Weapon</span>
+                            </div>
+                        
+                    
+						
+                        <div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-0 table__cell--col-2">
+                                <span class="header">Adjustments</span>
+                            </div>
+                        
+                    
+				</div>
+            
+
+			
+            
+
+                <div class="table__row table__row-1" data-row="C9">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-1 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--1264812742 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--1264812742 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--1264812742 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">ASTAROTH .57</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/Astaroth57.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/Astaroth57.png" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-1 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-992098265 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-992098265 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-992098265 ">
+
+    <div class="cmp-text">
+        <h5>Weapon Adjustments<br />
+ </h5>
+<ul>
+<li>ADS speed improved from 693ms to 658ms</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-2">
+
+                    
+
+                        
+						
+
+							<div style="width:40%;flex-grow:0;" class="table__cell table__cell--row-2 table__cell--col-1">
+
+								
+								<div class="table__cell--key">Weapon:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--1519549287 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--1519549287 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--1519549287 ">
+
+    <div class="cmp-text">
+        <h3 style="text-align: center;">KG-7 VULCAN</h3>
+<h3 style="text-align: center;"> </h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/KG7Vulcan.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/body/mw4/all/KG7Vulcan.png" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+
+                        
+						
+
+							<div style="width:60%;flex-grow:0;" class="table__cell table__cell--row-2 table__cell--col-2">
+
+								
+								<div class="table__cell--key">Adjustments:</div>
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-737361720 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-737361720 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-737361720 ">
+
+    <div class="cmp-text">
+        <h5>Weapon Adjustments<br />
+ </h5>
+<ul>
+<li>ADS speed improved from 610ms to 590ms</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+		</div>
+
+	</div>
+
+</div></div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_1446191968-1573905001 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_1446191968-1573905001 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_1446191968-1573905001 ">
+
+    <div class="cmp-text">
+        <h4><u>Default Loadouts</u></h4>
+<h4> </h4>
+<ul>
+<li><b>Assault</b><ul>
+<li>Replaced the M4 with the Patriot XMR</li>
+</ul>
+</li>
+</ul>
+<div> </div>
+<ul>
+<li><b>Stalker</b><ul>
+<li>Replaced the ISO Nightshade with the Vel 46</li>
+</ul>
+</li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co_677307425--1459521695 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co_677307425--1459521695 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co_677307425--1459521695 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade">BUG FIXES</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text--745721346 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text--745721346 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text--745721346 ">
+
+    <div class="cmp-text">
+        <p><b><u>General</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue where launching Warzone on a free-to-play account prompted players to reinstall the game.</li>
+</ul>
+<p> </p>
+<p><b><u>Maps</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue causing players to take fall damage when mantling out of parachute.</li>
+</ul>
+<p> </p>
+<p><b>» Zodiac «</b></p>
+<p> </p>
+<ul>
+<li>Fixed various minor collision issues across the map.</li>
+<li>Fixed graphical issues that occurred when using certain graphics quality settings.</li>
+</ul>
+<p> </p>
+<p><b><u>Buy Stations</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue that caused the Buy Station interface to immediately close when accessed from the maximum interaction distance.</li>
+<li>Fixed an issue where arrow keys moved through unavailable Buy Station sections, slowing navigation to the Loadout Drop.</li>
+</ul>
+<p> </p>
+<p><b><u>Perks</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue that prevented the unique revive audio cue associated with Field Medic from being audible to all players.</li>
+<li>This audio cue is intended to be heard by all players when a revive benefits from Field Medic.</li>
+<li>Fixed an issue that could prevent Phantom from properly concealing players from certain Equipment, Perks, and Apex Attachments.</li>
+<li>Fixed an issue where the Wingman perk's Buy Back discount didn't apply when having Specialist.</li>
+</ul>
+<p> </p>
+<p><b><u>Equipment</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue that prevented players from picking up Weapons immediately after completing the Armor Plate animation.</li>
+<li>Fixed an issue that caused certain items held in-hand to be incorrectly removed or modified by the Shock Stick's haywire effect.</li>
+<li>Fixed an issue that prevented the Drill Charge from properly warning and eliminating Vehicle occupants when attached to a Vehicle.</li>
+<li>Fixed an issue where a Heartbeat Sensor bought with a Biometric Keycard at a Buy Station started with only 2% charge.</li>
+</ul>
+<p> </p>
+<p><b><u>Killstreaks</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue that prevented the Counter UAV from displaying the remaining time when the call-in limit had been reached.</li>
+<li>Fixed an issue causing the Artillery Beacon to block Players from completing the Supply Run contract.</li>
+</ul>
+<p> </p>
+<p><b><u>Field Upgrades</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue that caused the Perk Supply Box to behave inconsistently with other support boxes while in the Gas.</li>
+<li>Fixed an issue that prevented incoming missile warnings from properly appearing when a Vehicle or Killstreak was targeted by a SAM Airburst Turret.</li>
+</ul>
+<p> </p>
+<p><b><u>UI/UX</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue that caused incorrect request callouts to play when pinging certain Lethal or Tactical Equipment within the Backpack.</li>
+<li>Fixed an issue where locked Sprays displayed unnecessary lock and unlock-criteria text.</li>
+<li>Fixed an issue where the wrong player was shown as speaking while spectating.</li>
+<li>Fixed an issue where Legacy melee weapons looked misaligned in the Operator's hand when previewed in the Loadout menu.</li>
+<li>Fixed an issue where Operators could take longer than expected to fully load in the Winner's Circle and Match Summary.</li>
+<li>Fixed an issue where a red overlay could appear on screen during the Exfil cutscene if it started while the player was moving to spectating.</li>
+</ul>
+<p> </p>
+<p><b><u>Challenges</u></b></p>
+<p> </p>
+<ul>
+<li>Fixed an issue that prevented Daily Challenge completion notifications from appearing in Warzone.</li>
+<li>Fixed an issue that caused the Warzone Mastery Calling Card unlock requirements to exclusively reference Battle Royale.</li>
+<li>Fixed an issue that incorrectly awarded Bounty Contract completion progress to hunted squads for surviving as the target of a Bounty Contract.</li>
+<li>Fixed an issue where the Kingmaker Elite Warzone Challenge incorrectly displayed a requirement of 10 kills instead of 20. </li>
+</ul>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-center" data-emptytext="COD Article Image">
+
+    
+    
+        <div class="article-image-container img-lazy-container">
+
+            
+
+            
+				
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/common/line_1.png" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/patchnotes/common/line_1.png" class="lazy " alt style=" "/>
+
+    
+
+				
+            
+
+            
+            
+        </div>
+        
+    
+
+
+</div></div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_15-2081296389 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_15-2081296389 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_15-2081296389 ">
+
+    <div class="cmp-text">
+        <p style="text-align: justify;">For regular updates about all Call of Duty® related live issues, follow <a href="https://www.twitter.com/@CODUpdates">@CODUpdates</a>.</p>
+<p style="text-align: justify;">For regular updates about Call of Duty®: Warzone™, follow <a href="https://www.twitter.com/@RavenSoftware">@RavenSoftware</a>.</p>
+<p style="text-align: justify;">For updates about Call of Duty®: Black Ops 6 Multiplayer and Zombies, follow <a href="https://www.twitter.com/@Treyarch">@Treyarch</a>.</p>
+<p style="text-align: justify;">For regular updates about  Call of Duty®: Modern Warfare III, follow <a href="https://www.twitter.com/@SHGames">@SHGames</a>.</p>
+<p style="text-align: justify;">For updates about  Call of Duty®: Modern Warfare II, follow <a href="https://www.twitter.com/@InfinityWard" style="font-family: &quot;Hitmarker Text Regular&quot; , Arial;font-style: normal;font-weight: 400;">@InfinityWard</a><span style="font-family: &quot;Hitmarker Text Regular&quot; , Arial;font-style: normal;font-weight: 400;">.</span></p>
+<p style="text-align: justify;">For all sorts of other franchise content, check out our <a href="https://www.callofduty.com/blog">Call of Duty® Blog</a>.</p>
+<p style="text-align: justify;"> </p>
+<p style="text-align: justify;"><i>*Game features described above are based on current in-development features that are subject to change based on final development changes and/or game tuning or updates that may remove or modify some or all of the above features.</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+
+                
+                <div class="top-cta-container">
+                    <div class="sideline left"></div>
+                    <div class="top-cta">
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <a href="#main-content" class="atvi-cta-item">Back to Top</a>
+                    </div>
+                    <div class="sideline right"></div>
+                </div>
+            </div>
+
+            
+            <div class="side-cta-wrapper">
+
+                <div class="cta">
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+
+                    
+                    
+                        
+                        
+                        
+
+                        
+                        
+
+                        
+                        
+
+                        
+                        
+                        
+
+                        
+                        
+
+                        
+                        
+                    
+                    
+
+                    
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="related-wrapper">
+
+
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/promotions/verdansk-replay/components/pages/home/article-related-posts/clientlibs.22d0c191430b22422469cf2e74935a0b.css" type="text/css">
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-related-posts/clientlibs.22d0c191430b22422469cf2e74935a0b.css" type="text/css">
+<script src="/apps/atvi/callofduty/promotions/verdansk-replay/components/pages/home/article-related-posts/clientlibs.627477bc2256c1f38115f2083ac1f5ec.js"></script>
+<script src="/apps/atvi/callofduty/editorial/components/article-related-posts/clientlibs.991f23139c8d212e29348dc525a77969.js"></script>
+
+
+
+
+
+
+
+
+<div class="cq-placeholder article-related-posts-component" data-emptytext="COD Article Related Posts"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-related-posts-container ">
+    <div class="section-header">
+        <h2>Related Articles</h2>
+    </div>
+
+    
+    
+    
+
+    <div class="news-list">
+        <ul>
+            
+            
+            
+        </ul>
+    </div>
+</div>
+</div>
+    </div>
+
+    
+
+    
+    
+    <!-- Author-only publishing panel -->
+        
+    
+    
+</main>
+
+
+
+
+    <div class="atvi-xfpage page basicpage">
+
+<section class="experience-fragment-container ">
+	
+
+	
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="cod-footer aem-GridColumn aem-GridColumn--default--12">            
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/global/components/structure/v2023/cod-footer/clientlibs.cc90c6b71447e20501d164e3aef99d31.css" type="text/css"><script type="text/javascript" src="/apps/atvi/callofduty/global/components/structure/v2023/cod-footer/clientlibs.fe79ab00f5d0e5fad2180abf8b46135f.js" defer></script>
+
+
+
+
+
+
+
+<footer role="contentInfo" class="cod-global-footer ">
+
+	<div class="inner-footer">
+
+		<div class="legal-links">
+			
+                <ul>
+                    <li>
+						<a href="https://www.activision.com/legal" target="_blank">
+                        	Legal
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/terms-of-use" target="_blank">
+                        	Terms of Use
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/privacy-policy" target="_blank">
+                        	Privacy Policy
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://careers.activision.com" target="_blank">
+                        	Careers
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/cookie-policy" target="_blank">
+                        	Cookie Policy
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://support.activision.com" target="_blank">
+                        	Support
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.callofduty.com/values" target="_blank">
+                        	Code of Conduct
+                    	</a>
+					</li>
+                </ul>
+            
+		</div>
+
+		<div class="studio-links">
+			
+                <ul>
+                    <li class="atvi-logo">
+                        <a href="https://www.activision.com" target="_blank" aria-label="Visit the Activision website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/activision-logo.png" alt="Activision logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="treyarch-logo">
+                        <a href="https://www.treyarch.com" target="_blank" aria-label="Visit the Treyarch website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/treyarch-logo.png" alt="Treyarch Logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="shg-logo">
+                        <a href="https://www.sledgehammergames.com" target="_blank" aria-label="Visit the Sledgehammer Games website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/shg-logo.png" alt="Sledgehammer Games Logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="hms-logo">
+                        <a href="https://www.highmoonstudios.com" target="_blank" aria-label="Visit the Highmoon Studios website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/high-moon-logo.png" alt="High Moon Studios logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="digital-logo">
+                        <a href="https://www.digital-legends.com" target="_blank" aria-label="Visit the Digital Legends Entertainment website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/digital-legends-logo.png" alt="Digital Legends Entertainment logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="shanghai-logo">
+                        <a href="https://www.activision.com/company/locations/shanghai" target="_blank" aria-label="Visit the Activision Shanghai Studio profile page">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/atvi-shanghai-logo.png" alt="Shanghai Studio logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="iw-logo">
+                        <a href="https://www.infinityward.com" target="_blank" aria-label="Visit the Infinity Ward website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/iw-logo-white.webp" alt="Infinity Ward logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="raven-logo">
+                        <a href="https://www.ravensoftware.com" target="_blank" aria-label="Visit the Raven Software website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/raven-logo.png" alt="Raven logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="solid-state-logo">
+                        <a href="https://www.activision.com/solidstate" target="_blank" aria-label="Visit the Solid State Studios website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/solid-state-logo.png" alt="Solid State Studios logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="dw-logo">
+                        <a href="https://www.demonware.net" target="_blank" aria-label="Visit the Demonware website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/demonware-logo.png" alt="Demonware logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="beenox-logo">
+                        <a href="https://www.beenox.com" target="_blank" aria-label="Visit the Beenox website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/beenox-logo.png" alt="Beenox logo" loading="lazy"/>
+                        </a>
+                    </li>
+                </ul>
+            
+		</div>
+
+        
+		<div class="rating-links">
+			<ul>
+                <li class="na-logo">
+                	<a target="_blank" class="esrb-pc" href="https://www.esrb.org/EPCConfirm/832/" aria-label="Visit the Activision ESRB Privacy Certified Profile">
+  <!-- <img
+              src="https://imgs.callofduty.com/content/dam/atvi/global/ratings/esrb/esrb-privacy.jpg"
+              alt="ESBR Privacy Certified Logo"
+              loading="lazy"
+            /> -->
+
+            <img src="/content/dam/atvi/activision/home/footer/Privacy_Certified_Globe_color_2022.png" alt="ESBR Privacy Certified Logo" loading="lazy"/>                    </a>
+                </li>
+				<li class="na-logo">
+                    
+						<a class="rating-logo" aria-label="Visit the rating board website" href="https://www.esrb.org"><img src="https://imgs.callofduty.com/content/dam/atvi/global/ratings/esrb/cod-hub-esrb-en.png" alt="Mature 17+: Blood and Gore, Intense Violence, Strong Language, Suggestive Themes, Use of Drugs, In-game Purchases / Users Interact" loading="lazy"/></a>
+					
+                </li>
+            </ul>
+		</div>
+
+		<div class="copyright">
+
+            
+            
+            <p>©/TM/<b>®</b> 2026 Activision Publishing, Inc.</p>
+
+
+			
+		</div>
+
+		<div class="cookie-settings">
+			<button id="ot-sdk-btn" aria-label="Configure cookie settings" class="ot-sdk-show-settings">Cookie Settings</button>
+		</div>
+
+		<div class="footer-locale-selector">
+			<div>
+    
+
+
+
+
+
+
+<div class="atvi-locale-selector  open-up " data-selectedLocale="en" role="navigation" aria-label="locale-selector.ariaLabel">
+    <h2 class="visually-hidden">Choose your region</h2>
+
+    <p class="cur-locale-selector-btn">
+        <button id="locale-selector-toggle" aria-haspopup="listbox" aria-controls="locale-selector-list" aria-expanded="false" class="flag-button flag-en" aria-label="Selected region - United States">
+            <span class="visually-hidden">Selected region -
+                United States</span>
+            <span class="flag-icon" aria-hidden="true">United States</span>
+            
+        </button>
+    </p>
+
+    <div class="locale-panel" id="locale-selector-list" role="listbox">
+        <div class="locale-panel-inner-container">
+            <div class="locale-panel-header">
+                <p class="selected-region-text">
+                    <span class="label">Selected region:</span>
+                    <span class="locale-string">United States</span>
+                </p>
+                <p class="close-btn">
+                    <button type="button" aria-label="Close Menu">
+                        <span class="visually-hidden">Close Menu</span>+
+                    </button>
+                </p>
+            </div>
+
+            
+
+            
+
+            <ul>
+                <li class="active flag-en" data-lang="en" role="option" aria-selected>
+                    <a href="/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes" aria-label="United States">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United States
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+
+</div>
+		</div>
+
+	</div>
+
+</footer>
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</section></div>
+
+
+
+</div>
+
+    
+</div>
+</div>
+
+    
+
+        
+        
+
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+    
+    
+    
+
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+        
+
+
+
+
+		
+		
+
+        <script type="text/javascript">
+            if (typeof _satellite !== 'undefined') {
+       			 _satellite.pageBottom(); // Execute if _satellite exists
+      		}
+    	</script>
+
+    </body>
+
+
+</html>
