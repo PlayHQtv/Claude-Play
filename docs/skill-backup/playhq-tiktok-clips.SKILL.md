@@ -694,3 +694,6 @@ Analysis 19.11. (50 posts, Metricool): "Best <gun> build MW4" posts = 4k–11k v
 - INFORMATIVE FIRST (user 09.12.2026: "Informativ sein ist generell wichtig"): every slide must teach something concrete (numbers, why, how) - no filler slides, no pure decoration.
 - BUILD SLIDES = ANATOMY DESIGN (user 09.12.2026: "Typ 73 Post ist nicht im Anatomy Design"): every build slide uses anatomy_render.anatomy (numbered callouts, why line, APEX + code bar). A removed part (NO STOCK etc.) gets a red X marker on the part shown in the image.
 - CTA OPERATOR STANDS (user 09.12.2026: "Stehen soll er"): the CTA cut-out is always a full-body STANDING official operator render, same size/position on every post (right 20, top 1000, w 360); topic-matching operator where possible (DMZ post -> DMZ operator). No crouching/aiming poses.
+
+## FIXED SLOT PLAN 12.–15.12.2026 (user 09.12.2026: "Plane sinnvoll fest ein")
+The newest docs/trends/2026-12-09.md has a FIXED SLOT PLAN table. The autopilot follows it slot by slot (news first is the only override; listed fallbacks for fact problems). Sat 12.12. ~10:00 is RESERVED for the Meta Anatomy task – never fill it from the autopilot.
