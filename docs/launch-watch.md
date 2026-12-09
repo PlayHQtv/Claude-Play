@@ -81,3 +81,4 @@
 - 2026-12-09 20:52 CTA comment card (variant 2) rolled out to Reece, Maps, Deathstalker, Type 73 (Reece CTA now Reece Sable cut-out); QA 0/0, verifier PASS, byte check identical, tmp cleaned. New rule: official MW4 images everywhere.
 - 2026-12-09 21:41 user rejected glass redesign (premium v2 + directions A clear / B gold frame / C HUD line): "Bleib beim alten" - current glass stays the standard, do not propose glass restyles again unless asked.
 - 2026-12-09 21:49 user liked the glass ANATOMY example (KG-7 Vulcan, callout labels): "Das wäre ein Top Beispiel" -> templates/meta-carousel/anatomy_example.py. Needs a gunsmith image with the exact build per weapon before a live post.
+- 2026-12-09 22:40 rule re-check of scheduled posts (informative/explained/official images/uniform/CTA): Deathstalker, Maps, Type 73 pass; Reece cover got info chips (DMZ LEVEL 4 · 4 SKINS · HAMMER DOWN), QA 0/0, verifier PASS, byte check identical, tmp cleaned.
