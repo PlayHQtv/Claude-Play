@@ -1,0 +1,347 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "badge": "MULTIPLAYER",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "topic_keys": [
+  "mw4 meta",
+  "best class mw4",
+  "best loadout every weapon type"
+ ],
+ "overlap_ok": "class round-up of last week's verified builds; Type 73 single-gun post is Fri 11.12 - different search term (mw4 meta)",
+ "status": "EXAMPLE - builds must be re-verified on build day; anatomy needs gunsmith images with the exact build | slot explanations (slide 3) must be checked against the official MW4 Gunsmith descriptions before posting",
+ "cover": {
+  "kicker": "AFTER SEASON 1 RELOADED",
+  "big": "MW4 META",
+  "small": "ANATOMY",
+  "sub": "BEST CLASS FOR EVERY WEAPON TYPE",
+  "gun": "mw4/w_Axion.png",
+  "rows": [
+   [
+    "5 CLASSES",
+    "AR · SMG · SHOTGUN · LMG · SNIPER"
+   ],
+   [
+    "FULL BUILDS",
+    "EVERY ATTACHMENT MARKED"
+   ],
+   [
+    "BUILD CODES",
+    "READY TO COPY"
+   ]
+  ],
+  "swipe": "SWIPE FOR EVERY BUILD ›"
+ },
+ "slides": [
+  {
+   "sec": "THE META AT A GLANCE",
+   "title": "5 CLASSES",
+   "guns": [
+    {
+     "img": "../../weapons/mw4/w_Axion.png",
+     "name": "Axion",
+     "chip": "AR",
+     "desc": "#1 AR and the most picked: 16.8% pick rate."
+    },
+    {
+     "img": "../../weapons/mw4/w_ISO_Nightshade.png",
+     "name": "ISO Nightshade",
+     "chip": "SMG",
+     "desc": "Still the go-to SMG in multiplayer."
+    },
+    {
+     "img": "../../weapons/mw4/w_JAK_12.png",
+     "name": "JAK 12",
+     "chip": "SHOTGUN",
+     "desc": "New full-auto shotgun, #1 shotgun in the meta."
+    },
+    {
+     "img": "../../weapons/mw4/gsc_Type73_Assault.png",
+     "name": "Type 73",
+     "chip": "LMG",
+     "desc": "Apex max damage 25 → 33 since Dec 2."
+    },
+    {
+     "img": "../../weapons/mw4/w_KG7_Vulcan.png",
+     "name": "KG-7 Vulcan",
+     "chip": "SNIPER",
+     "desc": "The only sniper in Absolute Meta."
+    }
+   ]
+  },
+  {
+   "sec": "BEFORE YOU COPY A BUILD",
+   "title": "WHAT EACH SLOT DOES",
+   "rules": [
+    [
+     "MUZZLE",
+     "Recoil control, sound, sometimes range."
+    ],
+    [
+     "BARREL",
+     "Range, bullet velocity and handling."
+    ],
+    [
+     "UNDERBARREL",
+     "Steadier aim and less recoil."
+    ],
+    [
+     "LASER",
+     "Faster aim down sights + sprint to fire."
+    ],
+    [
+     "MAGAZINE",
+     "More rounds per mag, slower reload."
+    ],
+    [
+     "GRIP + STOCK",
+     "Handling: aim speed and movement."
+    ],
+    [
+     "AMMO",
+     "Changes damage, range or velocity."
+    ],
+    [
+     "APEX",
+     "Gun-specific part that changes how it plays."
+    ]
+   ],
+   "gap": 8
+  }
+ ],
+ "anatomy": [
+  {
+   "cls": "ASSAULT RIFLE · #1",
+   "white": "AXION",
+   "gold": "",
+   "img": "mw4/w_Axion.png",
+   "code": "A04-43QCD-D48EV-J911",
+   "apex": "—",
+   "note": "VERSATILE",
+   "parts": [
+    [
+     "BARREL",
+     "MATUZEK S5-BRACE",
+     0.254,
+     0.317
+    ],
+    [
+     "UNDERBARREL",
+     "FSS TAC90 GRIP",
+     0.339,
+     0.427
+    ],
+    [
+     "AMMO",
+     ".300 BLK OVERPRESSURED",
+     0.621,
+     0.367
+    ],
+    [
+     "MAGAZINE",
+     "40 ROUND MAG",
+     0.551,
+     0.86
+    ],
+    [
+     "REAR GRIP",
+     "MATUZEK LOCKGRIP",
+     0.734,
+     0.767
+    ]
+   ],
+   "why": "#1 AR and the most picked: 16.8% pick rate"
+  },
+  {
+   "cls": "SMG · MULTIPLAYER",
+   "white": "ISO",
+   "gold": "NIGHTSHADE",
+   "img": "mw4/w_ISO_Nightshade.png",
+   "code": "ON CODMUNITY",
+   "apex": "ISO TRACE",
+   "note": "VERSATILE",
+   "parts": [
+    [
+     "MUZZLE",
+     "XRK HERDER 40",
+     0.028,
+     0.25
+    ],
+    [
+     "UNDERBARREL",
+     "FSS TAC90 GRIP",
+     0.224,
+     0.4
+    ],
+    [
+     "MAGAZINE",
+     "40 ROUND MAG",
+     0.439,
+     0.86
+    ],
+    [
+     "REAR GRIP",
+     "ZLR VELOCI GEN.2",
+     0.654,
+     0.7
+    ],
+    [
+     "STOCK",
+     "DEMO KILO90 STOCK",
+     0.953,
+     0.4
+    ]
+   ],
+   "why": "Still the go-to SMG in multiplayer"
+  },
+  {
+   "cls": "SHOTGUN · NEW IN RELOADED",
+   "white": "JAK",
+   "gold": "12",
+   "img": "mw4/w_JAK_12.png",
+   "code": "C02-8UWUE-12771",
+   "apex": "JAK BARRAGE",
+   "note": "VERSATILE",
+   "parts": [
+    [
+     "MUZZLE",
+     "EXP FIRELITE 12",
+     0.021,
+     0.25
+    ],
+    [
+     "BARREL",
+     "XRK REV-1200",
+     0.137,
+     0.25
+    ],
+    [
+     "UNDERBARREL",
+     "MIRE-50 TAC GRIP",
+     0.219,
+     0.417
+    ],
+    [
+     "LASER",
+     "QFL-S4.5",
+     0.274,
+     0.367
+    ],
+    [
+     "MAGAZINE",
+     "30 ROUND DRUM",
+     0.438,
+     0.767
+    ]
+   ],
+   "why": "New full-auto shotgun, #1 shotgun in the meta"
+  },
+  {
+   "cls": "LMG · BUFFED DEC 2",
+   "white": "TYPE",
+   "gold": "73",
+   "img": "mw4/gsc_Type73_Assault.png",
+   "code": "L04-KSMFT-I99S1-1",
+   "apex": "TYPE 73 ASSAULT",
+   "note": "VERSATILE",
+   "parts": [
+    [
+     "MUZZLE",
+     "GAUGE-12 MONO",
+     0.03,
+     0.427
+    ],
+    [
+     "UNDERBARREL",
+     "BRUEN RENEGADE GRIP",
+     0.382,
+     0.5
+    ],
+    [
+     "LASER",
+     "SCHLAGER VISIV-5",
+     0.54,
+     0.46
+    ],
+    [
+     "OPTIC",
+     "SZ SRE-7",
+     0.724,
+     0.35
+    ],
+    [
+     "REAR GRIP",
+     "ASSAULT-L9 WOOD GRIP",
+     0.785,
+     0.533
+    ]
+   ],
+   "why": "Apex max damage 25 → 33 since the Dec 2 buff"
+  },
+  {
+   "cls": "SNIPER · ABSOLUTE META",
+   "white": "KG-7",
+   "gold": "VULCAN",
+   "img": "mw4/w_KG7_Vulcan.png",
+   "code": "R04-2G9Q4-VHSZY-11",
+   "apex": "KG-7 DRILLCHARGE",
+   "note": "#1 SNIPER",
+   "parts": [
+    [
+     "MUZZLE",
+     "IVANOV QR600",
+     0.028,
+     0.342
+    ],
+    [
+     "BARREL",
+     "TT BAEM 12\"",
+     0.305,
+     0.371
+    ],
+    [
+     "OPTIC",
+     "SCHLAGER 7X",
+     0.588,
+     0.13
+    ],
+    [
+     "COMB",
+     "TT TYPE 40 COMB",
+     0.9,
+     0.516
+    ],
+    [
+     "STOCK",
+     "BRUEN KG-7 MK. IV",
+     0.982,
+     0.76
+    ]
+   ],
+   "why": "The only sniper in Absolute Meta"
+  }
+ ],
+ "cta": {
+  "white": "WHICH CLASS",
+  "gold": "DO YOU RUN?",
+  "sub": "AR, SMG, SHOTGUN, LMG OR SNIPER?",
+  "save_kicker": "YOUR MW4 META CHEAT SHEET",
+  "follow_sub": "FOR DAILY MW4 META + TIPS",
+  "cutout": {
+   "img": "cut_cx_ghost.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ }
+}
