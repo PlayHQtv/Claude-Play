@@ -693,3 +693,4 @@ Analysis 19.11. (50 posts, Metricool): "Best <gun> build MW4" posts = 4k–11k v
 - Needs gunsmith images that show the exact build before going live (base renders make the lines point at default parts).
 - INFORMATIVE FIRST (user 09.12.2026: "Informativ sein ist generell wichtig"): every slide must teach something concrete (numbers, why, how) - no filler slides, no pure decoration.
 - BUILD SLIDES = ANATOMY DESIGN (user 09.12.2026: "Typ 73 Post ist nicht im Anatomy Design"): every build slide uses anatomy_render.anatomy (numbered callouts, why line, APEX + code bar). A removed part (NO STOCK etc.) gets a red X marker on the part shown in the image.
+- CTA OPERATOR STANDS (user 09.12.2026: "Stehen soll er"): the CTA cut-out is always a full-body STANDING official operator render, same size/position on every post (right 20, top 1000, w 360); topic-matching operator where possible (DMZ post -> DMZ operator). No crouching/aiming poses.

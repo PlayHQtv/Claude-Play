@@ -210,12 +210,12 @@
   "save_kicker": "YOUR DEATHSTALKER CHEAT SHEET",
   "follow_sub": "FOR DAILY MW4 META + TIPS",
   "cutout": {
-   "img": "cut_redeye_fb.png",
-   "right": -60,
-   "top": 1030,
-   "w": 540,
-   "fade": 75,
-   "bright": 1.25,
+   "img": "cx_skin_simone_default.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
    "rim": 1,
    "hide_br": 1
   }
