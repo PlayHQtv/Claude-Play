@@ -1,1 +1,5 @@
-fetch/files/hajin_dd.html https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-dmz-deep-dive-hajin
+fetch/files/h051.webp https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/dmz-hajin-deep-dive/MW4-DMZ-TOUR-OF-HAJIN-051.webp
+fetch/files/h052.webp https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/dmz-hajin-deep-dive/MW4-DMZ-TOUR-OF-HAJIN-052.webp
+fetch/files/h053.webp https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/dmz-hajin-deep-dive/MW4-DMZ-TOUR-OF-HAJIN-053.webp
+fetch/files/h050.webp https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/dmz-hajin-deep-dive/MW4-DMZ-TOUR-OF-HAJIN-050.webp
+fetch/files/h049.webp https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/dmz-hajin-deep-dive/MW4-DMZ-TOUR-OF-HAJIN-049.webp
