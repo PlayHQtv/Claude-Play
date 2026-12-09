@@ -25,16 +25,23 @@
     "scale": 1.08
    }
   ],
-  "h": 560,
+  "h": 470,
   "overlap": 0,
-  "lineup_top": 640,
+  "lineup_top": 635,
   "kicker": "MW4 + DMZ OPERATOR",
   "big": "REECE",
   "big_max": 520,
   "small": "HOW TO UNLOCK",
   "small_max": 700,
   "sub": "UNLOCK · ALL SKINS · FINISHING MOVE",
-  "swipe": "SWIPE FOR ALL SKINS ›"
+  "swipe": "SWIPE FOR ALL SKINS ›",
+  "chips": [
+   "DMZ LEVEL 4",
+   "4 SKINS",
+   "HAMMER DOWN"
+  ],
+  "chips_top": 1170,
+  "swipe_top": 1270
  },
  "slides": [
   {
