@@ -44,14 +44,14 @@
   {
    "sec": "MULTIPLAYER · SNIPER RIFLES",
    "title": "ALL 3 SNIPERS",
-   "gap": 16,
+   "gap": 12,
    "blocks": [
     {
      "cols": 1,
-     "h": 180,
+     "h": 186,
      "nm": 34,
      "sb": 22,
-     "gap": 14,
+     "gap": 12,
      "fit": "ct gl",
      "tiles": [
       {
@@ -76,19 +76,19 @@
   {
    "sec": "OFFICIAL PATCH NOTES",
    "title": "WHAT CHANGED",
-   "gap": 14,
+   "gap": 30,
    "blocks": [
     {
      "cols": 2,
-     "h": 240,
+     "h": 200,
      "fit": "ct gl",
      "gap": 14,
      "tiles": [
       {
-       "img": "wt_kg7_vulcan.png"
+       "img": "wt2_kg7_vulcan.png"
       },
       {
-       "img": "wt_astaroth_57.png"
+       "img": "wt2_astaroth_57.png"
       }
      ],
      "bare": true
