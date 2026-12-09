@@ -143,5 +143,93 @@
  "tiktok_title": "Best Type 73 Apex build MW4 after the buff",
  "build_after": 3,
  "source": "Tier 1: callofduty.com MW4 Season 1 patch notes: Dec 2 (Reloaded) Type 73 Assault Apex max damage 25 → 33; Nov 19 Type 73 max damage 22 → 23, min 19 → 20, Type 73 Assault mid damage range 1 43.13 m → 58.42 m. Tier 2: codmunity.gg/weapon/mw4/type-73 (MP loadouts updated 04/12/2026: #1 Versatile Apex L04-KSMFT-I99S1-1 = Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Assault-L9 Wood Grip, Bruen Renegade Grip, Type 73 Assault, weapon level 64, Meta; Close Range Apex L04-KSM3Z-RTE51-1 = No Stock, Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Bruen Renegade Grip, Type 73 Assault, level 64, Contender; Apex description: iconic top-mounted magazine, 30 explosive rounds); warzoneloadout.games (Type 73 Assault unlock level 64). Images: official Type 73 render + Type 73 Assault gunsmith image, cut out on identical transparent canvases.",
- "notes": "Built 06.12.2026 in the new format (user: 'Der Typ 73 ist nicht im neuen Format'). Warzone build of the old draft dropped (Warzone data from 07.11. not re-verified). Old Metricool draft (parked 28.12.) stays a draft."
+ "notes": "Built 06.12.2026 in the new format (user: 'Der Typ 73 ist nicht im neuen Format'). Warzone build of the old draft dropped (Warzone data from 07.11. not re-verified). Old Metricool draft (parked 28.12.) stays a draft.",
+ "anatomy": [
+  {
+   "cls": "BUILD #1 · VERSATILE",
+   "white": "TYPE",
+   "gold": "73",
+   "img": "mw4/gsc_Type73_Assault.png",
+   "code": "L04-KSMFT-I99S1-1",
+   "apex": "TYPE 73 ASSAULT",
+   "note": "VERSATILE",
+   "why": "Meta tier · weapon level 64 · the all-round pick",
+   "parts": [
+    [
+     "MUZZLE",
+     "GAUGE-12 MONO",
+     0.03,
+     0.427
+    ],
+    [
+     "UNDERBARREL",
+     "BRUEN RENEGADE GRIP",
+     0.382,
+     0.5
+    ],
+    [
+     "LASER",
+     "SCHLAGER VISIV-5",
+     0.54,
+     0.46
+    ],
+    [
+     "OPTIC",
+     "SZ SRE-7",
+     0.724,
+     0.35
+    ],
+    [
+     "REAR GRIP",
+     "ASSAULT-L9 WOOD GRIP",
+     0.785,
+     0.533
+    ]
+   ],
+   "gun_h": 420
+  },
+  {
+   "cls": "BUILD #2 · CLOSE RANGE",
+   "white": "TYPE",
+   "gold": "73",
+   "img": "mw4/gsc_Type73_Assault.png",
+   "code": "L04-KSM3Z-RTE51-1",
+   "apex": "TYPE 73 ASSAULT",
+   "note": "CLOSE RANGE",
+   "why": "Contender tier · weapon level 64 · no stock equipped",
+   "parts": [
+    [
+     "MUZZLE",
+     "GAUGE-12 MONO",
+     0.03,
+     0.427
+    ],
+    [
+     "UNDERBARREL",
+     "BRUEN RENEGADE GRIP",
+     0.382,
+     0.5
+    ],
+    [
+     "LASER",
+     "SCHLAGER VISIV-5",
+     0.54,
+     0.46
+    ],
+    [
+     "OPTIC",
+     "SZ SRE-7",
+     0.724,
+     0.35
+    ],
+    [
+     "STOCK",
+     "NO STOCK",
+     0.95,
+     0.47
+    ]
+   ],
+   "gun_h": 420
+  }
+ ]
 }

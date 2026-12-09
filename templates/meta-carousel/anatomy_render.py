@@ -22,7 +22,8 @@ def anatomy(a, d):
     src = os.path.join(R.HERE, 'weapons', a['img'])
     im = Image.open(src).convert('RGBA'); bb = im.getchannel('A').point(lambda v: 255 if v > 20 else 0).getbbox()
     tw, th = bb[2] - bb[0], bb[3] - bb[1]
-    sc = min(1000 / tw, 350 / th); gw, gh = tw * sc, th * sc
+    GH = a.get('gun_h', 350)  # compact guns (tall mag/bipod) may use more height
+    sc = min(1000 / tw, GH / th); gw, gh = tw * sc, th * sc
     gx, gy = (1080 - gw) / 2 - 10, 600 + (350 - gh) / 2
     ix, iy, iw = gx - bb[0] * sc, gy - bb[1] * sc, im.width * sc
     pts = [(lab, name, gx + fx * gw, gy + fy * gh) for lab, name, fx, fy in a['parts']]
@@ -49,13 +50,15 @@ def anatomy(a, d):
             lab, name, px, py = pt; n = num[id(pt)]
             fs = 32 if len(name) <= 14 else (28 if len(name) <= 17 else 25)
             ax = min(max(px, x + 40), x + w - 40); ay = y + H if y < gy else y
-            svg.append(f'<line x1="{ax:.0f}" y1="{ay}" x2="{px:.0f}" y2="{py:.0f}" stroke="#e9c062" stroke-width="2" stroke-opacity=".9"/>'
-                       f'<circle cx="{ax:.0f}" cy="{ay}" r="4" fill="#e9c062"/>'
-                       f'<circle cx="{px:.0f}" cy="{py:.0f}" r="20" fill="rgba(255,212,0,.16)" stroke="rgba(255,212,0,.7)" stroke-width="2"/>'
-                       f'<circle cx="{px:.0f}" cy="{py:.0f}" r="13" fill="#ffd400" stroke="#000" stroke-width="2"/>'
-                       f'<text x="{px:.0f}" y="{py + 6:.0f}" text-anchor="middle" font-family="Anton" font-size="17" fill="#111">{n}</text>')
+            rm = name.upper().startswith('NO ')  # removed part (e.g. NO STOCK): red marker, the part in the image is NOT used
+            c1, c2, tx = ('#ff5a52', 'rgba(255,90,82,.7)', '#fff') if rm else ('#ffd400', 'rgba(255,212,0,.7)', '#111')
+            svg.append(f'<line x1="{ax:.0f}" y1="{ay}" x2="{px:.0f}" y2="{py:.0f}" stroke="{"#ff5a52" if rm else "#e9c062"}" stroke-width="2" stroke-opacity=".9"/>'
+                       f'<circle cx="{ax:.0f}" cy="{ay}" r="4" fill="{"#ff5a52" if rm else "#e9c062"}"/>'
+                       f'<circle cx="{px:.0f}" cy="{py:.0f}" r="20" fill="{"rgba(255,90,82,.18)" if rm else "rgba(255,212,0,.16)"}" stroke="{c2}" stroke-width="2"/>'
+                       f'<circle cx="{px:.0f}" cy="{py:.0f}" r="13" fill="{c1}" stroke="#000" stroke-width="2"/>'
+                       f'<text x="{px:.0f}" y="{py + 6:.0f}" text-anchor="middle" font-family="Anton" font-size="17" fill="{tx}">{"✕" if rm else n}</text>')
             boxes += (f'<div class="hud lb" style="position:absolute;left:{x:.0f}px;top:{y}px;width:{w}px;height:{H}px;z-index:4">'
-                      f'<small><span style="color:#fff;margin-right:10px">{n:02d}</span>{E(lab)}</small><b style="font-size:{fs}px">{E(name)}</b></div>')
+                      f'<small><span style="color:#fff;margin-right:10px">{n:02d}</span>{E(lab)}</small><b style="font-size:{fs}px{";color:#ff7a72" if rm else ""}">{E(name)}{" · REMOVED" if rm and len(name) < 10 else ""}</b></div>')
     title = f'<span class="gr w">{E(a["white"])}</span>' + (f'&nbsp;<span class="gr gold">{E(a["gold"])}</span>' if a.get('gold') else '')
     apex = (f'<div style="flex:1"><small>APEX</small><b>{E(a["apex"])}</b></div>' if a.get('apex') and a['apex'] != '—'
             else f'<div style="flex:1"><small>BUILD</small><b>{E(a.get("note", "BEST BUILD"))}</b></div>')
