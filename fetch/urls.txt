@@ -1,6 +1,1 @@
-fetch/files/ds_board.png https://static.wikia.nocookie.net/callofduty/images/e/e9/Deathstalker_BountyBoard_DMZ_MW4.png/revision/latest?cb=20261128010015
-fetch/files/ds_infil.png https://static.wikia.nocookie.net/callofduty/images/0/03/Hajin_Infil_Overview_Season1_DMZ_MW4.png/revision/latest?cb=20261128012137
-fetch/files/ds_load.jpg https://static.wikia.nocookie.net/callofduty/images/9/9d/Hajin_LoadingScreen_MW4_WZ2.jpg/revision/latest?cb=20261106235002
-fetch/files/ds_launch.jpg https://static.wikia.nocookie.net/callofduty/images/0/05/Hajin_Launch_DMZ_MW4.jpg/revision/latest?cb=20261113204753
-fetch/files/ds_pre.jpg https://static.wikia.nocookie.net/callofduty/images/f/f3/Hajin_PreRelease_DMZ_MW4.jpg/revision/latest?cb=20261005162731
-fetch/files/ds_wiki.json https://callofduty.fandom.com/api.php?action=parse&format=json&page=Deathstalker&prop=wikitext
+fetch/files/ds_promo.jpg https://static.wikia.nocookie.net/callofduty/images/a/a7/DMZ_SeasonOneReloaded_Promo2_MW4.jpg/revision/latest
