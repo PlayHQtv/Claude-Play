@@ -1,0 +1,8233 @@
+
+
+     
+
+    
+
+
+<!DOCTYPE HTML>
+<html lang="en">
+
+	
+
+
+    
+	
+
+	
+	
+
+  <head>
+
+	
+	
+
+	<script>
+
+        var curUrl = window.location.href;
+
+		var isDev = window.location.host.includes("dev") || window.location.host.includes("preview") || window.location.host.includes("test");
+        var isStage = window.location.host.includes("stage");
+        var codDomain = isDev ? 'profile-dev' : isStage ? 'profile-stage' : 'profile';
+       // var domain = isDev || isStage || window.location.host.includes("profile") ? "s-dev" : "s";
+        var domain = isDev ? 's-dev': isStage ? 's-stage' : "s";
+        var siteId, fetchUrl;
+
+        if(curUrl.includes("callofduty.com") > 0) {
+            siteId = "cod";
+            fetchUrl = "https://" + codDomain + ".callofduty.com";
+        }
+        else if(curUrl.includes("crashbandicoot.com") > 0) {
+			siteId = "crash";
+            fetchUrl = "https://" + domain + ".crashbandicoot.com";
+        }
+        else if(curUrl.includes("tonyhawkthegame.com") > 0) {
+            siteId = "th";
+            fetchUrl = "https://" + domain + ".tonyhawkthegame.com";
+        }
+        else if(curUrl.includes("sekirothegame.com") > 0) {
+            siteId = "sekiro";
+            fetchUrl = "https://" + domain + ".sekirothegame.com";
+        }
+        else if(curUrl.includes("activision.com") > 0) {
+            siteId = "activision";
+            fetchUrl = "https://" + domain + ".activision.com";
+        }
+
+		var OneTrust = {
+				dataSubjectParams: {
+					id: "",
+					isAnonymous: false,
+					token : ""
+				}
+			};		
+			function otGetCookie (cookieName) {
+				var i = 0,
+					cookies = document.cookie.split(";"),
+					length = cookies.length,
+					trimRegex = /^\s+|\s+$/g,
+					cookiePair;
+
+				for (; i < length; i++) {
+					cookiePair = cookies[i].split('=');				
+					if (cookiePair[0].replace(trimRegex, '') === cookieName) return unescape(cookiePair[1]);
+				}
+			}
+			var loggedIn = otGetCookie("ACT_SSO_COOKIE") || otGetCookie("s_ACT_SSO_COOKIE") || false;
+			if(loggedIn) {
+
+				var xsrfToken = otGetCookie("XSRF-TOKEN");
+				var ssoCookieValue = otGetCookie("ACT_SSO_COOKIE");
+    			var headers = {
+        			'Cookie': "ACT_SSO_COOKIE=" + ssoCookieValue,
+					'X-XSRF-TOKEN': xsrfToken
+    			}
+
+				fetch(fetchUrl + "/" + siteId + "/regulations/onetrust/auth", {
+					method: "POST",
+            		credentials: 'include',
+            		mode: 'cors',
+					headers: headers
+				})
+				.then((response) => response.json())
+				.then((json) => { 
+					OneTrust = {
+						dataSubjectParams: {
+							id: json.userId,
+							isAnonymous: false,
+							token : json.token
+						}
+					};
+					console.log("OneTrust: ",OneTrust);
+				})
+        		.catch(error => {
+                    // Handle errors
+                    console.error('Fetch error:', error); 
+                });
+			}
+			window.addEventListener("OneTrustGroupsUpdated", handleOneTrustGroupsUpdated);
+		    function handleOneTrustGroupsUpdated() {
+				if(loggedIn) {
+        			var xsrfToken = otGetCookie("XSRF-TOKEN");
+                    var ssoCookieValue = otGetCookie("ACT_SSO_COOKIE");
+                    var headers = {
+            			'Cookie': "ACT_SSO_COOKIE=" + ssoCookieValue,
+                        'X-XSRF-TOKEN': xsrfToken
+                    };
+					fetch(fetchUrl + "/" + siteId + "/regulations/onetrust/preferences?activeGroups=" + OnetrustActiveGroups, {
+							method: "POST",
+							credentials: 'include',
+                			mode: 'cors',
+							headers: headers
+					})
+            		.catch(error => {
+                        // Handle errors
+                        console.error('Fetch error:', error);
+                    });
+
+				}
+			}
+
+	</script>
+
+
+
+    <meta charset="UTF-8"/>
+
+    <meta name="country" content="US"/>
+
+    
+    
+
+	
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+	
+    	<script src="//cdn.optimizely.com/js/18240914759.js" type="text/plain" class="opt-anon-category-2"></script>
+    
+
+
+	
+    
+
+         <script>var dataLayer = dataLayer || [],
+    	         digitalData = {"page":{"pageInfo":{"charSet":"UTF-8","language":"EN","country":"US","site":"callofduty","pageName":"callofduty:blog:home:2026:12:call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement","siteSection":"blog","siteSubsection":"call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"},"pageCategory":{"primaryCategory":"blog","pageType":"sub category","subCategory1":"home"},"targetEntity":{"locale":"en_US","brand":"callofduty","categoryId":"['blog', 'blog:home', 'callofduty:blog:home:2026:12:call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement']","pageURL":"https://www.callofduty.com/content/atvi/callofduty/blog/web/en/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement.html","id":"call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement","name":"Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded"}}};
+    </script>
+
+    
+    
+
+     
+     
+    <base href="https://www.callofduty.com"/> 
+
+
+
+	
+    
+
+	
+		<script>
+			(function(w,d,s,l,i){
+    			w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});
+                var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+                j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;j.setAttributeNode(d.createAttribute('data-ot-ignore'));
+                j.addEventListener('load', function() { 
+                    var _ge = new CustomEvent('gtm_loaded', { bubbles: true }); 
+                    d.dispatchEvent(_ge);
+                });
+                f.parentNode.insertBefore(j,f);
+			})(window,document,'script','dataLayer','GTM-T6X8245');
+		</script>                                                                                                                                                                        
+    
+
+
+    
+    
+
+     <title>Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded</title>
+
+
+    
+    
+
+    <meta name="template" content="cod-article-template"/>
+    
+
+
+
+    
+    
+
+    
+
+
+	
+        
+        
+            
+        
+    
+
+    
+
+	<link rel="image_src" href="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg"/>
+
+    <meta property="og:title" content="Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded"/>
+    <meta property="og:url" content="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+	
+	<meta property="og:description" content="Ring in the holidays with Season 1 Reloaded, bringing new Multiplayer maps and modes, the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more. Celebrate with the War on Christmas Event, dropping new gameplay content throughout the Mid-Season with an accompanying Event Pass featuring holiday-themed content you don’t want to miss."/>
+	<meta property="og:type" content="website"/>
+
+    <meta property="og:image" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg"/>
+    <meta property="og:image:url" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg"/>
+    <meta property="og:image:secure_url" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg"/>
+
+    <meta name="twitter:title" content="Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded"/>
+    
+	<meta name="twitter:description" content="Ring in the holidays with Season 1 Reloaded, bringing new Multiplayer maps and modes, the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more. Celebrate with the War on Christmas Event, dropping new gameplay content throughout the Mid-Season with an accompanying Event Pass featuring holiday-themed content you don’t want to miss."/>
+    <meta name="twitter:image" content="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+	<meta name="twitter:site" content="@CallofDuty"/>
+    <meta name="twitter:url" content="https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+
+    <!-- END SHARE META TAGS -->
+
+
+    
+    
+		
+
+	 
+
+   
+
+	
+	
+
+	
+	
+
+        
+        
+        
+    
+        <script type="application/ld+json">
+
+    
+            {
+                "@context": "https://schema.org",
+                "@type": "BlogPosting",
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"
+                },
+                "headline": "Modern Warfare 4 Season 1 Reloaded: Full Intel",
+                "image": ["https://www.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg"],
+                "datePublished": "2026-12-01T12:00:00-07:00",
+                "author": {
+                    "@type": "Person",
+                    "name": "Call of Duty Staff"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Activision Publishing",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "[https://www.callofduty.com/content/dam/atvi/callofduty/global/favicon/favicon.ico]"
+                    }
+                },
+                "description": "Ring in the holidays with Season 1 Reloaded, bringing new Multiplayer maps and modes, the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more. Celebrate with the War on Christmas Event, dropping new gameplay content throughout the Mid-Season with an accompanying Event Pass featuring holiday-themed content you don’t want to miss."
+            }
+        
+        </script>
+
+	
+
+	
+    
+
+    
+    <!-- END SCHEMA TAGS -->
+
+    
+    
+    
+
+	<script> 
+        var ATVI = ATVI || {},
+			wcmmode;
+		if (false) wcmmode = 'edit';
+		if (false) wcmmode = 'design';
+		if (!false && !false) wcmmode = '';
+		ATVI.pageMode = wcmmode;
+		ATVI.pageEnv = ('www.callofduty.com'.indexOf('cmsauthor') > -1) ? 'dev' : 'prod';
+		ATVI.pageLocale = 'en';
+	</script>
+
+
+
+    
+    
+
+   
+
+   
+    <script>
+		(function() {
+
+    		if(window.location.href.includes("callofduty")) {
+
+                var winUrl = window.location.hostname,
+                    url = 'https://profile.callofduty.com/resources/common/scripts/sso.bar.js',
+                    prev = 'https://profile-dev.callofduty.com/resources/common/scripts/sso.bar.js',
+                    stage = 'https://profile-stage.callofduty.com/resources/common/scripts/sso.bar.js',
+                    author = '',
+                    scriptTag = document.createElement('script');
+                if (winUrl.indexOf('preview.') > -1 || winUrl.indexOf('test.') > -1 && prev) url = prev; //switch between "prev" and "url" for support team.
+                if (winUrl.indexOf('stage.') > -1 && stage) url = stage;
+                if (winUrl.indexOf('dev.') > -1) url = prev;
+                if (winUrl.indexOf('cmsauthor') > -1 && author) url = author;
+                scriptTag.setAttribute('src', url);
+                scriptTag.id = 'sso-bar-script';
+                document.write(scriptTag.outerHTML);
+
+    		}
+        })();
+
+        var config = {
+			containerId: 'cdo-bar',
+    		locale: 'en',
+			cms: true,
+    		communityId: 'cod',
+    		customSupportPath: '' || null
+        };
+
+    </script>
+
+    
+    	<script>
+        	(function() {
+                var initSsoLibrary = function() {
+                    if (typeof SSO == "object") {
+                        window.ssobar = new SSO.Bar(config);
+                	} else {
+                    	setTimeout(function() {
+                        	initSsoLibrary();
+                        }, 250);
+                    }
+                };
+
+        		if(window.location.href.includes("callofduty")) initSsoLibrary();
+
+			})();
+      	  </script>
+		
+   
+
+
+
+    
+    
+
+    
+
+	
+
+    
+
+	
+
+    
+
+    
+
+    
+    
+<link rel="stylesheet" href="/apps/atvi/global/clientlibs.3bf3f28740b0f13f93c845b52b11a008.css" type="text/css"><script type="text/javascript" src="/apps/atvi/global/clientlibs.cb1995ba239b2be5a1306ba3cd861623.js"></script>
+
+
+
+    
+        
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/clientlibs/core.257470ee6e06943e6cbb36e96840a51d.css" type="text/css"><script type="text/javascript" src="/apps/atvi/callofduty/editorial/clientlibs/core.123e430e66af98b87a2d8b10d0e04115.js" defer></script>
+
+
+    
+
+    
+
+
+
+
+	
+    
+	
+	 
+	 
+	
+	 
+
+	
+
+	
+        
+        
+
+            
+            
+				<link rel="alternate" hreflang="en-us" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+                <link rel="alternate" hreflang="x-default" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+				<link rel="alternate" hreflang="en-ca" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en_ca/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+				<link rel="alternate" hreflang="en-gb" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en_gb/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="en-au" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/en_au/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="de" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/de/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="it" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/it/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="es" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/es/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="es-mx" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/es_mx/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="fr" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/fr/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="fr-ca" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/fr_ca/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="ar" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/ar/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="pt-br" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/pt_br/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="ja" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/ja/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+				<link rel="alternate" hreflang="ko" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/ko/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="zh-tw" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/zh_tw/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+        
+        
+    
+        
+        
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+				<link rel="alternate" hreflang="zh-cn" href="https://www.callofduty.com/content/atvi/callofduty/blog/web/zh_cn/home/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement"/>
+            
+            
+            
+        
+        
+    
+
+	
+    
+    
+
+  
+
+
+    
+    
+    
+    
+    
+    <link rel="icon" href="https://www.callofduty.com/favicon.ico"/>
+	<link rel="icon" type="image/vnd.microsoft.icon" href="https://www.callofduty.com/favicon.ico"/>
+    <link rel="shortcut icon" type="image/vnd.microsoft.icon" href="https://www.callofduty.com/favicon.ico"/>
+
+
+
+    <meta http-equiv="X-UA-Compatible" content="IE=100"/>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+	<link rel="apple-touch-icon" href="https://www.activision.com/content/dam/atvi/global/apple-touch-icon.png"/>
+	<meta name="robots" content="max-image-preview:large"/>
+
+    
+	
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+
+    
+    
+        
+    
+
+    
+    
+
+    <!--adobe launch header scripts-->
+        
+
+    
+
+
+        <script type="text/javascript" src="https://assets.adobedtm.com/launch-ENf88f61c4c69b40cda3622b8d0a78a9f5.min.js"></script>
+
+
+    <!--end adobe launch scripts-->
+
+
+	
+	
+
+	
+    	<meta name="google-site-verification" content="R-Kg5wv2g0DjQEL5i4ty-Xud4GcIXzVycLyo3wloQxw" />
+    
+
+
+  </head>
+
+
+	
+    
+
+
+<body class=" ">
+
+
+		
+		
+
+    
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6X8245" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+	
+
+
+
+        
+        
+	
+
+
+    
+
+        
+        <div class="root responsivegrid">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-layout blog-layout aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/clientlibs/core.257470ee6e06943e6cbb36e96840a51d.css" type="text/css">
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-layout/clientlibs.9551a678eb49cabaee7007b626eef2e3.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/clientlibs/core.123e430e66af98b87a2d8b10d0e04115.js"></script>
+<script src="/apps/atvi/callofduty/editorial/components/article-layout/clientlibs.78ba7d92b6b61fc0362e808db88808cd.js"></script>
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-layout/clientlibsBlog.91e02fe982778220f5fcadc627a3e66a.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/components/article-layout/clientlibsBlog.d41d8cd98f00b204e9800998ecf8427e.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="atvi-xfpage page basicpage">
+
+<section class="experience-fragment-container ">
+	
+
+	
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="cod-single-header aem-GridColumn aem-GridColumn--default--12">
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/global/components/structure/v2023/cod-single-header/clientlibs.7020e1cb70742ce1bafdc86703c06be6.css" type="text/css">
+<script src="/apps/atvi/callofduty/global/components/structure/v2023/cod-single-header/clientlibs.01de6d0a1edef75f194ff13daf97ea2f.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+    <header id="cod-single-header" role="banner" class="cod-game-header cod-search-header">
+        <a class="skip-to-main-content-link" href="#main">Skip To Main Content</a>
+
+        <div class="cod-header_inner-container">
+            
+            <div class="cod-header_mobile-menu" data-menu="close">
+                
+                <div class="cod-header_mobile-button">
+                    <button aria-label="Menu dropdown" role="button" aria-controls="mobile-dropdown" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span class="visually-hidden">Menu dropdown</span>
+                    </button>
+                </div>
+
+                
+                <div id="mobile-dropdown" class="cod-header_mobile-dropdown">
+                    <div class="cod-header_mobile-dropdown-inner-container">
+                        
+                        <div class="cod-header_mobile-secondary-menu">
+                            
+                            
+
+	 
+	
+
+	<a href="/blog" aria-label="Read news about Call of Duty">
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/nav-logos/cod-news-logo.png" alt="News logo"/>
+	</a>	
+
+
+
+                            
+                            
+
+                            
+                            
+
+	 
+
+	<ul role="menu" id="menubar2" aria-label="Call of Duty News Menu">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+	</ul>
+
+
+                        </div>
+
+                        
+                        <div class="cod-header_mobile-primary-menu">
+                            
+                            
+
+     
+    
+
+	<a href="https://www.callofduty.com" aria-label="Visit the Call of Duty home page">
+
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/cod-logo.svg" alt="Call of Duty logo"/>
+
+	</a>	
+
+
+
+                            
+                            
+
+	 
+	
+
+	<ul class="cod-header_global-list" role="menu">
+		<li role="menuitem" aria-haspopup="true" data-index="0" class="dd" aria-expanded="false">
+			<a data-entext="Games" aria-controls="submenu-games">Games <span class="expand-arrow"></span></a>
+    		<ul id="submenu-games" role="menu" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/modernwarfare4" data-entext="Modern Warfare 4">Modern Warfare 4 <span class="expand-arrow"></span></a>
+
+</li>
+                <li role="menuitem">
+
+	<a href="/warzone" data-entext="COD: Warzone">COD: Warzone <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/mobile" data-entext="Call of Duty Mobile">Call of Duty Mobile <span class="expand-arrow"></span></a>
+
+</li>
+    		</ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="true" data-index="1" class="dd" aria-expanded="false">
+			<a data-entext="News" aria-controls="submenu-news">News <span class="expand-arrow"></span></a>
+            <ul id="submenu-news" role="menu" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blog" data-entext="Blogs">Blogs <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/guides" data-entext="Guides">Guides <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/patchnotes" data-entext="Patch Notes">Patch Notes <span class="expand-arrow"></span></a>
+
+</li>
+            </ul>
+    	</li>
+		<li role="menuitem" data-index="2" aria-expanded="false">
+			
+
+	<a href="/store" data-entext="Store">Store <span class="expand-arrow"></span></a>
+
+
+            
+		</li>
+		<li role="menuitem" aria-haspopup="true" data-index="3" class="dd" aria-expanded="false">
+			<a data-entext="Esports" aria-controls="submenu-esports">Esports <span class="expand-arrow"></span></a>
+			<ul id="submenu-esports" role="menu" class="nav-expand-content">
+            	<li role="menuitem">
+					<a href="https://www.callofdutyleague.com/en-us/" aria-label="Visit the Call of Duty League website" target="_blank" data-entext="Call of Duty League">Call of Duty League</a>
+				</li>
+            	<li role="menuitem">
+					
+
+	<a href="/mobile/esports" data-entext="Call of Duty Mobile World Championship">Call of Duty Mobile World Championship <span class="expand-arrow"></span></a>
+
+
+				</li>
+            	<li role="menuitem">
+					<a href="https://www.worldseriesofwarzone.com/" aria-label="Visit the World Series of Warzone website" target="_blank" data-entext="World Series of Warzone">World Series of Warzone</a>
+				</li>
+            </ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="false" data-index="4">
+			<a href="https://support.activision.com" data-entext="Support" aria-label="Visit the Activision Support website" target="_blank">Support</a>
+		</li>
+		
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul role="menu" class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+    </ul>
+
+
+                        </div>
+
+                        
+                        <div class="cod-header_mobile-sso">
+                            <div class="logged-out">
+                                <a class="sso-login" href="https://profile.callofduty.com/cod/login" data-entext="Login">Login</a>
+                                <span>|</span>
+                                <a href="https://profile.callofduty.com/cod/signup" class="sso-signup" aria-label="Sign up for a Call of Duty account" data-entext="Sign Up">Sign Up</a>
+                            </div>
+
+                            <div class="logged-in" aria-expanded="false">
+                                <a class="sso-profile" href="https://profile.callofduty.com/cod/profile" aria-label="Visit your Call of Duty profile" data-entext="Profile">Profile</a>
+                                <span>|</span>
+                                <a class="sso-logout" href="https://profile.callofduty.com/do_logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+
+
+            </div>
+
+            
+            <div class="cod-header_primary-logo">
+                
+
+     
+    
+
+	<a href="https://www.callofduty.com" aria-label="Visit the Call of Duty home page">
+
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/cod-logo.svg" alt="Call of Duty logo"/>
+
+	</a>	
+
+
+            </div>
+
+            
+            <div class="cod-header_secondary-logo">
+                
+
+	 
+	
+
+	<a href="/blog" aria-label="Read news about Call of Duty">
+		<img src="/content/dam/atvi/callofduty/cod-touchui/global/nav-logos/cod-news-logo.png" alt="News logo"/>
+	</a>	
+
+
+            </div>
+
+            
+            
+
+            
+            <div class="cod-header_top-nav">
+                <div class="cod-header_desktop-nav_links">
+                    <nav>
+                        
+                        
+
+                        
+                        
+
+	 
+
+	<ul role="menu" id="menubar2" aria-label="Call of Duty News Menu">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+		<li class="nav-ellipsis-dropdown">
+        	<button class="nav-ellipsis-dropdown-toggle" aria-label="See more links"><span>...</span></button>
+        	<ul class="nav-ellipsis-dropdown-menu"></ul>
+        </li>
+	</ul>
+
+
+                    </nav>
+                </div>
+            </div>
+
+            
+            <div class="cod-header_sso">
+                <div class="logged-out">
+                    
+                    <a href="https://profile.callofduty.com/cod/login" class="sso-login" aria-label="Log into your Call of Duty account" data-entext="Login">Login</a>
+                </div>
+
+                <div class="logged-in">
+                    <div class="account-name">
+                        <button aria-label="Call of Duty Account Settings" aria-expanded="false">
+                            <img src="/content/dam/atvi/callofduty/global/global-nav/profile_icon.png" alt="Profile Avatar logo"/>
+                            <span id="username"></span>
+                        </button>
+                    </div>
+
+                    <ul>
+                        <li>
+                            <a href="https://profile.callofduty.com/cod/profile" class="sso-profile" data-entext="Profile">Profile</a>
+                        </li>
+						
+                        <li>
+                            <a href="https://profile.callofduty.com/do_logout" class="sso-logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            
+            <div class="cod-header_locale-selector">
+                <div>
+    
+<link rel="stylesheet" href="/apps/atvi/global/components/content/atvi-locale-selector/clientlibs.f7dc4b2d1fe73813c0a90a67b45b024e.css" type="text/css">
+<script src="/apps/atvi/global/components/content/atvi-locale-selector/clientlibs.4a13c2ab7a8ee37f2f7bf5b7d87826e0.js"></script>
+
+
+
+
+
+
+<div class="atvi-locale-selector  open-down " data-selectedLocale="en" role="navigation" aria-label="locale-selector.ariaLabel">
+    <h2 class="visually-hidden">Choose your region</h2>
+
+    <p class="cur-locale-selector-btn">
+        <button id="locale-selector-toggle" aria-haspopup="listbox" aria-controls="locale-selector-list" aria-expanded="false" class="flag-button flag-en" aria-label="Selected region - United States">
+            <span class="visually-hidden">Selected region -
+                United States</span>
+            <span class="flag-icon" aria-hidden="true">United States</span>
+            <span class="flag-arrow"></span>
+        </button>
+    </p>
+
+    <div class="locale-panel" id="locale-selector-list" role="listbox">
+        <div class="locale-panel-inner-container">
+            <div class="locale-panel-header">
+                <p class="selected-region-text">
+                    <span class="label">Selected region:</span>
+                    <span class="locale-string">United States</span>
+                </p>
+                <p class="close-btn">
+                    <button type="button" aria-label="Close Menu">
+                        <span class="visually-hidden">Close Menu</span>+
+                    </button>
+                </p>
+            </div>
+
+            
+
+            
+
+            <ul>
+                <li class="active flag-en" data-lang="en" role="option" aria-selected>
+                    <a href="/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="United States">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United States
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_gb" data-lang="en_gb" role="option">
+                    <a href="/uk/en/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="United Kingdom">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United Kingdom
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_ca" data-lang="en_ca" role="option">
+                    <a href="/ca/en/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="English Canada">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            English Canada
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_au" data-lang="en_au" role="option">
+                    <a href="/au/en/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Australia">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Australia
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-fr" data-lang="fr" role="option">
+                    <a href="/fr/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Francais">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Francais
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-fr_ca" data-lang="fr_ca" role="option">
+                    <a href="/ca/fr/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Canada Français">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Canada Français
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-de" data-lang="de" role="option">
+                    <a href="/de/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Deutschland">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Deutschland
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-it" data-lang="it" role="option">
+                    <a href="/it/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Italia">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Italia
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-es" data-lang="es" role="option">
+                    <a href="/es/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="España">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            España
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-es_mx" data-lang="es_mx" role="option">
+                    <a href="/mx/es/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="México">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            México
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-pt_br" data-lang="pt_br" role="option">
+                    <a href="/br/pt/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Brasil">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Brasil
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ar" data-lang="ar" role="option">
+                    <a href="/ar/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Arabic">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Arabic
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ja" data-lang="ja" role="option">
+                    <a href="/ja/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="日本語">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            日本語
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ko" data-lang="ko" role="option">
+                    <a href="/ko/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="한국">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            한국
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-zh_cn" data-lang="zh_cn" role="option">
+                    <a href="/cn/zh/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="简体中文">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            简体中文
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-zh_tw" data-lang="zh_tw" role="option">
+                    <a href="/tw/zh/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="繁體中文">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            繁體中文
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+
+</div>
+            </div>
+
+            
+            <div class="cod-header_search" aria-expanded="false">
+                
+
+                
+
+                <form role="search" action="/blog/search">
+                    
+
+                    <button class="btn-search" type="submit" aria-label="Search">
+                        <img src="/content/dam/atvi/callofduty/cod-touchui/blog/common/search-icon.png" alt="Search"/>
+                    </button>
+                    <label for="search-input">Search</label>
+                    <input placeholder="Search Call of Duty News" type="search" id="search-input" name="search" spellcheck="false"/>
+                </form>
+            </div>
+
+            
+            <div class="cod-header_cta">
+                
+                <a href="/playnow/modernwarfare4" data-entext="Get Modern Warfare 4" aria-label="Get Modern Warfare 4">
+                    <span class="cod-header_cta-desktop">Get Modern Warfare 4</span>
+                    <span class="cod-header_cta-mobile">Get MW4</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+
+
+                <div id="mobile-sidebar" class="cod-header_mobile-sidebar"> 
+
+					<div class="cod-header_mobile-sidebar-inner-container">
+
+                        <div class="cod-header_mobile-sidebar_header">
+							<div class="cod-header_mobile-sidebar_header-back">
+
+                            </div>
+                            <button class="cod-header_mobile-sidebar_header-close">Close</button>
+                        </div>
+
+                        <div class="cod-header_mobile-sidebar_links">
+
+							<div class="menu-title"></div>
+							
+
+	 
+	
+
+	<ul class="cod-header_global-list" role="menu" aria-label="COD">
+		<li role="menuitem" aria-haspopup="true" data-index="0" class="dd" aria-expanded="false" data-menuname="Games">
+			<a data-entext="Games" aria-controls="submenu-games">Games <span class="expand-arrow"></span></a>
+    		<ul id="submenu-games" role="menu" aria-label="Games" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blackops7" data-entext="Black Ops 7">Black Ops 7 <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/blackops6" data-entext="Black Ops 6">Black Ops 6 <span class="expand-arrow"></span></a>
+
+</li>
+                <li role="menuitem">
+
+	<a href="/warzone" data-entext="COD: Warzone">COD: Warzone <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/mobile" data-entext="Call of Duty Mobile">Call of Duty Mobile <span class="expand-arrow"></span></a>
+
+</li>
+    		</ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="true" data-index="1" class="dd" aria-expanded="false" data-menuname="News">
+			<a data-entext="News" aria-controls="submenu-news">News <span class="expand-arrow"></span></a>
+            <ul id="submenu-news" role="menu" aria-label="News" class="nav-expand-content">
+				<li role="menuitem">
+
+	<a href="/blog" data-entext="Blogs">Blogs <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/guides" data-entext="Guides">Guides <span class="expand-arrow"></span></a>
+
+</li>
+				<li role="menuitem">
+
+	<a href="/patchnotes" data-entext="Patch Notes">Patch Notes <span class="expand-arrow"></span></a>
+
+</li>
+            </ul>
+    	</li>
+		<li role="menuitem" data-index="2" aria-haspopup="false" data-menuname="Store">
+			
+
+	<a href="/store" data-entext="Store">Store <span class="expand-arrow"></span></a>
+
+
+		</li>
+		<li role="menuitem" aria-haspopup="true" data-index="3" class="dd" aria-expanded="false" data-menuname="Esports">
+			<a data-entext="Esports" aria-controls="submenu-esports">Esports <span class="expand-arrow"></span></a>
+			<ul id="submenu-esports" role="menu" aria-label="Esports" class="nav-expand-content">
+            	<li role="menuitem">
+					<a href="https://www.callofdutyleague.com/en-us/" aria-label="Visit the Call of Duty League website" target="_blank" data-entext="Call of Duty League">Call of Duty League</a>
+				</li>
+            	<li role="menuitem">
+					
+
+	<a href="/mobile/esports" data-entext="Call of Duty Mobile World Championship">Call of Duty Mobile World Championship <span class="expand-arrow"></span></a>
+
+
+				</li>
+            	<li role="menuitem">
+					<a href="https://www.worldseriesofwarzone.com/" aria-label="Visit the World Series of Warzone website" target="_blank" data-entext="World Series of Warzone">World Series of Warzone</a>
+				</li>
+            </ul>
+    	</li>
+		<li role="menuitem" aria-haspopup="false" data-index="4">
+			<a href="https://support.activision.com" data-entext="Support" aria-label="Visit the Activision Support website" target="_blank">Support</a>
+		</li>
+        
+    </ul>
+
+    <ul role="menu" id="cod-header_mobile-sidebar_secondary" aria-label="News" class="nav-expand-content">
+
+		
+            
+                
+    
+			<li role="menuitem" data-index="0" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/blog" target="_self" tabindex="0" data-entext="Blog">
+
+					Blog <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Blog" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/blog/cod-intel" aria-label="Call of Duty Intel" data-entext="COD Intel">
+                           <p>COD Intel</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare4" aria-label="Modern Warfare 4" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops7" aria-label="Black Ops 7 blogs" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/blackops6" aria-label="Black Ops 6 Blogs" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/modernwarfare3" aria-label="Modern Warfare 3 Blogs" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/warzone" aria-label="COD: Warzone Blogs" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/blog/mobile" aria-label="Call of Duty Mobile Blogs" data-entext="Call of Duty Mobile">
+                           <p>Call of Duty Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="1" class="dd" aria-expanded="false" aria-haspopup="true">
+
+                <a href="/guides" target="_self" tabindex="0" data-entext="Guides">
+
+					Guides <span class="expand-arrow"></span>
+
+                </a>
+
+				
+                <ul role="menu" aria-label="Guides" class="nav-expand-content">
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare4" aria-label="Modern Warfare 4 Guides" data-entext="Modern Warfare 4">
+                           <p>Modern Warfare 4</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops7" aria-label="Black Ops 7 Guides" data-entext="Black Ops 7">
+                           <p>Black Ops 7</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/blackops6" aria-label="Black Ops 6 Guides" data-entext="Black Ops 6">
+                           <p>Black Ops 6</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/modernwarfare3" aria-label="Modern Warfare III Guides" data-entext="Modern Warfare III">
+                           <p>Modern Warfare III</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/warzone" aria-label="COD Warzone Guides" data-entext="COD: Warzone">
+                           <p>COD: Warzone</p>
+                        </a>
+                    </li>
+                        
+                
+
+                    <li role="menuitem">
+                        <a href="/guides/mobile" aria-label="Call of Duty Mobile Guides" data-entext="COD: Mobile">
+                           <p>COD: Mobile</p>
+                        </a>
+                    </li>
+                        
+                </ul>
+            </li>
+		
+            
+                
+    
+			<li role="menuitem" data-index="2" aria-haspopup="false">
+
+                <a href="/patchnotes" target="_self" tabindex="0" data-entext="Patch Notes">
+
+					Patch Notes 
+
+                </a>
+
+				
+                
+            </li>
+		
+
+	</ul>
+
+
+
+                        </div>
+
+                        <div class="cod-header_mobile-sidebar_sso">
+
+							<div class="logged-out">
+                                <a class="sso-login" href="https://profile.callofduty.com/cod/login" data-entext="Login">Login</a>
+                                <span>|</span>
+                                <a href="https://profile.callofduty.com/cod/signup" class="sso-signup" aria-label="Sign up for a Call of Duty account" data-entext="Sign Up">Sign Up</a>
+                            </div>
+
+                            <div class="logged-in">
+                                <a class="sso-profile" href="https://profile.callofduty.com/cod/profile" aria-label="Visit your Call of Duty profile" data-entext="Profile">Profile</a>
+                                <span>|</span>
+                                <a class="sso-logout" href="https://profile.callofduty.com/do_logout" aria-label="Log out of your account" data-entext="Sign Out">Sign Out</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                
+
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</section></div>
+
+
+
+
+
+<main id="main-content" class="article-layout-content" data-article-type="blog" data-article-layout="boxOut">
+    <div class="inner-container">
+        <div class="article-header-container">
+            
+            
+            
+            
+            
+
+            
+            
+    
+    
+
+    
+    <div class="graphics">
+        <div class="bg feature-img">
+            <img class="d-img" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-TOUT.jpg" alt="A Call of Duty: Modern Warfare / Warzone Season 1 Reloaded promotional image shows several armed operators exchanging gunfire around a large armored vehicle, with sparks, flames, and a small aircraft overhead. Large white-and-yellow “S1 RELOADED” text spans the top, with Call of Duty, Modern Warfare, and Warzone logos at the bottom."/>
+        </div>
+    </div>
+
+    
+    <div class="box-container">
+        
+        <h1 class="title">
+            Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded
+        </h1>
+
+        <!--*/ date-bylyine */-->
+        <div class="bylines mobile-up">
+            
+            <p class="dateline">December 01, 2026</p>
+            <p class="byline">
+                by Call of Duty Staff
+            </p>
+        </div>
+
+        <!--*/ tags */-->
+        <div class="tags">
+            
+            
+            
+
+    <ul class="tile-list">
+
+        <li class="tile game-tile mw4">
+
+            
+            
+
+            
+            MW4
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+        </li>
+<li class="tile game-tile warzone">
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            WZ
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+        </li>
+
+
+        <li class="tile tag-tile" data-value="news">
+			News
+        </li>
+<li class="tile tag-tile" data-value="news-announcements">
+			Announcements
+        </li>
+<li class="tile tag-tile" data-value="season-1">
+			Season 1
+        </li>
+
+
+    </ul>
+
+
+        </div>
+    </div>
+
+        </div>
+
+        <div class="article-body-container">
+            
+            <div class="side-nav-wrapper">
+                
+                
+                
+                    
+                    
+
+	<div class="side-nav-wrapper_inner-container">
+
+        <h6>MODERN WARFARE 4 SEASON 1 RELOADED</h6>
+
+        <ul class="side-nav">
+            <li><a href="#Overview">Overview</a></li>
+        </ul>
+	
+
+        <h6>MW4: MULTIPLAYER CONTENT</h6>
+
+        <ul class="side-nav">
+            <li><a href="#MP">Content Summary</a></li>
+        
+            <li><a href="#Maps">Multiplayer Maps</a></li>
+        
+            <li><a href="#Modes">Multiplayer Modes</a></li>
+        
+            <li><a href="#Specialist">Specialist Mode Returns</a></li>
+        </ul>
+	
+
+        <h6>MW4: DMZ CONTENT</h6>
+
+        <ul class="side-nav">
+            <li><a href="#DMZ">Content Summary</a></li>
+        
+            <li><a href="#PvE">New PvE Deployment Options</a></li>
+        
+            <li><a href="#Threat">New Threat Briefing</a></li>
+        
+            <li><a href="#X01">Resupply Run: X01</a></li>
+        </ul>
+	
+
+        <h6>CALL OF DUTY: WARZONE CONTENT</h6>
+
+        <ul class="side-nav">
+            <li><a href="#Warzone">Content Summary</a></li>
+        
+            <li><a href="#LTMs">New LTMs</a></li>
+        
+            <li><a href="#Snowballs">Snowballs</a></li>
+        
+            <li><a href="#Slay">Slay Drop</a></li>
+        </ul>
+	
+
+        <h6>CALL OF DUTY: GENERAL CONTENT</h6>
+
+        <ul class="side-nav">
+            <li><a href="#General">Content Summary</a></li>
+        
+            <li><a href="#Weapons">Weapons Detail</a></li>
+        
+            <li><a href="#Attachments">New Attachments</a></li>
+        
+            <li><a href="#Events">Season 1 Reloaded Events</a></li>
+        
+            <li><a href="#Store">New Store Offerings</a></li>
+        
+            <li><a href="#Purchase">Purchase MW4 Today!</a></li>
+        </ul>
+	</div>
+
+
+                
+            </div>
+
+            
+            
+
+            <div class="body-content">
+                
+                
+    
+    
+    
+    
+
+    
+    
+
+    <div style="display:none" data-game="mw4"></div>
+
+    <!--*/ date-bylyine */-->
+    <div class="bylines mobile-down">
+        <p class="dateline">December 01, 2026</p>
+        <p class="byline">by Call of Duty Staff</p>
+    </div>
+
+    <div class="cta tablet-down-grid">
+        
+        
+
+        
+        
+            
+    
+
+    
+
+    
+
+    
+        <a class="btn" id="post-buy-btn" data-label="mw4" data-action="preorder mw4" href="https://www.callofduty.com/playnow/modernwarfare4">
+            <span class="mobile-up" style="text-wrap-style: balance">Get MW4</span>
+            <span class="mobile-down">Get MW4</span>
+        </a>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+    
+
+        
+
+        
+        
+
+        
+    </div>
+
+    <p class="subtitle">Ring in the holidays with Season 1 Reloaded, bringing new Multiplayer maps and modes, the return of Specialist mode, new DMZ Events and PvE deployment options, new playlists in Call of Duty: Warzone, and more. Celebrate with the War on Christmas Event, dropping new gameplay content throughout the Mid-Season with an accompanying Event Pass featuring holiday-themed content you don’t want to miss.</p>
+
+    
+
+
+                
+                <div class="body-content-parsys">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-rich-text/clientlibs.da40d66e958bd6739f4759a2d6d0b0a3.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/components/article-rich-text/clientlibs.ce9412f9a242be04bd31ef61f3c00b8a.js"></script>
+
+
+
+
+
+
+<style>
+    .article_rich_text-851773515 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text-851773515 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text-851773515 ">
+
+    <div class="cmp-text">
+        <h2><span class="line-fade"><a id="Overview"></a>Modern Warfare 4 Season 1 Reloaded</span></h2>
+<p> </p>
+<h3>Season 1 Reloaded: Full Intel</h3>
+<p> </p>
+<p>Call your squad and take on the holidays with new maps, modes, events, and more arriving in the Mid-Season update. In Multiplayer, disrupt the peace at a summit in Paris and fight in the fields around a factory in the middle of a battle. Then, breach the enemy base and plant explosives to win in the all-new Counter Attack mode. </p>
+<p> </p>
+<p>The action continues in DMZ with a new Threat Briefing and Resupply Run, while <i>Call of Duty: Warzone</i> brings two more modes, Snowballs, and gifts from above… for the naughty and the nice. Top it all off with the War on Christmas Scheduled Operations and Event Pass, delivering good cheer through new gameplay features and rewards earned throughout the season.</p>
+<p> </p>
+<p>Prepare for an epic holiday season when <i>Call of Duty: Modern Warfare 4</i> Season 1 Reloaded goes live on December 2 at 9AM PT across all platforms.</p>
+<p> </p>
+<p> </p>
+<h2><span class="line-fade"><a id="MP"></a>Modern Warfare 4: Season 1 Reloaded Multiplayer</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-001.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-001.webp" class="lazy " alt="Call of Duty: Season 1 Reloaded roadmap graphic announcing a December 2 launch and organizing upcoming content into Multiplayer, Weapons, DMZ, Warzone, Operators, and Global sections. Featured additions include the Ministry and Overflow maps, new weapons and attachments, winter-themed modes and events, and operator bundles." style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="table aem-GridColumn aem-GridColumn--default--12">
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/strategy-guide/components/blog/table/clientlibs.a03d0318d535fcb01fe552ec1cc7b4b4.css" type="text/css">
+<script src="/apps/atvi/callofduty/strategy-guide/components/blog/table/clientlibs.d41d8cd98f00b204e9800998ecf8427e.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-component table-container" data-accent="#DBD7D5">
+
+    
+	<style>
+		.table-component {
+            --default-accent-color: #3ECCED;
+            --default-accent-color-40: #3ECCED66;
+            --default-accent-color-50: #3ECCED80;
+		}
+
+		[data-accent="#DBD7D5"] {
+            --custom-accent-color: #DBD7D5;
+            --custom-accent-color-40: #DBD7D566;
+            --custom-accent-color-50: #DBD7D580;
+        }
+	</style>
+
+	<div class="table-inner-container">
+
+        <div class="table__header">
+			<div class="table__header--title">
+                <h4>MULTIPLAYER CONTENT SUMMARY</h4>
+			</div>
+		</div>
+
+        <div class="table__content row-padding-large stacked">
+
+            
+            
+
+			
+            
+
+                <div class="table__row table__row-1">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-1 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text-195247155 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text-195247155 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text-195247155 ">
+
+    <div class="cmp-text">
+        <p><b>New Maps:</b> Crash a summit in Paris as you battle through the embassy and plaza in the new Ministry map. In Overflow, fight for control of a South Korean rocket factory and its surrounding farmland.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-2">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-2 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-967633751 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-967633751 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-967633751 ">
+
+    <div class="cmp-text">
+        <p><b>New Modes:</b> Detonate explosives on the enemy Comm Station in Counter Attack and kick off the winter season with Stay Frosty and Snowball Fight, two limited-time modes arriving in-season as part of the War on Christmas Scheduled Operations.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-3">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-3 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-712897206 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-712897206 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-712897206 ">
+
+    <div class="cmp-text">
+        <p><b>Specialist Mode Returns: </b>Specialist mode arrives in the Mid-Season! Activate Specialist on your Loadouts to replace Killstreaks with the ability to earn additional Perks.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+		</div>
+
+	</div>
+
+</div></div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1014424514-1787158360 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1014424514-1787158360 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1014424514-1787158360 ">
+
+    <div class="cmp-text">
+        <h3><a id="Maps"></a>Multiplayer Maps</h3>
+<p> </p>
+<h4>Ministry (Launch)</h4>
+<p><i>Brand-New, 6v6, Medium-Sized</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-002.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-002.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1455549990--1848252531 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1455549990--1848252531 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1455549990--1848252531 ">
+
+    <div class="cmp-text">
+        <p>Battle erupts at a summit in Paris, causing damage to the once pristine embassy as Operators fight in and around the building. Along the perimeter, seek targets around the parked vehicles, near the Statue and Water Fountain, and through the Courtyard and Driveway. Inside get behind the counter in the Main Lobby and lock down the Office and Press Room. On this summit, only the most aggressive policies can win.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-003.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-003.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1991673272-1156850543 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1991673272-1156850543 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1991673272-1156850543 ">
+
+    <div class="cmp-text">
+        <h4>Overflow (Launch)</h4>
+<p><i>Brand-New, 6v6, Medium-Sized</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-004.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-004.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_519823246-1783369604 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_519823246-1783369604 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_519823246-1783369604 ">
+
+    <div class="cmp-text">
+        <p>Mobile rocket launchers fire projectiles in the distance on this mid-sized map centered around a factory and surrounding farmland. The scars of battle litter the environment, from the burning wreckage in Storage to the rubble of Processing. In the middle, a large Warehouse provides two levels to explore. Outside, look for vantage points on the roof of the Shack, on top of parked tanks, and anywhere else that provides a dominant view of the ensuing action.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-005.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-005.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_516786997--902133208 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_516786997--902133208 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_516786997--902133208 ">
+
+    <div class="cmp-text">
+        <h3><a id="Modes"></a>Multiplayer Modes</h3>
+<h3> </h3>
+<h4>Counter Attack (Launch)</h4>
+<p><i>New Mode</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-image-text/clientlibs.036f2d88ac9daca8ff15d76ed79f5191.css" type="text/css">
+<script src="/apps/atvi/callofduty/editorial/components/article-image-text/clientlibs.d41d8cd98f00b204e9800998ecf8427e.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-006.webp" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-006.webp" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><p>Detonate bombs at the enemy Comm Station while protecting your own</p>
+<p>Comm Station from attack. All players are automatically equipped with</p>
+<p>bombs to plant. Set a charge to initiate a timer and keep enemies</p>
+<p>away to prevent them from defusing it in time. The first team to successfully</p>
+<p>detonate three charges wins.</p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-007.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-007.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1855250616--573370967 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1855250616--573370967 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1855250616--573370967 ">
+
+    <div class="cmp-text">
+        <h4>Stay Frosty (In-Season)</h4>
+<p><i>New Mode, LTM</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article_image_text_c" class="article-image-text-component " data-cmp-type="articleimagetext" data-img-align="left">
+    
+    <div class="article-image-text-component_image-container img-lazy-container">
+        
+            <img loading="eager" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-008.webp" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-008.webp" alt/>
+        
+    </div>
+
+    
+    <div class="article-image-text-component_text-container"><p>Push a snowball to the opposing team’s goal to score. Stack three snowballs on top of each other to complete the snowman and win the match.</p>
+</div>
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-009.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-009.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_83253485--1732111856 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_83253485--1732111856 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_83253485--1732111856 ">
+
+    <div class="cmp-text">
+        <h4>Snowball Fight (In-Season)</h4>
+<p><i>New Mode, LTM</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_26-518093496 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_26-518093496 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_26-518093496 ">
+
+    <div class="cmp-text">
+        <p>This isn’t your average snowball fight because these bricks of ice do damage. Pick them up around the map and eliminate enemy Operators until the score limit is reached.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_724323944--374419126 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_724323944--374419126 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_724323944--374419126 ">
+
+    <div class="cmp-text">
+        <h3><a id="Specialist"></a>Specialist Mode Returns!</h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-011.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-011.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_927061387--1409075599 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_927061387--1409075599 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_927061387--1409075599 ">
+
+    <div class="cmp-text">
+        <p>Become an unstoppable Operator with the return of Specialist mode in the Mid-Season. When activated, replace your Killstreaks with three additional Perks. Get eight eliminations to activate the ultimate Specialist Bonus, granting all remaining eligible Perks.</p>
+<p> </p>
+<p>Activate Specialist within the Perk selection screen of your Custom Loadouts. When activated, choose the first three Perks you’d like to unlock and in which order, the first unlocking after two eliminations, the second after four eliminations, and the third after six eliminations. When activating Specialist, you have the option to apply it to all Loadouts or specific ones. To return to using Killstreaks, simply deactivate Specialist within the same Perk selection screen.</p>
+<p> </p>
+<p> </p>
+<h2><b><span class="line-fade"><a id="DMZ"></a>Modern Warfare 4: Season 1 Reloaded DMZ</span></b></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="table aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-component table-container" data-accent="#DBD7D5">
+
+    
+	<style>
+		.table-component {
+            --default-accent-color: #3ECCED;
+            --default-accent-color-40: #3ECCED66;
+            --default-accent-color-50: #3ECCED80;
+		}
+
+		[data-accent="#DBD7D5"] {
+            --custom-accent-color: #DBD7D5;
+            --custom-accent-color-40: #DBD7D566;
+            --custom-accent-color-50: #DBD7D580;
+        }
+	</style>
+
+	<div class="table-inner-container">
+
+        <div class="table__header">
+			<div class="table__header--title">
+                <h4>DMZ CONTENT SUMMARY</h4>
+			</div>
+		</div>
+
+        <div class="table__content row-padding-large stacked">
+
+            
+            
+
+			
+            
+
+                <div class="table__row table__row-1">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-1 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text--582783773 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text--582783773 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text--582783773 ">
+
+    <div class="cmp-text">
+        <p><b>New PvE Deployment Options:</b> When deploying to Hajin in DMZ, players can now choose to enter a neutral PvE lobby where all Operators in the A.O. are friendly.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-2">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-2 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--1708213081 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--1708213081 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--1708213081 ">
+
+    <div class="cmp-text">
+        <p><b>New Threat Briefing:</b> Take down the Deathstalker and exfil with its components for rewards in a new Threat Briefing.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-3">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-3 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--1962949626 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--1962949626 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--1962949626 ">
+
+    <div class="cmp-text">
+        <p><b>Resupply Run: X01:</b> We’ve got a request for supplies in X01. Deploy and gather them to trade for High-Value Items in Resupply Run: X01. Complete the orders to earn rewards including Large Weapon Backpacks, 3.5-Plate Armor Vests, Survivor Boxes, and more. Complete all supply requests to earn an Advanced SERE Kit.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+		</div>
+
+	</div>
+
+</div></div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_27-518093497 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_27-518093497 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_27-518093497 ">
+
+    <div class="cmp-text">
+        <h3><a id="PvE"></a>New PvE Deployment Options</h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-012.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-012.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_274582231-259798556 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_274582231-259798556 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_274582231-259798556 ">
+
+    <div class="cmp-text">
+        <p>New to DMZ, players can now choose whether or not they want to engage in player versus player combat when deploying to Hajin. When signing up for your next deployment, choose between a Contested PvP lobby or a Neutral PvE lobby, as follows:</p>
+<p> </p>
+<p><span><b>Contested: </b>Operator combat allowed. Form alliances or eliminate rival Operators to reap the rewards. Complete DMZ Orders, hunt Bounties, and engage hostile forces. Supports Dynamic Operations and Free Roam.</span><br />
+</p>
+<p> </p>
+<p>Due to the increased risk of deploying within a PvP lobby, the following incentives will be added:</p>
+<p> </p>
+<ul>
+<li>+20% Player and Weapon XP</li>
+<li>Danger Pay: Earn bonus cash per match</li>
+<li>Increased rare container loot</li>
+<li>Increased Lieutenant weapon and key drop rate</li>
+</ul>
+<p> </p>
+<p><b>Neutral:</b> Operator combat is forbidden. All Operators in the A.O. are friendly. Complete Story Missions, fulfill DMZ Orders, and neutralize hostile forces. Supports Story Missions, Dynamic Operations, and Free Roam.<b></b></p>
+<p> </p>
+<p>This option only applies to deployments in Hajin. All deployments to X01 involve PvP. Note that if you begin in a PvE lobby and enter X01 through Hajin, PvP will reactivate within X01.</p>
+<p> </p>
+<p> </p>
+<h3><a id="Threat"></a>New DMZ Events</h3>
+<p> </p>
+<p>Take down the Deathstalker and bring proof of its demise via exfil to earn valuable rewards, and scour X01 for goods to trade in with a new Resupply Run.</p>
+<p> </p>
+<h4>Threat Briefing: Deathstalker (In-Season)</h4>
+<p><i>December 3 – 15</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-013.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-013.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_261777944-205934971 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_261777944-205934971 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_261777944-205934971 ">
+
+    <div class="cmp-text">
+        <p>Drop into Hajin and take on the flying Deathstalker Commander. Use Launchers and heavy weapons to down the armored chopper. Search the debris for an Agentic Targeting Core and exfil with the item over multiple sessions to earn rewards including:</p>
+<p> </p>
+<ul>
+<li>Exfil 1: Fulton Drop Marker (x2)</li>
+<li>Exfil 3: Med Kit (x2)</li>
+<li>Exfil 5: 3-Plate Ballistic Gel Vest (x2)</li>
+<li>Exfil 7: Medium Secure Backpack (x2)</li>
+<li>Exfil 10: Advanced SERE Kit</li>
+</ul>
+<p> </p>
+<h3><a id="X01"></a>Resupply Run: X01 (In-Season)</h3>
+<p><i>December 15 – January 5</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_582881720--813932129 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_582881720--813932129 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_582881720--813932129 ">
+
+    <div class="cmp-text">
+        <p>Put your looting skills to use in a new Resupply Run, offering High-Value Items in exchange for supplies found in X01. Complete orders to earn a variety of supplies including:</p>
+<p> </p>
+<ul>
+<li>Gilded Guardian of Allegiance (x2)</li>
+<li>Survivor Boxes (x2)</li>
+<li>Deep Vault 406 Keycards</li>
+<li>Large Weapon Backpacks (x2)</li>
+<li>Door Breacher Charge (x2)</li>
+<li>3.5-Plate Armor Vest (x2)</li>
+</ul>
+<p> </p>
+<p>Complete all the orders in the Resupply Run to earn an Advanced SERE Kit, a specialized DMZ Survival Kit containing valuable field equipment and consumables.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_58-518093591 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_58-518093591 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_58-518093591 ">
+
+    <div class="cmp-text">
+        <h2><b><span class="line-fade"><a id="Warzone"></a>Call of Duty: Warzone Season 1 Reloaded Content</span></b><br />
+</h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="table aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-component table-container" data-accent="#DBD7D5">
+
+    
+	<style>
+		.table-component {
+            --default-accent-color: #3ECCED;
+            --default-accent-color-40: #3ECCED66;
+            --default-accent-color-50: #3ECCED80;
+		}
+
+		[data-accent="#DBD7D5"] {
+            --custom-accent-color: #DBD7D5;
+            --custom-accent-color-40: #DBD7D566;
+            --custom-accent-color-50: #DBD7D580;
+        }
+	</style>
+
+	<div class="table-inner-container">
+
+        <div class="table__header">
+			<div class="table__header--title">
+                <h4>CALL OF DUTY: WARZONE CONTENT SUMMARY</h4>
+			</div>
+		</div>
+
+        <div class="table__content row-padding-large stacked">
+
+            
+            
+
+			
+            
+
+                <div class="table__row table__row-1">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-1 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text-1291388857 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text-1291388857 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text-1291388857 ">
+
+    <div class="cmp-text">
+        <p><b>New LTMs:</b> Prove your skills with heavy weaponry as you fight to be the last squad standing in the new Snipers and Launchers game mode. Crank up the intensity of Resurgence in the 100-player Extreme Resurgence.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-2">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-2 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-1488726545 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-1488726545 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-1488726545 ">
+
+    <div class="cmp-text">
+        <p><b>Snowballs:</b> The War on Christmas begins with the addition of snowballs in Hajin. Loot the lethal item and throw it to deal damage to enemy Operators.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-3">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-3 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co-1233990000 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co-1233990000 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co-1233990000 ">
+
+    <div class="cmp-text">
+        <p><b>Slay Drop:</b> Presents are raining from the sky over Hajin… or are those explosives dropping down instead?</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+		</div>
+
+	</div>
+
+</div></div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1819116988-268228326 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1819116988-268228326 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1819116988-268228326 ">
+
+    <div class="cmp-text">
+        <h3><a id="LTMs"></a>New Game Modes</h3>
+<p> </p>
+<p>Play with a limited weapon selection in Snipers and Launchers and drop in with a huge crowd in Extreme Resurgence.</p>
+<p> </p>
+<h4>Snipers and Launchers</h4>
+<p><i>New Mode</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-015.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-015.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_323251414-1647004681 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_323251414-1647004681 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_323251414-1647004681 ">
+
+    <div class="cmp-text">
+        <p>Combine the explosive power of Launchers with the deadly precision of Sniper Rifles in this limited-time mode taking place on Zodiac. Fine tune your long-range skills and watch out for splash damage from incoming rockets.</p>
+<p> </p>
+<h4>Extreme Resurgence</h4>
+<p><i>Returning Mode, 100 Players</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-016.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-016.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1075196934-167262845 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1075196934-167262845 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1075196934-167262845 ">
+
+    <div class="cmp-text">
+        <p>Applying more than double the max player count of a standard Resurgence match, Extreme Resurgence brings 100 players together in a rotating playlist of Zodiac and Rebirth Island. Of the 25 quads who drop in, only one can win. Survive during the Resurgence Countdown to return allies to the match and earn points to shorten the timer. Eliminate enemies, escape the gas, and be the last squad standing.</p>
+<p> </p>
+<h4><a id="Snowballs"></a>Snowballs</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-017.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-017.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1133877201--1597925745 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1133877201--1597925745 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1133877201--1597925745 ">
+
+    <div class="cmp-text">
+        <p>At the start of the War on Christmas Event, snowballs will begin to appear in piles across all maps in Core Battle Royale and Resurgence.  Loot the lethal item and throw them at Operators to inflict damage on contact.</p>
+<p> </p>
+<h4><a id="Slay"></a>Slay Drop</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1522055239-1195904544 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1522055239-1195904544 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1522055239-1195904544 ">
+
+    <div class="cmp-text">
+        <p>When this Public Event occurs across all maps in Core Battle Royale and Resurgence, presents drop from the sky, delivering goods to the Operators below. It’s a risky operation, however, as those seeking valuable loot may also encounter a more explosive gift raining down from above.</p>
+<p> </p>
+<p> </p>
+<h2><span class="line-fade"><a id="General"></a>Modern Warfare 4: General Content (MP, DMZ, WZ)</span></h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="table aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-component table-container" data-accent="#DBD7D5">
+
+    
+	<style>
+		.table-component {
+            --default-accent-color: #3ECCED;
+            --default-accent-color-40: #3ECCED66;
+            --default-accent-color-50: #3ECCED80;
+		}
+
+		[data-accent="#DBD7D5"] {
+            --custom-accent-color: #DBD7D5;
+            --custom-accent-color-40: #DBD7D566;
+            --custom-accent-color-50: #DBD7D580;
+        }
+	</style>
+
+	<div class="table-inner-container">
+
+        <div class="table__header">
+			<div class="table__header--title">
+                <h4>Call of Duty: General Content Summary (All Modes and Games)</h4>
+			</div>
+		</div>
+
+        <div class="table__content row-padding-large stacked">
+
+            
+            
+
+			
+            
+
+                <div class="table__row table__row-1">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-1 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text--734688676 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text--734688676 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text--734688676 ">
+
+    <div class="cmp-text">
+        <p><b>New Weapons and Attachments:</b> Annihilate foes with the JAK 12 Shotgun, featuring a new Apex Attachment that transforms the weapon’s buckshot into adhesive explosives. Hack away with the ZLR Talonhawk Melee and transform the M4 with the M16 Burst Apex Attachment.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-2">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-2 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--211648370 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--211648370 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--211648370 ">
+
+    <div class="cmp-text">
+        <p><b>New Events:</b> The War on Christmas is here, a major in-game Event celebrating the holidays with new maps, modes, and more released throughout the season, plus an Event Pass full of Free and Premium Rewards like the JAK 12 Shotgun, ZLR Talonhawk Melee, holiday-themed Operator Skins, and more. Plus, eliminate enemies across modes to beat out the competition and earn rewards in the Resolution: Kill Leaderboard Event.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-3">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-3 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_co--466384915 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_co--466384915 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_co--466384915 ">
+
+    <div class="cmp-text">
+        <p><b>Bonus Rewards: </b>Players who purchase the Season 1 Battle Pass and complete all 100 tiers can now work toward unlocking Bonus Rewards. Work toward unlocking eight additional Operator Skins, in any order you choose.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-4">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-4 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text-1623617887 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text-1623617887 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text-1623617887 ">
+
+    <div class="cmp-text">
+        <p><b>Free Trial:</b> Play the first two Campaign missions, a limited selection of Multiplayer playlists, and the full DMZ experience in the Mid-Season Free Trial taking place from December 18 through December 21.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+
+                <div class="table__row table__row-5">
+
+                    
+
+                        
+						
+
+							<div style="width:calc(100/1*1%);" class="table__cell table__cell--row-5 table__cell--col-1">
+
+								
+								
+
+								
+								<div class="table__cell--value">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text--453591456 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text--453591456 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text--453591456 ">
+
+    <div class="cmp-text">
+        <p><b>New Store Offerings: </b>The season of giving brings new Ultra, Reactive, and Mastercraft Skins across new Bundles arriving in the Store throughout the Mid-Season, including the Tracer Pack: Gunther Ultra Skin Reactive Bundle, the Mrs. Klaus Ultra Skin Bundle, and more.</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+							</div>
+
+						
+
+
+                        
+						 
+
+                    
+                </div>
+            
+		</div>
+
+	</div>
+
+</div></div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_86711251-1069789257 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_86711251-1069789257 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_86711251-1069789257 ">
+
+    <div class="cmp-text">
+        <h3><a id="Weapons"></a>Weapons Detail</h3>
+<h4> </h4>
+<h4>Primary Weapon: JAK 12 (In-Season)</h4>
+<p><i>Shotgun, Event Pass Reward</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-019.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-019.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1331189550-1402674642 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1331189550-1402674642 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1331189550-1402674642 ">
+
+    <div class="cmp-text">
+        <p><b>Levels:</b> 60<b></b></p>
+<p><b>Rounds:</b> 8</p>
+<p><b>Reserve: </b>16</p>
+<p><b>Fire Rate: </b>323 RPM</p>
+<p><b>Criteria: </b>Unlocked via Event Pass.</p>
+<p><b>Attachment Types:</b> Optic, Muzzle, Barrel, Underbarrel, Magazine, Rear Grip, Stock, Laser, Magazine, Ammunition</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-020.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-020.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_2013074336-593240317 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_2013074336-593240317 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_2013074336-593240317 ">
+
+    <div class="cmp-text">
+        <p><i>A fully automatic open-bolt shotgun driven by a recoil-mitigating gas system. Designed for sustained fire, it delivers a relentless volley of lead for superior room clearing.</i></p>
+<p>Deal massive damage up close with the JAK 12, a full-auto Shotgun capable of blasting enemies with volleys of buckshot. For breaching and clearing tight spaces, few weapons are more capable, so long as you keep the enemy within 10 meters. Look to Attachments that extend the weapon’s damage range for greater flexibility or go all in on rapid handling speeds to reduce the time it takes to lock onto their trail.</p>
+<p> </p>
+<h4>Melee Weapon: ZLR Talonhawk (In-Season)</h4>
+<p><i>Melee, Event Pass Reward</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-021.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-021.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1269446069--1559180395 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1269446069--1559180395 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1269446069--1559180395 ">
+
+    <div class="cmp-text">
+        <p><b>Levels: </b>46</p>
+<p><b>Criteria: </b>Unlocked via Event Pass.</p>
+<p><b>Attachment Types: </b>None</p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-022.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-022.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1946269863-1060028926 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1946269863-1060028926 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1946269863-1060028926 ">
+
+    <div class="cmp-text">
+        <p><i>An exceptionally agile and versatile survival axe made of high-carbon steel with a reinforced handle for durability under extreme use.</i></p>
+<p> </p>
+<p>Hack and slash the enemy with the ZLR Talonhawk Melee, combining durability and precision into a lethal package that’ll help you chop your way to victory.</p>
+<p> </p>
+<p><b> </b></p>
+<p><b> </b></p>
+<h3><a id="Attachments"></a>New Weapon Attachments</h3>
+<h4> </h4>
+<h4>JAK Barrage Apex Attachment (In-Season)</h4>
+<p><i>JAK 12 Shotgun</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-023.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-023.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1669559712--169415045 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1669559712--169415045 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1669559712--169415045 ">
+
+    <div class="cmp-text">
+        <p>Launch a salvo of adhesive explosives that stick to surfaces and targets before detonating with devastating results. Blocks Laser Attachments.</p>
+<p> </p>
+<h4> </h4>
+<h4>M16 Burst Apex Attachment (In-Season)</h4>
+<p><i>M4 Assault Rifle, Event Pass Reward</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-024.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-024.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1636992014-647572925 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1636992014-647572925 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1636992014-647572925 ">
+
+    <div class="cmp-text">
+        <p>Equip the M16 Apex Attachment to trade full-auto fire for controlled bursts. A Marine Corps classic, the M16 is a hard-hitting, burst-fire rifle designed for improved range and stability at medium to long distances. </p>
+<p> </p>
+<p> </p>
+<h3><a id="Events"></a>Season 1 Reloaded Events</h3>
+<p> </p>
+<p>Prepare for the War on Christmas bringing new gameplay features and plentiful rewards in a stacked Event Pass. Keep the slaying going in the Resolution: Kill Leaderboard Event, bringing valuable rewards to those who can out-eliminate their fellow Operators. </p>
+<p> </p>
+<h4>Event: War on Christmas (MP, DMZ, WZ)</h4>
+<p><i>Rewards Include: New Mode, Maps, Gameplay Features, Rewards</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-025.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-025.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_955540773--2109346521 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_955540773--2109346521 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_955540773--2109346521 ">
+
+    <div class="cmp-text">
+        <p>Celebrate the holidays in this major community event, dropping new gameplay features throughout the holidays as part of the event’s Scheduled Operations, while earning themed rewards across the Event Pass.</p>
+<p> </p>
+<h4><b>War on Christmas: Scheduled Operations</b><i></i></h4>
+<p> </p>
+<p>At certain days throughout December, new gameplay features will arrive as part of the War on Christmas, from lethal snowballs to new maps, modes, and more, as follows:</p>
+<p> </p>
+<p><b>December 2</b></p>
+<p> </p>
+<p>Snowballs will appear in Hajin in <i>Call of Duty: Warzone</i>. Take them from piles around the map to pack a cold surprise for your enemies.</p>
+<p> </p>
+<p><b>December 4</b></p>
+<p> </p>
+<p>Squeeze in tight as two tiny maps drop into Multiplayer, ramping up the holiday chaos:</p>
+<p> </p>
+<h4><b>Stairway</b></h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-026.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-026.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1225084400-693586976 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1225084400-693586976 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1225084400-693586976 ">
+
+    <div class="cmp-text">
+        <h4><b>Hallway</b></h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-027.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-027.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1147459280--716371799 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1147459280--716371799 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1147459280--716371799 ">
+
+    <div class="cmp-text">
+        <p><b>December 7</b></p>
+<p> </p>
+<p>Show goodwill toward fellow players with the DMZ Christmas Truce. To complete this challenge, two squads must exfil on the same helicopter, with at least one Operator in each squad holding a Lieutenant Dog Tag. Complete the truce to earn a special gift.</p>
+<p> </p>
+<p><b>December 9</b></p>
+<p> </p>
+<p>Play in the snow as two limited-time Multiplayer Modes arrive: Stay Frosty and Snowball Fight.</p>
+<p> </p>
+<p><b>December 11</b></p>
+<p> </p>
+<p>Seasonal Contraband valuables will start appearing in DMZ. Exfil with the items and use them at the 3D Printer to craft high-value gear.</p>
+<p> </p>
+<p><b>December 16</b></p>
+<p> </p>
+<p>Seasonal Supply Crates are dropping in Hajin in <i>Call of Duty: Warzone</i>. Claim the high-tier loot... or trigger a naughty surprise.</p>
+<p> </p>
+<p> </p>
+<h4><b>War on Christmas Event Pass</b></h4>
+<p><i>Rewards Include: JAK 12 Shotgun, ZLR Talonhawk Melee, M16 Burst Attachment</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1432355249-537089530 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1432355249-537089530 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1432355249-537089530 ">
+
+    <div class="cmp-text">
+        <p>Earn XP across modes to unlock rewards in the War on Christmas Event Pass, including new base weapons, the M16 Burst Apex Attachment, and more across a Free and Premium Track.</p>
+<p> </p>
+<p><b>Free Track</b></p>
+<p> </p>
+<p>Earn XP during the War on Christmas Event to unlock free rewards including:</p>
+<p> </p>
+<ul>
+<li>“Black Coal” Operator Skin</li>
+<li>“Joy Thief” Weapon Charm</li>
+<li>Battle Pass Token</li>
+<li>New ZLR Talonhawk Melee Base Weapon</li>
+<li>DMZ Survival Kit</li>
+<li>“Deer Terror” Weapon Sticker</li>
+<li>“Stuffer” Animated Emblem</li>
+<li>M16 Burst Apex Attachment for the M4 Assault Rifle</li>
+<li>1-Hour Double XP Token</li>
+<li>New JAK 12 Shotgun Base Weapon</li>
+</ul>
+<p> </p>
+<p><b>Premium Track</b></p>
+<p> </p>
+<p>Purchase access to the Premium Track to earn additional rewards including:</p>
+<p> </p>
+<ul>
+<li>New Klaus Operator</li>
+<li>DMZ SERE Kit</li>
+<li>“Blixem” JAK 12 Shotgun Weapon Blueprint (w/ JAK Barrage Apex Attachment)</li>
+<li>“Wrap it Up” Animated Calling Card</li>
+<li>“Fir Warning” M4 Assault Rifle Weapon Blueprint (w/ M16 Burst Apex Attachment)</li>
+<li>“Mighty Pine” Frag Grenade Equipment Skin</li>
+<li>“Snow Day” Gun Screen</li>
+<li>“Do Not Shake” Loading Screen</li>
+<li>“Santa’s Six” Operator Skin</li>
+</ul>
+<h4><br />
+Event: Resolution: Kill (MP, DMZ, WZ)</h4>
+<h4> </h4>
+<p><i>Rewards Include: LMG Weapon Blueprint, Vehicle Camo</i></p>
+<p> </p>
+<p>Make your final resolution count. Rack up kills across any Mode to climb the Resolution: Kill Leaderboard and earn rewards including an LMG Weapon Blueprint, Vehicle Camo, and more.</p>
+<p> </p>
+<h3>Bonus Rewards Revealed</h3>
+<h4> </h4>
+<h4>Complete the Battle Pass, Earn Bonus Rewards</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-029.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-029.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1840750572-1979379861 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1840750572-1979379861 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1840750572-1979379861 ">
+
+    <div class="cmp-text">
+        <p>With the Mid-Season update comes your chance to unlock additional content as Bonus Rewards become available. Players who purchase the Battle Pass and complete all 100 tiers will gain access to these Bonus Rewards, including eight Operator Skins that can be unlocked in any order, including:</p>
+<p> </p>
+<ul>
+<li>“Drenched” Operator Skin for Blix</li>
+<li>“Megalith” Operator Skin for Velikan</li>
+<li>“Duskfall” Operator Skin for Min-Hee</li>
+<li>“Tracker” Operator Skin for Oh-Ji</li>
+<li>“Frontline” Operator Skin for Simone</li>
+<li>“Coldsnap” Operator Skin for Luca</li>
+<li>“Coldshot” Operator Skin for Valen</li>
+<li>“High Ground” Operator Skin for Dallas</li>
+</ul>
+<p> </p>
+<h3>Free Trial</h3>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-030.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-030.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_70376402--1811900623 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_70376402--1811900623 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_70376402--1811900623 ">
+
+    <div class="cmp-text">
+        <p>For a limited time from December 18 at 10 AM PT through December 21 at 10 AM PT, play the first two Campaign missions, a select Multiplayer playlist, plus get access to the full DMZ experience, including new PvE deployment options, in <i>Call of Duty: Modern Warfare 4</i> for FREE*.</p>
+<p> </p>
+<p> </p>
+<h3><a id="Store"></a>New Store Offerings</h3>
+<p> </p>
+<p>Get in the holiday spirit with new Store Bundles arriving throughout Season 1 Reloaded, including:</p>
+<p> </p>
+<h4>Call of Duty League Launch Pack 2027</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-031.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-031.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1588875435-28801624 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1588875435-28801624 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1588875435-28801624 ">
+
+    <div class="cmp-text">
+        <p>Suit up and gun like the pros with the 2027 Call of Duty League Launch Pack, available now, featuring male and female “Home” and “Away” Operator Skins alongside a new Weapon Camo, animated Calling Card, animated Emblem, and other rewards including: </p>
+<p> </p>
+<ul>
+<li>“CDL – Home” Operator Skin for CDL Male</li>
+<li>“CDL – Home” Operator Skin for CDL Female</li>
+<li>“CDL – Away” Operator Skin for CDL Male</li>
+<li>“CDL – Away” Operator Skin for CDL Female</li>
+<li>“Blooming Skulls” Weapon Camo</li>
+<li>“Pineapple Grenade” Weapon Charm</li>
+<li>“Death Skull” Large Decal</li>
+<li>“The Final Grind” Animated Calling Card</li>
+<li>“Ice Cold” Emblem</li>
+<li>“Choked” Spray</li>
+<li>“Pumped Up” Calling Card</li>
+<li>“Fist Bump” Animated Emblem</li>
+</ul>
+<p> </p>
+<h4>Tracer Pack: Gunther Ultra Skin Reactive</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-032.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-032.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1377464721-897929466 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1377464721-897929466 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1377464721-897929466 ">
+
+    <div class="cmp-text">
+        <p>Wreak havoc throughout the holidays with the “Dream Demon” Skin for the new Gunther Operator, a menacing figure who stalks the field of battle punishing enemies who dare get in his way. Get the full Bundle to unlock the following items:</p>
+<p> </p>
+<ul>
+<li>“Dark Retribution” M4 Assault Rifle Blueprint (Tracers)</li>
+<li>“Iron Tooth” Oden Assault Rifle Blueprint (w/ Apex Attachment, Tracers)</li>
+<li>“Dread Demon” Operator Skin for Gunther (New Operator)</li>
+<li>“Heavy Lifting” Finishing Move</li>
+<li>“Missing Piece” Weapon Charm</li>
+<li>“Nightmare Face” Weapon Sticker</li>
+<li>“Gun Scream” Gun Screen</li>
+<li>“House of Demon” Emblem</li>
+<li>“Holy Hell” Animated Calling Card</li>
+</ul>
+<p> </p>
+<h4>Mrs. Klaus Ultra Skin</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-033.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-033.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_774280948--273479437 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_774280948--273479437 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_774280948--273479437 ">
+
+    <div class="cmp-text">
+        <p>Celebrate the season of giving as Mrs. Klaus, fresh out of combat with bloodstains on her face. Lull your enemies into a false sense of holiday cheer and then strike them off the naughty list with two holiday-themed Weapon Blueprints, a new Finishing Move, and more, including:</p>
+<p> </p>
+<ul>
+<li>“Sleighmaker” Cronen Squall Assault Rifle Blueprint (w/ Apex Attachment)</li>
+<li>“Coal Justice” WZ.55 Striga SMG Blueprint</li>
+<li>“Snow Queen” Operator Skin for Valen</li>
+<li>“Prying In” Finishing Move</li>
+<li>“Ornamental” Weapon Charm</li>
+<li>“Guess What It Is?” Emblem</li>
+<li>“For You” Loading Screen</li>
+<li>“Just Chillin’” Animated Calling Card</li>
+<li>Chilled Out Vehicle Skin</li>
+<li>DMZ: SERE Kit Survival Kit</li>
+</ul>
+<p> </p>
+<h4>Tracer Pack: False Light Reactive Mastercraft</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-034.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-034.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1776019098-1251550768 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1776019098-1251550768 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1776019098-1251550768 ">
+
+    <div class="cmp-text">
+        <p>Rule the waves with the False Light Bundle featuring an Operator Skin for Dunn designed to excel in nautical combat. Wield two hard-hitting Weapon Blueprints, take out enemies with a new Finishing Move, and become the shark-toothed hunter that sends enemy squads running from the water.</p>
+<p> </p>
+<ul>
+<li>“Dark Drifter” Axion Assault Rifle Blueprint (Mastercraft, Tracers, Death FX)</li>
+<li>“Deep Dweller” Signal 50 Sniper Rifle Blueprint (Tracers, Death FX)</li>
+<li>“Drowner” Operator Skin for Dunn</li>
+<li>“Point Taken” Finishing Move</li>
+<li>“Deep Trouble” Animated Calling Card</li>
+<li>“Mega Megalodon” Weapon Charm</li>
+<li>“Decapi-Shark” Large Decal</li>
+<li>“Threat Search” Animated Emblem</li>
+<li>“Angler Feast” Loading Screen</li>
+</ul>
+<p> </p>
+<h4>Tracer Pack: Mirage Mastercraft Ultra Skin</h4>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-035.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-035.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_574679191--839684145 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_574679191--839684145 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_574679191--839684145 ">
+
+    <div class="cmp-text">
+        <p>With full-body camo and rugged weaponry, Kal prepares stealth ops in the DMZ and other battlegrounds in this Bundle featuring a Mastercraft Weapon Blueprint for the Han 86 Assault Rifle, a Kal Operator Skin, and other items including a DMZ Survival Kit, additional Active Duty Operator Slot, and a DMZ+ Prestige Trait for the “Blank Slate” Skin. The full bundle includes:</p>
+<p> </p>
+<ul>
+<li>“Deepcover” Han 86 Assault Rifle Blueprint (Mastercraft, Tracers, Death FX)</li>
+<li>“Darkcall” Warlord Shotgun Blueprint (Tracers, Death FX)</li>
+<li>“Blank Slate” Operator Skin for Kal</li>
+<li>“Loose Ends” Finishing Move</li>
+<li>“Phasic Speed” Animated Calling Card</li>
+<li>“I’m Invisible… Right?” Weapon Charm</li>
+<li>“Chamie” Weapon Sticker</li>
+<li>“Veiled State” Loading Screen</li>
+<li>DMZ: “Ballistic Gel Armor Kit” Survival Kit</li>
+<li>DMZ: Additional Active Duty Operator Slot</li>
+<li>DMZ: “Die Hard Pro” DMZ Operator Prestige Trait</li>
+</ul>
+<p> </p>
+<p><b>Adaptive Camo:</b> This bundle comes with a Signature Operator Skin Variant. Trigger an action in your pingwheel during a Multiplayer or <i>Call of Duty: Warzone</i> match, or DMZ deployment, to toggle the Operator’s appearance during gameplay.</p>
+<p> </p>
+<p> </p>
+<h2><a id="Purchase"></a>Purchase Modern Warfare 4 Today! </h2>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+<div class="article-image atvi-image aem-GridColumn aem-GridColumn--default--12">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="article-image-component article-image-container  align-left" data-emptytext="Call of Duty Article Image">
+    
+    
+        <div class="article-image-container img-lazy-container">
+            
+
+            
+                
+
+    
+
+    <img loading="lazy" data-src="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-036.webp" data-large="https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-reloaded-announcement/MW4-S1RELOADED-ANNOUNCEMENT-036.webp" class="lazy " alt style=" "/>
+
+    
+
+                
+            
+
+            
+            
+        </div>
+        
+    
+</div>
+</div>
+<div class="article-rich-text aem-GridColumn aem-GridColumn--default--12">
+    
+
+
+
+
+
+
+<style>
+    .article_rich_text_1482227824-629872180 .bannerLabel {
+        background-color: #FFF !important;
+    }
+    .article_rich_text_1482227824-629872180 .bannerLabel:before {
+        border-color: #FFF;
+    }
+</style>
+
+<div class="article_rich_text_1482227824-629872180 ">
+
+    <div class="cmp-text">
+        <p><a href="https://www.callofduty.com/playnow/modernwarfare4">Purchase <i>Modern Warfare </i>4 today</a> and stay tuned to the Call of Duty Blog for all your <i>Call of Duty </i>intel needs!</p>
+<p> </p>
+<p> </p>
+<p><b><i>* </i></b><i>A mobile phone number may be required to be linked to your Activision account to play Call of Duty: Modern Warfare 4. Internet connection required. Online multiplayer subscription may be required.</i></p>
+<p><i> </i></p>
+<p><i>©/TM/®</i> <i> 2026 Activision Publishing, Inc.</i></p>
+<p><i> </i></p>
+<p><i>For more information, please visit </i><a href="http://www.callofduty.com/"><i>www.callofduty.com</i></a><i> and </i><a href="http://www.youtube.com/callofduty"><i>www.youtube.com/callofduty</i></a><i>, and follow </i><a href="https://twitter.com/activision"><i>@Activision,</i></a><i> </i><a href="https://twitter.com/CallofDuty"><i>@CallofDuty,</i></a><i> </i><a href="https://x.com/CODLiveSeasons"><i>@CODLiveSeasons</i></a><i>, and </i><a href="https://x.com/InfinityWard"><i>@InfinityWard</i></a><i> on X, Instagram, and Facebook. For Call of Duty Updates, follow </i><a href="https://twitter.com/CODUpdates"><i>@CODUpdates</i></a><i> on X.</i></p>
+<p><i> </i></p>
+<p><i>Join </i><a href="http://discord.gg/CallofdutyOfficial"><i>Call of Duty's Official Discord</i></a><i> to get the latest updates and maybe even meet your next squadmate!</i></p>
+
+    </div>
+
+    
+
+	
+    
+
+</div>
+</div>
+
+    
+</div>
+</div>
+
+                
+                <div class="top-cta-container">
+                    <div class="sideline left"></div>
+                    <div class="top-cta">
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <span class="glint"></span>
+                        <a href="#main-content" class="atvi-cta-item">Back to Top</a>
+                    </div>
+                    <div class="sideline right"></div>
+                </div>
+            </div>
+
+            
+            <div class="side-cta-wrapper">
+
+                <div class="cta">
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+
+                    
+                    
+                        
+                        
+                        
+
+                        
+                        <a class="ad-banner-cta" href="https://www.callofduty.com/playnow/modernwarfare4">
+                            <div class="ad-banner-img-wrapper">
+                                <img alt="ad image" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-mp-dmz-announcement/MW4-SEASON-1-ANNOUNCEMENT-TOUT-B.webp"/>
+                            </div>
+
+                            
+                                
+    
+
+    
+
+    
+
+    
+        <span class="btn" id="post-buy-btn" data-label="mw4" data-action="preorder mw4" href="https://www.callofduty.com/playnow/modernwarfare4">
+            <span class="mobile-up" style="text-wrap-style: balance">Get MW4</span>
+            <span class="mobile-down">Get MW4</span>
+        </span>
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+    
+
+                            
+                        </a>
+
+                        
+                        
+
+                        
+                        
+                        
+
+                        
+                        
+
+                        
+                        
+                    
+                    
+
+                    
+                    
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="related-wrapper">
+
+
+
+
+
+
+
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/promotions/verdansk-replay/components/pages/home/article-related-posts/clientlibs.22d0c191430b22422469cf2e74935a0b.css" type="text/css">
+<link rel="stylesheet" href="/apps/atvi/callofduty/editorial/components/article-related-posts/clientlibs.22d0c191430b22422469cf2e74935a0b.css" type="text/css">
+<script src="/apps/atvi/callofduty/promotions/verdansk-replay/components/pages/home/article-related-posts/clientlibs.627477bc2256c1f38115f2083ac1f5ec.js"></script>
+<script src="/apps/atvi/callofduty/editorial/components/article-related-posts/clientlibs.991f23139c8d212e29348dc525a77969.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="article-related-posts" class="article-related-posts-container ">
+    <div class="section-header">
+        <h2>Related Articles</h2>
+    </div>
+
+    <div class="news-list">
+        <ul>
+            <li>
+    
+    
+    
+    
+    
+
+	
+	
+        <div class="blog-card-item blog-card-md " data-game="mw4,warzone" data-tag="news,news-announcements,season-1,blackcell,battlepass,bundle,dmz">
+	
+
+        <div class="card-inner">
+
+            <div class="graphics">
+
+				
+                
+
+                    <a data-produrl="https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-season-1-battle-pass-blackcell-store-bundles" href="/blog/2026/11/call-of-duty-modern-warfare-4-season-1-battle-pass-blackcell-store-bundles" aria-labelledby="title-https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-season-1-battle-pass-blackcell-store-bundles">
+
+                
+
+                <div class="bg">
+
+                    
+                	
+
+                    
+                    
+                        
+
+                        <img aria-hidden="true" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-bc-bp-mtx/MW4-SEASON-1-BP-BC-BUNDLES-TOUT.jpg" alt="Modern Warfare 4 Battle Pass and BlackCell Intel" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-bc-bp-mtx/MW4-SEASON-1-BP-BC-BUNDLES-TOUT.jpg" class="blog-image"/>
+                    
+
+                </div>
+
+                
+					</a>
+                
+            </div>
+
+            <div class="text">
+
+                <div class="date-line">
+					
+    
+
+    <ul class="game-list">
+        <li class="game-tile mw4">
+
+			
+            
+
+			
+            <a href="https://www.callofduty.com/blog/modernwarfare4">MW4</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    
+        <li class="game-tile warzone">
+
+			
+            
+
+			
+            
+
+            
+            
+
+            
+            <a href="https://www.callofduty.com/blog/warzone">WZ</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    </ul>
+
+
+					
+
+    
+         
+    
+        
+    
+        <div data-month="11" data-loc="en" data-date="November 05, 2026" data-date-loc="November 05, 2026" class="news-published">
+            <span class="date-ph" data-i18n-template="{0} days ago">...</span> 
+        </div>
+    
+
+                </div>
+
+                <div class="title" id="title-https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-season-1-battle-pass-blackcell-store-bundles">
+                    
+
+                        <a href="/blog/2026/11/call-of-duty-modern-warfare-4-season-1-battle-pass-blackcell-store-bundles">
+							Modern Warfare 4 Battle Pass and BlackCell Intel
+						</a>
+                    
+                </div>
+
+                
+
+                
+
+    <ul class="tag-list">
+        <li class="tag-item" data-value="news">
+            
+            News
+        </li>
+    
+        <li class="tag-item" data-value="news-announcements">
+            
+            Announcements
+        </li>
+    
+        <li class="tag-item" data-value="season-1">
+            
+            Season 1
+        </li>
+    
+        <li class="tag-item" data-value="dmz">
+            
+            DMZ
+        </li>
+    </ul>
+
+
+
+            </div>
+        </div>
+    </div>
+
+</li>
+            <li>
+    
+    
+    
+    
+    
+
+	
+	
+        <div class="blog-card-item blog-card-md " data-game="mw4,warzone" data-tag="news,news-announcements,season-1">
+	
+
+        <div class="card-inner">
+
+            <div class="graphics">
+
+				
+                
+
+                    <a data-produrl="https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1" href="/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1" aria-labelledby="title-https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1">
+
+                
+
+                <div class="bg">
+
+                    
+                	
+
+                    
+                    
+                        
+
+                        <img aria-hidden="true" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-TOUT.jpg" alt="Call of Duty: Warzone Season 1: Full Intel" src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-wz-announcement/MW4-SEASON-1-WARZONE-TOUT.jpg" class="blog-image"/>
+                    
+
+                </div>
+
+                
+					</a>
+                
+            </div>
+
+            <div class="text">
+
+                <div class="date-line">
+					
+    
+
+    <ul class="game-list">
+        <li class="game-tile mw4">
+
+			
+            
+
+			
+            <a href="https://www.callofduty.com/blog/modernwarfare4">MW4</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    
+        <li class="game-tile warzone">
+
+			
+            
+
+			
+            
+
+            
+            
+
+            
+            <a href="https://www.callofduty.com/blog/warzone">WZ</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    </ul>
+
+
+					
+
+    
+         
+    
+        
+    
+        <div data-month="11" data-loc="en" data-date="November 02, 2026" data-date-loc="November 02, 2026" class="news-published">
+            <span class="date-ph" data-i18n-template="{0} days ago">...</span> 
+        </div>
+    
+
+                </div>
+
+                <div class="title" id="title-https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1">
+                    
+
+                        <a href="/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1">
+							Call of Duty: Warzone Season 1: Full Intel
+						</a>
+                    
+                </div>
+
+                
+
+                
+
+    <ul class="tag-list">
+        <li class="tag-item" data-value="news">
+            
+            News
+        </li>
+    
+        <li class="tag-item" data-value="news-announcements">
+            
+            Announcements
+        </li>
+    
+        <li class="tag-item" data-value="season-1">
+            
+            Season 1
+        </li>
+    </ul>
+
+
+
+            </div>
+        </div>
+    </div>
+
+</li>
+            <li>
+    
+    
+    
+    
+    
+
+	
+	
+        <div class="blog-card-item blog-card-md " data-game="mw4,warzone" data-tag="news,news-announcements,season-1">
+	
+
+        <div class="card-inner">
+
+            <div class="graphics">
+
+				
+                
+
+                    <a data-produrl="https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-warzone-season-1-announcement" href="/blog/2026/10/call-of-duty-modern-warfare-4-warzone-season-1-announcement" aria-labelledby="title-https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-warzone-season-1-announcement">
+
+                
+
+                <div class="bg">
+
+                    
+                	
+
+                    
+                    
+                        
+
+                        <img aria-hidden="true" data-src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-mp-dmz-announcement/MW4-SEASON-1-ANNOUNCEMENT-TOUT.jpg" alt="Modern Warfare 4 Season 1: Full Intel " src="/content/dam/atvi/callofduty/cod-touchui/blog/body/mw4/s1-mp-dmz-announcement/MW4-SEASON-1-ANNOUNCEMENT-TOUT.jpg" class="blog-image"/>
+                    
+
+                </div>
+
+                
+					</a>
+                
+            </div>
+
+            <div class="text">
+
+                <div class="date-line">
+					
+    
+
+    <ul class="game-list">
+        <li class="game-tile mw4">
+
+			
+            
+
+			
+            <a href="https://www.callofduty.com/blog/modernwarfare4">MW4</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    
+        <li class="game-tile warzone">
+
+			
+            
+
+			
+            
+
+            
+            
+
+            
+            <a href="https://www.callofduty.com/blog/warzone">WZ</a>
+
+            
+            
+
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+            
+            
+
+            
+            
+
+            
+            
+    
+            
+            
+    
+            
+            
+    
+        </li>
+    </ul>
+
+
+					
+
+    
+         
+    
+        
+    
+        <div data-month="10" data-loc="en" data-date="October 28, 2026" data-date-loc="October 28, 2026" class="news-published">
+            <span class="date-ph" data-i18n-template="{0} days ago">...</span> 
+        </div>
+    
+
+                </div>
+
+                <div class="title" id="title-https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-warzone-season-1-announcement">
+                    
+
+                        <a href="/blog/2026/10/call-of-duty-modern-warfare-4-warzone-season-1-announcement">
+							Modern Warfare 4 Season 1: Full Intel 
+						</a>
+                    
+                </div>
+
+                
+
+                
+
+    <ul class="tag-list">
+        <li class="tag-item" data-value="news">
+            
+            News
+        </li>
+    
+        <li class="tag-item" data-value="news-announcements">
+            
+            Announcements
+        </li>
+    
+        <li class="tag-item" data-value="season-1">
+            
+            Season 1
+        </li>
+    </ul>
+
+
+
+            </div>
+        </div>
+    </div>
+
+</li>
+        </ul>
+    </div>
+</div>
+
+
+</div>
+    </div>
+
+    
+
+    
+    
+    <!-- Author-only publishing panel -->
+        
+    
+    
+</main>
+
+
+
+
+    <div class="atvi-xfpage page basicpage">
+
+<section class="experience-fragment-container ">
+	
+
+	
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="responsivegrid aem-GridColumn aem-GridColumn--default--12">
+
+
+<div class="aem-Grid aem-Grid--12 aem-Grid--default--12 ">
+    
+    <div class="cod-footer aem-GridColumn aem-GridColumn--default--12">            
+
+    
+<link rel="stylesheet" href="/apps/atvi/callofduty/global/components/structure/v2023/cod-footer/clientlibs.cc90c6b71447e20501d164e3aef99d31.css" type="text/css"><script type="text/javascript" src="/apps/atvi/callofduty/global/components/structure/v2023/cod-footer/clientlibs.fe79ab00f5d0e5fad2180abf8b46135f.js" defer></script>
+
+
+
+
+
+
+
+<footer role="contentInfo" class="cod-global-footer ">
+
+	<div class="inner-footer">
+
+		<div class="legal-links">
+			
+                <ul>
+                    <li>
+						<a href="https://www.activision.com/legal" target="_blank">
+                        	Legal
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/terms-of-use" target="_blank">
+                        	Terms of Use
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/privacy-policy" target="_blank">
+                        	Privacy Policy
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://careers.activision.com" target="_blank">
+                        	Careers
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.activision.com/legal/cookie-policy" target="_blank">
+                        	Cookie Policy
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://support.activision.com" target="_blank">
+                        	Support
+                    	</a>
+					</li>
+                
+                    <li>
+						<a href="https://www.callofduty.com/values" target="_blank">
+                        	Code of Conduct
+                    	</a>
+					</li>
+                </ul>
+            
+		</div>
+
+		<div class="studio-links">
+			
+                <ul>
+                    <li class="atvi-logo">
+                        <a href="https://www.activision.com" target="_blank" aria-label="Visit the Activision website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/activision-logo.png" alt="Activision logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="treyarch-logo">
+                        <a href="https://www.treyarch.com" target="_blank" aria-label="Visit the Treyarch website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/treyarch-logo.png" alt="Treyarch Logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="shg-logo">
+                        <a href="https://www.sledgehammergames.com" target="_blank" aria-label="Visit the Sledgehammer Games website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/shg-logo.png" alt="Sledgehammer Games Logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="hms-logo">
+                        <a href="https://www.highmoonstudios.com" target="_blank" aria-label="Visit the Highmoon Studios website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/high-moon-logo.png" alt="High Moon Studios logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="digital-logo">
+                        <a href="https://www.digital-legends.com" target="_blank" aria-label="Visit the Digital Legends Entertainment website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/digital-legends-logo.png" alt="Digital Legends Entertainment logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="shanghai-logo">
+                        <a href="https://www.activision.com/company/locations/shanghai" target="_blank" aria-label="Visit the Activision Shanghai Studio profile page">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/atvi-shanghai-logo.png" alt="Shanghai Studio logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="iw-logo">
+                        <a href="https://www.infinityward.com" target="_blank" aria-label="Visit the Infinity Ward website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/iw-logo-white.webp" alt="Infinity Ward logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="raven-logo">
+                        <a href="https://www.ravensoftware.com" target="_blank" aria-label="Visit the Raven Software website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/raven-logo.png" alt="Raven logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="solid-state-logo">
+                        <a href="https://www.activision.com/solidstate" target="_blank" aria-label="Visit the Solid State Studios website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/solid-state-logo.png" alt="Solid State Studios logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="dw-logo">
+                        <a href="https://www.demonware.net" target="_blank" aria-label="Visit the Demonware website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/demonware-logo.png" alt="Demonware logo" loading="lazy"/>
+                        </a>
+                    </li>
+                
+                    <li class="beenox-logo">
+                        <a href="https://www.beenox.com" target="_blank" aria-label="Visit the Beenox website">
+                            <img src="/content/dam/atvi/callofduty/cod-touchui/hub/studio-logos/beenox-logo.png" alt="Beenox logo" loading="lazy"/>
+                        </a>
+                    </li>
+                </ul>
+            
+		</div>
+
+        
+		<div class="rating-links">
+			<ul>
+                <li class="na-logo">
+                	<a target="_blank" class="esrb-pc" href="https://www.esrb.org/EPCConfirm/832/" aria-label="Visit the Activision ESRB Privacy Certified Profile">
+  <!-- <img
+              src="https://imgs.callofduty.com/content/dam/atvi/global/ratings/esrb/esrb-privacy.jpg"
+              alt="ESBR Privacy Certified Logo"
+              loading="lazy"
+            /> -->
+
+            <img src="/content/dam/atvi/activision/home/footer/Privacy_Certified_Globe_color_2022.png" alt="ESBR Privacy Certified Logo" loading="lazy"/>                    </a>
+                </li>
+				<li class="na-logo">
+                    
+						<a class="rating-logo" aria-label="Visit the rating board website" href="https://www.esrb.org"><img src="https://imgs.callofduty.com/content/dam/atvi/global/ratings/esrb/cod-hub-esrb-en.png" alt="Mature 17+: Blood and Gore, Intense Violence, Strong Language, Suggestive Themes, Use of Drugs, In-game Purchases / Users Interact" loading="lazy"/></a>
+					
+                </li>
+            </ul>
+		</div>
+
+		<div class="copyright">
+
+            
+            
+            <p>©/TM/<b>®</b> 2026 Activision Publishing, Inc.</p>
+
+
+			
+		</div>
+
+		<div class="cookie-settings">
+			<button id="ot-sdk-btn" aria-label="Configure cookie settings" class="ot-sdk-show-settings">Cookie Settings</button>
+		</div>
+
+		<div class="footer-locale-selector">
+			<div>
+    
+
+
+
+
+
+
+<div class="atvi-locale-selector  open-up " data-selectedLocale="en" role="navigation" aria-label="locale-selector.ariaLabel">
+    <h2 class="visually-hidden">Choose your region</h2>
+
+    <p class="cur-locale-selector-btn">
+        <button id="locale-selector-toggle" aria-haspopup="listbox" aria-controls="locale-selector-list" aria-expanded="false" class="flag-button flag-en" aria-label="Selected region - United States">
+            <span class="visually-hidden">Selected region -
+                United States</span>
+            <span class="flag-icon" aria-hidden="true">United States</span>
+            
+        </button>
+    </p>
+
+    <div class="locale-panel" id="locale-selector-list" role="listbox">
+        <div class="locale-panel-inner-container">
+            <div class="locale-panel-header">
+                <p class="selected-region-text">
+                    <span class="label">Selected region:</span>
+                    <span class="locale-string">United States</span>
+                </p>
+                <p class="close-btn">
+                    <button type="button" aria-label="Close Menu">
+                        <span class="visually-hidden">Close Menu</span>+
+                    </button>
+                </p>
+            </div>
+
+            
+
+            
+
+            <ul>
+                <li class="active flag-en" data-lang="en" role="option" aria-selected>
+                    <a href="/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="United States">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United States
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_gb" data-lang="en_gb" role="option">
+                    <a href="/uk/en/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="United Kingdom">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            United Kingdom
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_ca" data-lang="en_ca" role="option">
+                    <a href="/ca/en/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="English Canada">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            English Canada
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-en_au" data-lang="en_au" role="option">
+                    <a href="/au/en/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Australia">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Australia
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-fr" data-lang="fr" role="option">
+                    <a href="/fr/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Francais">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Francais
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-fr_ca" data-lang="fr_ca" role="option">
+                    <a href="/ca/fr/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Canada Français">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Canada Français
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-de" data-lang="de" role="option">
+                    <a href="/de/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Deutschland">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Deutschland
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-it" data-lang="it" role="option">
+                    <a href="/it/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Italia">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Italia
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-es" data-lang="es" role="option">
+                    <a href="/es/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="España">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            España
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-es_mx" data-lang="es_mx" role="option">
+                    <a href="/mx/es/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="México">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            México
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-pt_br" data-lang="pt_br" role="option">
+                    <a href="/br/pt/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Brasil">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Brasil
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ar" data-lang="ar" role="option">
+                    <a href="/ar/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="Arabic">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            Arabic
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ja" data-lang="ja" role="option">
+                    <a href="/ja/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="日本語">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            日本語
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-ko" data-lang="ko" role="option">
+                    <a href="/ko/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="한국">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            한국
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-zh_cn" data-lang="zh_cn" role="option">
+                    <a href="/cn/zh/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="简体中文">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            简体中文
+                        </div>
+                    </a>
+                </li>
+            
+                <li class=" flag-zh_tw" data-lang="zh_tw" role="option">
+                    <a href="/tw/zh/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement" aria-label="繁體中文">
+                        <div class="flag-icon" aria-hidden="true"></div>
+                        <div class="region">
+                            繁體中文
+                        </div>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+
+</div>
+		</div>
+
+	</div>
+
+</footer>
+</div>
+
+    
+</div>
+</div>
+
+    
+</div>
+
+</section></div>
+
+
+
+</div>
+
+    
+</div>
+</div>
+
+    
+
+        
+        
+
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+	
+	
+
+    
+    
+    
+
+    
+
+    
+    
+
+    
+    
+
+    
+    
+
+        
+
+
+
+
+		
+		
+
+        <script type="text/javascript">
+            if (typeof _satellite !== 'undefined') {
+       			 _satellite.pageBottom(); // Execute if _satellite exists
+      		}
+    	</script>
+
+    </body>
+
+
+</html>
