@@ -25,6 +25,7 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - GameSpot – settings menus + guides (promoted 29.11.2026: 5+ correct uses that matched official menus / other Tier 2: Warzone settings, color settings, aim assist, movement settings, tips & tricks, KG-7 build)
 
 ## Candidates (evaluate, do not use alone)
+- 11.12.2026: esports.gg Specialist guide (07.12.) + Mobalytics perks tier list Specialist section (Hardline -1 kill per Specialist reward; setups) - both agreed on the Hardline effect; official blog/patch notes for the ladder + reset on death. esports.gg = new candidate (1 use), Mobalytics 2 uses.
 - Stat/TTK databases (e.g. sym.gg, TrueGameData) – for damage/TTK numbers, check MW4 coverage first
 - (wzstats.gg promoted to Tier 2 on 06.12.2026, see above)
 - Fandom/CoD wiki pages for MW4 – weapon unlock levels, names (cross-check)

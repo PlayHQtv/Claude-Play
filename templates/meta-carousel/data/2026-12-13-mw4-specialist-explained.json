@@ -1,0 +1,324 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "MP",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "mw4 specialist",
+    "specialist mode mw4",
+    "mw4 specialist explained",
+    "best specialist perks mw4"
+  ],
+  "cover": {
+    "kicker": "SEASON 1 RELOADED · MULTIPLAYER",
+    "big": "SPECIALIST",
+    "small": "MW4 EXPLAINED",
+    "sub": "HOW IT WORKS · HARDLINE TRICK · 2 SETUPS",
+    "img": "s1r_011c.jpg",
+    "chips": [
+      "3 EXTRA PERKS",
+      "8 KILLS = ALL",
+      "HARDLINE: 7",
+      "RESETS ON DEATH"
+    ],
+    "swipe": "SWIPE FOR THE RULES ›"
+  },
+  "slides": [
+    {
+      "sec": "HOW IT WORKS",
+      "title": "PERKS, NOT STREAKS",
+      "gap": 16,
+      "blocks": [
+        {
+          "head": "YOUR KILLSTREAKS GO OFF",
+          "cols": 3,
+          "h": 190,
+          "nm": 26,
+          "sb": 18,
+          "bd": 24,
+          "gap": 14,
+          "tiles": [
+            {
+              "img": "cx_ksb_uav.jpg",
+              "badge": "OFF",
+              "red": 1,
+              "name": "UAV",
+              "sub": "No streaks on that loadout"
+            },
+            {
+              "img": "cx_ksb_attackhelicopter.jpg",
+              "badge": "OFF",
+              "red": 1,
+              "name": "ATTACK HELI",
+              "sub": "Replaces all 3 streak slots"
+            },
+            {
+              "img": "cx_ksb_gunship.jpg",
+              "badge": "OFF",
+              "red": 1,
+              "name": "GUNSHIP",
+              "sub": "Switch back any time"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "KEEP",
+              "Your 3 normal loadout Perks stay. Specialist adds 3 more on top."
+            ],
+            [
+              "2 · 4 · 6",
+              "Your 3 extra Perks unlock at 2, 4 and 6 eliminations, in the order you set."
+            ],
+            [
+              "8 KILLS",
+              "Specialist Bonus: you get every remaining eligible Perk."
+            ],
+            [
+              "DEATH",
+              "Bonus Perks reset when you die. Earn them again."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "SET IT UP",
+      "title": "TURN IT ON",
+      "gap": 16,
+      "blocks": [
+        {
+          "rules": [
+            [
+              "STEP 1",
+              "Open a Custom Loadout, go to the Perk selection screen and activate Specialist."
+            ],
+            [
+              "STEP 2",
+              "Pick your 3 extra Perks and the order they unlock."
+            ],
+            [
+              "STEP 3",
+              "Apply it to all Loadouts or only the ones you choose."
+            ],
+            [
+              "OFF",
+              "Deactivate it on the same screen and your Killstreaks are back."
+            ]
+          ]
+        },
+        {
+          "head": "OTHER GOOD PICKS",
+          "cols": 2,
+          "h": 175,
+          "nm": 28,
+          "sb": 19,
+          "gap": 14,
+          "tiles": [
+            {
+              "img": "cx_pkb_fasthands.jpg",
+              "name": "FAST HANDS",
+              "sub": "Small mags or long reloads. <em>LV 20</em>"
+            },
+            {
+              "img": "cx_pkb_scavenger.jpg",
+              "name": "SCAVENGER",
+              "sub": "Never run dry before the Bonus. <em>LV 28</em>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "THE TRICK",
+      "title": "RUN HARDLINE",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 400,
+          "nm": 32,
+          "sb": 20,
+          "tiles": [
+            {
+              "img": "cx_pkb_hardline.jpg",
+              "name": "HARDLINE",
+              "sub": "Perk 2 · <em>LV 4</em> · every Specialist reward costs 1 kill less"
+            }
+          ]
+        },
+        {
+          "settings": [
+            [
+              "NORMAL",
+              "2 · 4 · 6 · 8",
+              "Kills for Perk 1, 2, 3 + Bonus"
+            ],
+            [
+              "WITH HARDLINE",
+              "1 · 3 · 5 · 7",
+              "Bonus one kill earlier"
+            ]
+          ]
+        },
+        {
+          "rules": [
+            [
+              "WHY",
+              "You give up one Perk 2 slot but win it back after a single kill."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "SETUP 1 · SQUADS + NUKE RUNS",
+      "title": "STAY HIDDEN",
+      "gap": 16,
+      "blocks": [
+        {
+          "rules": [
+            [
+              "START",
+              "Quick Fix + Hardline + Battle Hardened in your normal slots."
+            ]
+          ]
+        },
+        {
+          "cols": 3,
+          "h": 230,
+          "nm": 26,
+          "sb": 18,
+          "bd": 26,
+          "gap": 14,
+          "tiles": [
+            {
+              "img": "cx_pkb_ninja.jpg",
+              "badge": "1",
+              "unit": "KILL",
+              "name": "NINJA",
+              "sub": "Much quieter footsteps"
+            },
+            {
+              "img": "cx_pkb_ghost.jpg",
+              "badge": "3",
+              "unit": "KILLS",
+              "name": "GHOST",
+              "sub": "Hidden from UAVs + radars"
+            },
+            {
+              "img": "cx_pkb_birdseye.jpg",
+              "badge": "5",
+              "unit": "KILLS",
+              "name": "BIRDSEYE",
+              "sub": "UAV pings show direction"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "WHY",
+              "Quick Fix and Battle Hardened keep you alive early. Hardline brings the Bonus at 7 kills."
+            ],
+            [
+              "BEST WITH",
+              "Teammates who keep UAVs up: Birdseye shows where enemies face."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "SETUP 2 · SOLO SLAYER",
+      "title": "NO RANDOM DEATHS",
+      "gap": 16,
+      "blocks": [
+        {
+          "rules": [
+            [
+              "START",
+              "Keep your usual 3 Perks. Bomb Squad, Blood Rush and Hardline are all Perk 2, here you get them on top."
+            ]
+          ]
+        },
+        {
+          "cols": 3,
+          "h": 230,
+          "nm": 26,
+          "sb": 18,
+          "bd": 26,
+          "gap": 14,
+          "tiles": [
+            {
+              "img": "cx_pkb_bombsquad.jpg",
+              "badge": "2",
+              "unit": "KILLS",
+              "name": "BOMB SQUAD",
+              "sub": "Less explosive damage"
+            },
+            {
+              "img": "cx_pkb_quickfix.jpg",
+              "badge": "4",
+              "unit": "KILLS",
+              "name": "QUICK FIX",
+              "sub": "Close range pick"
+            },
+            {
+              "img": "cx_pkb_bloodrush.jpg",
+              "badge": "4",
+              "unit": "KILLS",
+              "name": "BLOOD RUSH",
+              "sub": "Long range pick"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "2 KILLS",
+              "Bomb Squad first: no more random deaths to explosives."
+            ],
+            [
+              "4 KILLS",
+              "Quick Fix for close range, Blood Rush for long range. Pick one."
+            ],
+            [
+              "6 KILLS",
+              "Hardline last: the Specialist Bonus comes at 7 kills, not 8."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "white": "SPECIALIST OR",
+    "gold": "KILLSTREAKS?",
+    "sub": "WHAT DO YOU RUN IN MW4?",
+    "save_kicker": "YOUR MW4 SPECIALIST CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 META + TIPS",
+    "cutout": {
+      "img": "cx_skin_hunterkiller_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com 'Modern Warfare 4 and Warzone Season 1 Reloaded' blog (01.12.2026), section 'Specialist Mode Returns!': replaces Killstreaks with three additional Perks, first unlocks after 2 eliminations, second after 4, third after 6, 8 eliminations = Specialist Bonus with all remaining eligible Perks, activate within the Perk selection screen of Custom Loadouts, choose the 3 Perks and their order, apply to all Loadouts or specific ones, deactivate in the same screen to return to Killstreaks. MW4 Season 1 patch notes Dec 2 (NEW - SPECIALIST): 'Bonus Perks reset on death'. Official Specialist patch image = blog body image 011 (cropped left of the baked-in Warzone logo). Tier 2: mobalytics.gg MW4 perks tier list (Season 1 Reloaded section: Hardline reduces the kill requirement of every Specialist reward by one; retain 3 starting Perks; best Specialist loadout Quick Fix + Hardline + Battle Hardened, unlocks Ninja -> Ghost -> Birdseye, Ghost first vs UAVs, Birdseye with UAV support; Fast Hands for small mags / long reloads, Scavenger as 3rd unlock if you run out of ammo; earn back the Perk sacrificed for Hardline after one elimination) + esports.gg 'Best Specialist Killstreak loadout' (07.12.2026: Bomb Squad at 2, Quick Fix for close-range / Blood Rush for long-range at 4, Hardline at 6 -> Specialist Bonus at 7). Perk effects + unlock levels: our verified unlock guide (callofduty.com 'Ready for Launch' perk list 19.10.2026). Images: official MW4 perk + killstreak menu art (Call of Duty Wiki file mirror, cached cx_pkb_/cx_ksb_).",
+  "notes": "Autopilot 11.12.2026 for Sun 13.12. ~18:00 (FIXED SLOT PLAN: Sun 18:00 - Tue 18:00 = new verifiable topics). Remaining CSI terms are covered/dropped/reserved (m4 loadout: old M4 post 76 % search -> no update). Reloaded news post 03.12. had ONE 3-line Specialist news slide; this is the first dedicated explainer (same pattern as DMZ PvE explained 06.12. = 2,713 views). No overlap with best perks 27.11. (normal Pick 3 combos) - Specialist unlock orders are new. CTA operator Hunter Killer (masked, standing; not in the last posts: Reece, Simone, Jukwon, Ghost). | Verifier 11.12.: FAIL -> fixed (slide 6 empty area + START row, Bomb Squad wording, slide 3 heading/tile height, range labels, caption length). | Re-check PASS. Scheduled Sun 13.12. 18:07 Berlin (Metricool, 11.12.), QA 0/0, rules gate OK, byte check 7/7, playhq/tmp cleaned.",
+  "caption": "MW4 Specialist explained 🔥 Specialist mode is back in Modern Warfare 4 Season 1 Reloaded: it swaps your Killstreaks for 3 extra Perks that unlock at 2, 4 and 6 eliminations, and 8 kills give the Specialist Bonus with every remaining eligible Perk. Run Hardline and each reward comes one kill earlier, so the Bonus hits at 7. Bonus Perks reset on death. Specialist or Killstreaks? Comment below 👇 Save this for your next match!\n#mw4 #mw4specialist #specialistmode #mw4perks #mw4loadout",
+  "first_comment": "Specialist or Killstreaks: what do you run in MW4? 👇",
+  "tiktok_title": "MW4 Specialist explained: how it works + best setups"
+}

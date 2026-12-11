@@ -1,308 +1,308 @@
 {
- "game": "CALL OF DUTY · MW4",
- "badge": "LMG",
- "wallpaper": {
-  "img": "wp_bp_s1_city.jpg",
-  "bright": 0.6,
-  "sat": 0.9,
-  "top": 30,
-  "bottom": 55,
-  "edge": 0.03
- },
- "topic_keys": [
-  "type 73 apex mw4",
-  "type 73 assault apex",
-  "type 73 buff mw4"
- ],
- "overlap_ok": {
-  "2026-11-27-best-type-73-build-mw4": "that draft was never published (parked); this post replaces it in the new explained format after the Dec 2 Apex damage buff (CSI 'type 73 mw4' 164K)",
-  "2026-11-24-best-lmg-mw4": "LMG ranking had an older Type 73 build without the Apex"
- },
- "cover": {
-  "kicker": "APEX DAMAGE +32% · DEC 2 BUFF",
-  "big": "TYPE 73",
-  "small": "APEX BUILD",
-  "sub": "BUFFS EXPLAINED · 2 BUILDS + CODES",
-  "gun": "mw4/gsc_Type73_Assault.png",
-  "rows": [
-   [
-    "APEX MAX DAMAGE",
-    "25 → 33"
-   ],
-   [
-    "MULTIPLAYER RANK",
-    "#1 LMG"
-   ],
-   [
-    "2 BUILDS",
-    "EVERY PART MARKED"
-   ]
+  "game": "CALL OF DUTY · MW4",
+  "badge": "LMG",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "type 73 apex mw4",
+    "type 73 assault apex",
+    "type 73 buff mw4"
   ],
-  "swipe": "SWIPE FOR THE BUILDS ›"
- },
- "slides": [
-  {
-   "sec": "OFFICIAL PATCH NOTES · MULTIPLAYER",
-   "title": "WHAT CHANGED",
-   "gap": 14,
-   "blocks": [
-    {
-     "cols": 1,
-     "h": 320,
-     "fit": "ct gl",
-     "tiles": [
-      {
-       "img": "wr_type_73.png"
-      }
-     ],
-     "bare": true
-    },
-    {
-     "settings": [
-      [
-       "APEX MAX DAMAGE · DEC 2",
-       "25 → 33",
-       "Type 73 Assault Apex hits 32% harder"
-      ],
-      [
-       "APEX MID RANGE · NOV 19",
-       "43 → 58 M",
-       "Apex keeps its mid damage 35% further"
-      ],
-      [
-       "MAX DAMAGE · NOV 19",
-       "22 → 23",
-       "Base Type 73 buff"
-      ],
-      [
-       "MIN DAMAGE · NOV 19",
-       "19 → 20",
-       "Better at long range too"
-      ]
-     ]
-    }
-   ]
+  "overlap_ok": {
+    "2026-11-27-best-type-73-build-mw4": "that draft was never published (parked); this post replaces it in the new explained format after the Dec 2 Apex damage buff (CSI 'type 73 mw4' 164K)",
+    "2026-11-24-best-lmg-mw4": "LMG ranking had an older Type 73 build without the Apex"
   },
-  {
-   "sec": "THE APEX ATTACHMENT",
-   "title": "TYPE 73 ASSAULT",
-   "gap": 14,
-   "blocks": [
-    {
-     "cols": 1,
-     "h": 420,
-     "fit": "ct gl",
-     "tiles": [
-      {
-       "img": "wr_type73_assault.png"
-      }
-     ],
-     "bare": true
-    },
-    {
-     "settings": [
+  "cover": {
+    "kicker": "APEX DAMAGE +32% · DEC 2 BUFF",
+    "big": "TYPE 73",
+    "small": "APEX BUILD",
+    "sub": "BUFFS EXPLAINED · 2 BUILDS + CODES",
+    "gun": "mw4/gsc_Type73_Assault.png",
+    "rows": [
       [
-       "UNLOCK",
-       "LEVEL 64",
-       "Weapon level of the Type 73"
+        "APEX MAX DAMAGE",
+        "25 → 33"
       ],
       [
-       "AMMO",
-       "30 EXPLOSIVE",
-       "Iconic top-mounted magazine, 30 rounds"
+        "MULTIPLAYER RANK",
+        "#1 LMG"
       ],
       [
-       "WHY RUN IT",
-       "33 MAX DAMAGE",
-       "Dec 2 buff: 25 → 33. Both builds here use it"
+        "2 BUILDS",
+        "EVERY PART MARKED"
       ]
-     ]
-    }
-   ]
+    ],
+    "swipe": "SWIPE FOR THE BUILDS ›"
   },
-  {
-   "sec": "WHERE IT STANDS · DEC 2026",
-   "title": "#1 LMG IN MP",
-   "guns": [
+  "slides": [
     {
-     "img": "../../weapons/mw4/w_Type_73.png",
-     "name": "Type 73",
-     "chip": "#1 · A TIER",
-     "gold": true,
-     "desc": "Meta tier: the #1 multiplayer LMG (ranking of Dec 4)."
-    },
-    {
-     "img": "../../weapons/mw4/w_FiNN_LMG.png",
-     "name": "FiNN LMG",
-     "chip": "#2 · C TIER",
-     "desc": "Very Good tier, ranked #2 in multiplayer."
-    }
-   ],
-   "rules": [
-    [
-     "WARZONE",
-     "Not a Warzone pick: E tier there. In Warzone the FiNN leads the LMGs (C tier)."
-    ],
-    [
-     "APEX",
-     "Both builds in this post run the Type 73 Assault Apex."
-    ]
-   ]
-  }
- ],
- "cta": {
-  "white": "WHICH BUILD",
-  "gold": "DO YOU RUN?",
-  "sub": "VERSATILE OR CLOSE RANGE?",
-  "save_kicker": "YOUR TYPE 73 CHEAT SHEET",
-  "follow_sub": "FOR DAILY MW4 META",
-  "cutout": {
-   "img": "cut_cx_jukwon.png",
-   "right": 20,
-   "top": 1000,
-   "w": 360,
-   "fade": 70,
-   "bright": 1.15,
-   "rim": 1,
-   "hide_br": 1
-  }
- },
- "caption": "Best Type 73 build MW4 after the buff 🔥 The Type 73 Assault Apex got +32% max damage on Dec 2 (25 → 33) on top of the Nov 19 range buff. It is the top-ranked LMG in multiplayer right now, but not a Warzone pick. Here is what changed, how the Apex with 30 explosive rounds works and the 2 best Type 73 Apex builds with every attachment marked: versatile (L04-KSMFT-I99S1-1) and close range (L04-KSM3Z-RTE51-1). Which build do you run? Comment below 👇 Save this & send it to your squad!\n#mw4 #type73 #mw4loadout #mw4lmg #type73build",
- "first_comment": "Versatile or close range: which Type 73 build do you run? 👇",
- "tiktok_title": "Best Type 73 Apex build MW4 after the buff",
- "build_after": 3,
- "source": "Tier 1: callofduty.com MW4 Season 1 patch notes: Dec 2 (Reloaded) Type 73 Assault Apex max damage 25 → 33; Nov 19 Type 73 max damage 22 → 23, min 19 → 20, Type 73 Assault mid damage range 1 43.13 m → 58.42 m. Tier 2: codmunity.gg/weapon/mw4/type-73 (MP loadouts updated 04/12/2026: #1 Versatile Apex L04-KSMFT-I99S1-1 = Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Assault-L9 Wood Grip, Bruen Renegade Grip, Type 73 Assault, weapon level 64, Meta; Close Range Apex L04-KSM3Z-RTE51-1 = No Stock, Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Bruen Renegade Grip, Type 73 Assault, level 64, Contender; Apex description: iconic top-mounted magazine, 30 explosive rounds); warzoneloadout.games (Type 73 Assault unlock level 64). Images: official Type 73 render + Type 73 Assault gunsmith image, cut out on identical transparent canvases. | Tier 2 (09.12.2026): warzoneloadout.games/mw4/lmg (updated Dec 4 2026): Type 73 #1 MP LMG, A 'Meta' tier; FiNN LMG #2, C 'Very Good'. codmunity.gg FAQ best LMG (updated 2026-12-05): Warzone LMGs weak, FiNN C tier highest, APOC-338 and Type 73 E tier.",
- "notes": "Built 06.12.2026 in the new format (user: 'Der Typ 73 ist nicht im neuen Format'). Warzone build of the old draft dropped (Warzone data from 07.11. not re-verified). Old Metricool draft (parked 28.12.) stays a draft.",
- "anatomy": [
-  {
-   "cls": "BUILD #1 · VERSATILE",
-   "white": "TYPE",
-   "gold": "73",
-   "img": "mw4/gsc_Type73_Assault.png",
-   "code": "L04-KSMFT-I99S1-1",
-   "apex": "TYPE 73 ASSAULT",
-   "note": "VERSATILE",
-   "why": "Meta tier · weapon level 64 · the all-round pick",
-   "parts": [
-    [
-     "MUZZLE",
-     "GAUGE-12 MONO",
-     0.03,
-     0.427
-    ],
-    [
-     "UNDERBARREL",
-     "BRUEN RENEGADE GRIP",
-     0.382,
-     0.5
-    ],
-    [
-     "LASER",
-     "SCHLAGER VISIV-5",
-     0.54,
-     0.46
-    ],
-    [
-     "OPTIC",
-     "SZ SRE-7",
-     0.724,
-     0.35
-    ],
-    [
-     "REAR GRIP",
-     "ASSAULT-L9 WOOD GRIP",
-     0.785,
-     0.533
-    ]
-   ],
-   "gun_h": 420
-  },
-  {
-   "cls": "BUILD #2 · CLOSE RANGE",
-   "white": "TYPE",
-   "gold": "73",
-   "img": "mw4/gsc_Type73_Assault.png",
-   "code": "L04-KSM3Z-RTE51-1",
-   "apex": "TYPE 73 ASSAULT",
-   "note": "CLOSE RANGE",
-   "why": "Contender tier · weapon level 64 · no stock equipped",
-   "parts": [
-    [
-     "MUZZLE",
-     "GAUGE-12 MONO",
-     0.03,
-     0.427
-    ],
-    [
-     "UNDERBARREL",
-     "BRUEN RENEGADE GRIP",
-     0.382,
-     0.5
-    ],
-    [
-     "LASER",
-     "SCHLAGER VISIV-5",
-     0.54,
-     0.46
-    ],
-    [
-     "OPTIC",
-     "SZ SRE-7",
-     0.724,
-     0.35
-    ],
-    [
-     "STOCK",
-     "NO STOCK",
-     0.95,
-     0.47
-    ]
-   ],
-   "gun_h": 420
-  }
- ],
- "slides_after": [
-  {
-   "sec": "BUILD #1 VS BUILD #2",
-   "title": "TWO SLOTS DIFFER",
-   "gap": 14,
-   "blocks": [
-    {
-     "cols": 1,
-     "h": 330,
-     "fit": "ct gl",
-     "tiles": [
-      {
-       "img": "wr_type73_assault.png"
-      }
-     ],
-     "bare": true
-    },
-    {
-     "settings": [
-      [
-       "SAME IN BOTH",
-       "4 PARTS",
-       "Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Bruen Renegade Grip"
-      ],
-      [
-       "BUILD #1",
-       "WOOD GRIP",
-       "Assault-L9 Wood Grip on the rear grip · Meta tier"
-      ],
-      [
-       "BUILD #2",
-       "NO STOCK",
-       "No rear grip, stock slot set to No Stock · Contender tier"
-      ],
-      [
-       "BUILD TYPE",
-       "#1 / #2",
-       "#1 is listed as Versatile, #2 as Close Range"
+      "sec": "OFFICIAL PATCH NOTES · MULTIPLAYER",
+      "title": "WHAT CHANGED",
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 320,
+          "fit": "ct gl",
+          "tiles": [
+            {
+              "img": "wr_type_73.png"
+            }
+          ],
+          "bare": true
+        },
+        {
+          "settings": [
+            [
+              "APEX MAX DAMAGE · DEC 2",
+              "25 → 33",
+              "Type 73 Assault Apex hits 32% harder"
+            ],
+            [
+              "APEX MID RANGE · NOV 19",
+              "43 → 58 M",
+              "Apex keeps its mid damage 35% further"
+            ],
+            [
+              "MAX DAMAGE · NOV 19",
+              "22 → 23",
+              "Base Type 73 buff"
+            ],
+            [
+              "MIN DAMAGE · NOV 19",
+              "19 → 20",
+              "Better at long range too"
+            ]
+          ]
+        }
       ]
-     ]
+    },
+    {
+      "sec": "THE APEX ATTACHMENT",
+      "title": "TYPE 73 ASSAULT",
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 420,
+          "fit": "ct gl",
+          "tiles": [
+            {
+              "img": "wr_type73_assault.png"
+            }
+          ],
+          "bare": true
+        },
+        {
+          "settings": [
+            [
+              "UNLOCK",
+              "LEVEL 64",
+              "Weapon level of the Type 73"
+            ],
+            [
+              "AMMO",
+              "30 EXPLOSIVE",
+              "Iconic top-mounted magazine, 30 rounds"
+            ],
+            [
+              "WHY RUN IT",
+              "33 MAX DAMAGE",
+              "Dec 2 buff: 25 → 33. Both builds here use it"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "WHERE IT STANDS · DEC 2026",
+      "title": "#1 LMG IN MP",
+      "guns": [
+        {
+          "img": "../../weapons/mw4/w_Type_73.png",
+          "name": "Type 73",
+          "chip": "#1 · A TIER",
+          "gold": true,
+          "desc": "Meta tier: the #1 multiplayer LMG (ranking of Dec 4)."
+        },
+        {
+          "img": "../../weapons/mw4/w_FiNN_LMG.png",
+          "name": "FiNN LMG",
+          "chip": "#2 · C TIER",
+          "desc": "Very Good tier, ranked #2 in multiplayer."
+        }
+      ],
+      "rules": [
+        [
+          "WARZONE",
+          "Not a Warzone pick: E tier there. The FiNN leads the Warzone LMGs at C tier."
+        ],
+        [
+          "APEX",
+          "Both builds in this post run the Type 73 Assault Apex."
+        ]
+      ]
     }
-   ]
-  }
- ]
+  ],
+  "cta": {
+    "white": "WHICH BUILD",
+    "gold": "DO YOU RUN?",
+    "sub": "VERSATILE OR CLOSE RANGE?",
+    "save_kicker": "YOUR TYPE 73 CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 META",
+    "cutout": {
+      "img": "cut_cx_jukwon.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "caption": "Best Type 73 build MW4 after the buff 🔥 The Type 73 Assault Apex got +32% max damage on Dec 2 (25 → 33) on top of the Nov 19 range buff. It is the top-ranked LMG in multiplayer right now, but not a Warzone pick. Here is what changed, how the Apex with 30 explosive rounds works and the 2 best Type 73 Apex builds with every attachment marked: versatile (L04-KSMFT-I99S1-1) and close range (L04-KSM3Z-RTE51-1). Which build do you run? Comment below 👇 Save this & send it to your squad!\n#mw4 #type73 #mw4loadout #mw4lmg #type73build",
+  "first_comment": "Versatile or close range: which Type 73 build do you run? 👇",
+  "tiktok_title": "Best Type 73 Apex build MW4 after the buff",
+  "build_after": 3,
+  "source": "Tier 1: callofduty.com MW4 Season 1 patch notes: Dec 2 (Reloaded) Type 73 Assault Apex max damage 25 → 33; Nov 19 Type 73 max damage 22 → 23, min 19 → 20, Type 73 Assault mid damage range 1 43.13 m → 58.42 m. Tier 2: codmunity.gg/weapon/mw4/type-73 (MP loadouts updated 04/12/2026: #1 Versatile Apex L04-KSMFT-I99S1-1 = Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Assault-L9 Wood Grip, Bruen Renegade Grip, Type 73 Assault, weapon level 64, Meta; Close Range Apex L04-KSM3Z-RTE51-1 = No Stock, Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Bruen Renegade Grip, Type 73 Assault, level 64, Contender; Apex description: iconic top-mounted magazine, 30 explosive rounds); warzoneloadout.games (Type 73 Assault unlock level 64). Images: official Type 73 render + Type 73 Assault gunsmith image, cut out on identical transparent canvases. | Tier 2 (09.12.2026): warzoneloadout.games/mw4/lmg (updated Dec 4 2026): Type 73 #1 MP LMG, A 'Meta' tier; FiNN LMG #2, C 'Very Good'. codmunity.gg FAQ best LMG (updated 2026-12-05): Warzone LMGs weak, FiNN C tier highest, APOC-338 and Type 73 E tier.",
+  "notes": "Built 06.12.2026 in the new format (user: 'Der Typ 73 ist nicht im neuen Format'). Warzone build of the old draft dropped (Warzone data from 07.11. not re-verified). Old Metricool draft (parked 28.12.) stays a draft. | 11.12. autopilot design re-check: slide 4 WARZONE row ended on an orphan word ('tier).') -> reworded, slide 4 re-rendered (QA 0/0), Metricool media replaced, byte check identical.",
+  "anatomy": [
+    {
+      "cls": "BUILD #1 · VERSATILE",
+      "white": "TYPE",
+      "gold": "73",
+      "img": "mw4/gsc_Type73_Assault.png",
+      "code": "L04-KSMFT-I99S1-1",
+      "apex": "TYPE 73 ASSAULT",
+      "note": "VERSATILE",
+      "why": "Meta tier · weapon level 64 · the all-round pick",
+      "parts": [
+        [
+          "MUZZLE",
+          "GAUGE-12 MONO",
+          0.03,
+          0.427
+        ],
+        [
+          "UNDERBARREL",
+          "BRUEN RENEGADE GRIP",
+          0.382,
+          0.5
+        ],
+        [
+          "LASER",
+          "SCHLAGER VISIV-5",
+          0.54,
+          0.46
+        ],
+        [
+          "OPTIC",
+          "SZ SRE-7",
+          0.724,
+          0.35
+        ],
+        [
+          "REAR GRIP",
+          "ASSAULT-L9 WOOD GRIP",
+          0.785,
+          0.533
+        ]
+      ],
+      "gun_h": 420
+    },
+    {
+      "cls": "BUILD #2 · CLOSE RANGE",
+      "white": "TYPE",
+      "gold": "73",
+      "img": "mw4/gsc_Type73_Assault.png",
+      "code": "L04-KSM3Z-RTE51-1",
+      "apex": "TYPE 73 ASSAULT",
+      "note": "CLOSE RANGE",
+      "why": "Contender tier · weapon level 64 · no stock equipped",
+      "parts": [
+        [
+          "MUZZLE",
+          "GAUGE-12 MONO",
+          0.03,
+          0.427
+        ],
+        [
+          "UNDERBARREL",
+          "BRUEN RENEGADE GRIP",
+          0.382,
+          0.5
+        ],
+        [
+          "LASER",
+          "SCHLAGER VISIV-5",
+          0.54,
+          0.46
+        ],
+        [
+          "OPTIC",
+          "SZ SRE-7",
+          0.724,
+          0.35
+        ],
+        [
+          "STOCK",
+          "NO STOCK",
+          0.95,
+          0.47
+        ]
+      ],
+      "gun_h": 420
+    }
+  ],
+  "slides_after": [
+    {
+      "sec": "BUILD #1 VS BUILD #2",
+      "title": "TWO SLOTS DIFFER",
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 330,
+          "fit": "ct gl",
+          "tiles": [
+            {
+              "img": "wr_type73_assault.png"
+            }
+          ],
+          "bare": true
+        },
+        {
+          "settings": [
+            [
+              "SAME IN BOTH",
+              "4 PARTS",
+              "Gauge-12 Mono, Schlager Visiv-5, SZ SRE-7, Bruen Renegade Grip"
+            ],
+            [
+              "BUILD #1",
+              "WOOD GRIP",
+              "Assault-L9 Wood Grip on the rear grip · Meta tier"
+            ],
+            [
+              "BUILD #2",
+              "NO STOCK",
+              "No rear grip, stock slot set to No Stock · Contender tier"
+            ],
+            [
+              "BUILD TYPE",
+              "#1 / #2",
+              "#1 is listed as Versatile, #2 as Close Range"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
 }
