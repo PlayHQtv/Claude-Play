@@ -61,8 +61,8 @@
     {
      "img": "camo_harmonic.png",
      "name": "Harmonic Break",
-     "chip": "ALL 33 GUNS",
-     "desc": "Platinum on all 33 weapons, then a class challenge (ARs: 25 double kills)."
+     "chip": "33 WEAPONS",
+     "desc": "Platinum on 33 weapons, then a class challenge (ARs: 25 double kills)."
     },
     {
      "img": "camo_divergence.png",
@@ -125,8 +125,7 @@
   {
    "sec": "WARZONE MASTERY · 3 CAMOS",
    "title": "WARZONE",
-   "tag": "NEW · SEASON 1",
-   "tag_cls": "new",
+   "tag": "SINCE SEASON 1",
    "guns": [
     {
      "img": "camo_parallax.png",
@@ -187,11 +186,11 @@
    "rules": [
     [
      "THE GATE",
-     "Mastery only opens after Divergence: Harmonic Break on all 33 launch weapons."
+     "Mastery only opens after Divergence: Harmonic Break on 33 weapons."
     ],
     [
      "ONE GRIND",
-     "Multiplayer, DMZ and (since Season 1) Warzone share one camo grind. Finish a challenge in any mode."
+     "Multiplayer, DMZ and (since Season 1) Warzone share the grind up to Divergence. A challenge counts in every mode."
     ],
     [
      "DMZ = MORE KILLS",
