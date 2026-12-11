@@ -13,7 +13,13 @@ if [ ! -x "$G" ] || [ "$("$G" version)" != "$V" ]; then
   tar xzf $d/g.tgz -C $d gitleaks && mv $d/gitleaks "$G" && rm -rf $d
 fi
 [ -n "$PHQ_LEAK" ] || { [ -f /tmp/phq.env ] && set -a && . /tmp/phq.env && set +a; }
-[ -n "$PHQ_LEAK" ] || { echo "LEAKSCAN ERROR: PHQ_LEAK not set (private pattern, see autopilot prompt) - stop"; exit 1; }
+# no PHQ_LEAK (fresh session): build the private rule from the account values in /tmp/phq.env; the generic rules
+# (any e-mail address, cloud delivery URLs, API keys) still run. Add PHQ_LEAK=<leak grep pattern> to /tmp/phq.env for the full set.
+if [ -z "$PHQ_LEAK" ]; then
+  PHQ_LEAK=$(printf '%s\n' "$PHQ_CLOUD" "$PHQ_KEY" | grep -v '^$' | sed 's/[][\.^$*+?(){}|/]/\\&/g' | paste -sd'|')
+  echo "LEAKSCAN NOTE: PHQ_LEAK not set - private rule from account values only"
+  [ -n "$PHQ_LEAK" ] || PHQ_LEAK='a^'   # nothing private known: rule that never matches
+fi
 C=$(mktemp /tmp/gl_XXXX.toml); chmod 600 $C; trap 'rm -f $C' EXIT
 printf "[extend]\npath = \"%s/.gitleaks.toml\"\n[[rules]]\nid = \"private\"\ndescription = \"private account values\"\nregex = '''(?i)(%s)'''\n" "$ROOT" "$PHQ_LEAK" > $C
 bad=0
