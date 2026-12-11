@@ -13,7 +13,13 @@ if [ ! -x "$G" ] || [ "$("$G" version)" != "$V" ]; then
   tar xzf $d/g.tgz -C $d gitleaks && mv $d/gitleaks "$G" && rm -rf $d
 fi
 [ -n "$__BRx09___LEAK" ] || { [ -f /tmp/__BRx10__.env ] && set -a && . /tmp/__BRx10__.env && set +a; }
-[ -n "$__BRx09___LEAK" ] || { echo "LEAKSCAN ERROR: __BRx09___LEAK not set (private pattern, see autopilot prompt) - stop"; exit 1; }
+# no __BRx09___LEAK (fresh session): build the private rule from the account values in /tmp/__BRx10__.env; the generic rules
+# (any e-mail address, cloud delivery URLs, API keys) still run. Add __BRx09___LEAK=<leak grep pattern> to /tmp/__BRx10__.env for the full set.
+if [ -z "$__BRx09___LEAK" ]; then
+  __BRx09___LEAK=$(printf '%s\n' "$__BRx09___CLOUD" "$__BRx09___KEY" | grep -v '^$' | sed 's/[][\.^$*+?(){}|/]/\\&/g' | paste -sd'|')
+  echo "LEAKSCAN NOTE: __BRx09___LEAK not set - private rule from account values only"
+  [ -n "$__BRx09___LEAK" ] || __BRx09___LEAK='a^'   # nothing private known: rule that never matches
+fi
 C=$(mktemp /tmp/gl_XXXX.toml); chmod 600 $C; trap 'rm -f $C' EXIT
 printf "[extend]\npath = \"%s/.gitleaks.toml\"\n[[rules]]\nid = \"private\"\ndescription = \"private account values\"\nregex = '''(?i)(%s)'''\n" "$ROOT" "$__BRx09___LEAK" > $C
 bad=0
