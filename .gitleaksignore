@@ -1,0 +1,11 @@
+# gitleaks: reviewed false positives (third-party pages fetched for research, font licence author addresses, RSA-encrypted key)
+7ae275418a728c0488e56e56648bf94d021316af:fetch/files/upb_mastery.html:email-address:1
+7ae275418a728c0488e56e56648bf94d021316af:fetch/files/upb_mastery.html:email-address:156
+b00450f4d609e2679702aedccf4f156751825aa2:fetch/files/cm_axion.html:generic-api-key:79
+b00450f4d609e2679702aedccf4f156751825aa2:fetch/files/cm_csg-35.html:generic-api-key:88
+b00450f4d609e2679702aedccf4f156751825aa2:fetch/files/cm_ppsh-41.html:generic-api-key:101
+b00450f4d609e2679702aedccf4f156751825aa2:fetch/files/cm_m4.html:generic-api-key:72
+b00450f4d609e2679702aedccf4f156751825aa2:fetch/files/cm_vel-46.html:generic-api-key:77
+c4bb32fec2cd360afa09d1e7f8da62aed9c0464b:templates/meta-carousel/assets/fonts/OFL-PressStart2P.txt:email-address:1
+c985507344d749d28dd2f4be04de65cb3a1f4767:fx/jobs/fxtest-bounty.json:generic-api-key:4
+e2cf6953a46eb55697eabbd39015c8bea7107c42:templates/meta-carousel/assets/fonts/OFL-Rajdhani.txt:email-address:1

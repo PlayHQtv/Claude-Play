@@ -15,5 +15,7 @@ python3 uniform_check.py $D || { echo "NOT UNIFORM - stop"; exit 1; }
 python3 dupcheck.py $D | sed 's/^/dup: /' || echo "dup: WARNING - cover hero image was already used in an earlier post (pick another unless intended)"
 python3 $R.py $D $O >/dev/null 2>&1
 python3 qa.py $O > $O.qa 2>/dev/null && rc=0 || rc=$?; grep -E "^QA|ERROR|contrast|unknown words" $O.qa; [ $rc = 0 ] || { echo "QA ERROR - stop"; exit 1; }
+# OCR read-back (Tesseract, 11.12.2026): every build code and every text line must be readable on the rendered slides
+python3 ocr_check.py $D $O > $O.ocr && rc=0 || rc=$?; cat $O.ocr; [ $rc = 0 ] || { echo "OCR ERROR - stop"; exit 1; }
 i=0; for f in $(ls $O/*.jpg | sort); do i=$((i+1)); if [ -z "$S" ] || [[ " $S " == *" $i "* ]]; then cp $f $U/${T}_$(printf %02d $i).jpg; fi; done
 echo "to sign:"; ls $U | sed "s#^#playhq/tmp/#; s#\.jpg##"

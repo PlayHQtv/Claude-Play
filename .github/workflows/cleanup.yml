@@ -15,7 +15,7 @@ jobs:
     steps:
       - name: Temporary branches
         run: |
-          for b in $(gh api "repos/$R/branches?per_page=100" -q '.[].name' | grep -E '^(tmp-upload-|ccr-)' || true); do
+          for b in $(gh api "repos/$R/branches?per_page=100" -q '.[].name' | grep -E '^(tmp-upload-|tmp-cache-|tmp-slides-|ccr-)' || true); do
             gh api -X DELETE "repos/$R/git/refs/heads/$b" && echo "deleted branch"; done
       - name: Release assets (keep keys)
         run: |

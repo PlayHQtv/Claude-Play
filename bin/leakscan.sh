@@ -1,0 +1,30 @@
+#!/bin/bash
+# leakscan.sh [--history]  ->  gitleaks gate before every commit/push (exit 1 = leak, do NOT commit/push)
+#   default    scans the STAGED changes + the identity of every commit not yet on github/brand-assets
+#   --history  scans the complete git history of all branches
+# Rules: .gitleaks.toml (generic, no private values) + one private rule from $PHQ_LEAK (regex, lives only in /tmp/phq.env)
+set -e
+ROOT=$(cd "$(dirname "$0")/.." && pwd); cd "$ROOT"
+V=8.30.1; E=${PHQ_EXT:-/tmp/ext}; G=$E/bin/gitleaks; mkdir -p "$E/bin"
+if [ ! -x "$G" ] || [ "$("$G" version)" != "$V" ]; then
+  d=$(mktemp -d); u=https://github.com/gitleaks/gitleaks/releases/download/v$V
+  curl -sSfL -o $d/g.tgz $u/gitleaks_${V}_linux_x64.tar.gz && curl -sSfL -o $d/s.txt $u/gitleaks_${V}_checksums.txt
+  (cd $d && grep linux_x64.tar.gz s.txt | awk '{print $1"  g.tgz"}' | sha256sum -c --quiet) || { echo "LEAKSCAN ERROR: gitleaks checksum"; exit 1; }
+  tar xzf $d/g.tgz -C $d gitleaks && mv $d/gitleaks "$G" && rm -rf $d
+fi
+[ -n "$PHQ_LEAK" ] || { [ -f /tmp/phq.env ] && set -a && . /tmp/phq.env && set +a; }
+[ -n "$PHQ_LEAK" ] || { echo "LEAKSCAN ERROR: PHQ_LEAK not set (private pattern, see autopilot prompt) - stop"; exit 1; }
+C=$(mktemp /tmp/gl_XXXX.toml); chmod 600 $C; trap 'rm -f $C' EXIT
+printf "[extend]\npath = \"%s/.gitleaks.toml\"\n[[rules]]\nid = \"private\"\ndescription = \"private account values\"\nregex = '''(?i)(%s)'''\n" "$ROOT" "$PHQ_LEAK" > $C
+bad=0
+if [ "$1" = --history ]; then
+  "$G" git . -c $C --no-banner --redact -l warn --log-opts="--all" || bad=1
+  ids=$(git log --all --format='%ae%n%ce')
+else
+  "$G" git . -c $C --no-banner --redact -l warn --pre-commit --staged || bad=1
+  ids=$(git log github/brand-assets..HEAD --format='%ae%n%ce' 2>/dev/null; git config user.email)
+fi
+# commit identity: only the neutral identities may ever appear (gitleaks does not look at author/committer)
+n=$(echo "$ids" | grep -v '^$' | grep -cvE '^(noreply@anthropic\.com|41898282\+github-actions\[bot\]@users\.noreply\.github\.com)$' || true)
+[ "$n" = 0 ] || { echo "LEAKSCAN ERROR: $n commit identity entries are not neutral"; bad=1; }
+[ $bad = 0 ] && echo "LEAKSCAN OK" || { echo "LEAKSCAN ERROR - stop"; exit 1; }

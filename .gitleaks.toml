@@ -1,0 +1,18 @@
+# gitleaks config (generic, contains no private values). Private patterns come from $PHQ_LEAK at runtime (bin/leakscan.sh).
+title = "repo leak rules"
+[extend]
+useDefault = true
+
+[[rules]]
+id = "email-address"
+description = "Any e-mail address except the neutral commit identity"
+regex = '''[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}'''
+[rules.allowlist]
+regexes = ['''noreply@anthropic\.com''', '''@(example|users\.noreply\.github)\.com''', '''git@github\.com''', '''@[0-9.]+''']
+
+[[rules]]
+id = "cloud-delivery-url"
+description = "Image CDN URL with a real cloud name"
+regex = '''res\.cloudinary\.com/[a-z0-9_-]{3,}/'''
+[rules.allowlist]
+regexes = ['''res\.cloudinary\.com/(demo|<cloud>|\$\{?[A-Z_]+\}?)/''']
