@@ -1,0 +1,336 @@
+{
+ "game": "CALL OF DUTY · MW4",
+ "wallpaper": {
+  "img": "wp_bp_s1_city.jpg",
+  "bright": 0.6,
+  "sat": 0.9,
+  "top": 30,
+  "bottom": 55,
+  "edge": 0.03
+ },
+ "badge": "WARZONE",
+ "topic_keys": [
+  "meta warzone mw4",
+  "warzone meta right now",
+  "best warzone loadout reloaded"
+ ],
+ "overlap_ok": {
+  "2026-11-16-best-warzone-loadout": "pre-Reloaded meta (Osprey/ISO); this post = Dec 2 Reloaded meta, different builds (old info now wrong)",
+  "2026-11-17-best-warzone-loadout-part-2": "pre-Reloaded builds",
+  "2026-12-12-mw4-meta-anatomy": "multiplayer builds; this post = Warzone builds of Axion/KG-7 (different attachments + codes)",
+  "2026-12-06-best-axion-warzone-build": "older Axion Warzone builds (A04-26ETA / A04-5FNB3) before the Dec 2 buff; this is the current #1 long range build A04-2TKF8-253WD-11"
+ },
+ "cover": {
+  "kicker": "AFTER THE DEC 2 PATCH",
+  "big": "WARZONE META",
+  "small": "RIGHT NOW",
+  "sub": "4 MW4 LOADOUTS · EVERY PART MARKED",
+  "gun": "mw4/w_Axion.png",
+  "rows": [
+   [
+    "LONG RANGE",
+    "AXION"
+   ],
+   [
+    "CLOSE RANGE",
+    "PPSH-41 · CSG-35"
+   ],
+   [
+    "SNIPER",
+    "KG-7 VULCAN"
+   ]
+  ],
+  "swipe": "SWIPE FOR THE META ›"
+ },
+ "slides": [
+  {
+   "sec": "OFFICIAL WARZONE PATCH NOTES · DEC 2",
+   "title": "WHAT CHANGED",
+   "gap": 12,
+   "guns": [
+    {
+     "img": "../../weapons/mw4/w_Axion.png",
+     "name": "Axion",
+     "chip": "BUFFED",
+     "gold": true,
+     "desc": "Min damage 30 → 32, mid range 55 → 60 m, less kick."
+    },
+    {
+     "img": "wx_cronen_osprey.png",
+     "name": "Cronen Osprey",
+     "chip": "NERFED",
+     "desc": "Headshot 1.23 → 1.15, max damage 31 → 30, +8% recoil."
+    }
+   ],
+   "rules": [
+    [
+     "PPSH-41",
+     "Max damage range 10 → 11 m, aim speed 210 → 200 ms."
+    ],
+    [
+     "CSG-35",
+     "Max damage 26 → 27."
+    ],
+    [
+     "KG-7 VULCAN",
+     "Aim speed 610 → 590 ms."
+    ]
+   ]
+  },
+  {
+   "sec": "THE META LOADOUT",
+   "title": "3 ROLES",
+   "guns": [
+    {
+     "img": "../../weapons/mw4/w_Axion.png",
+     "name": "Axion",
+     "chip": "LONG RANGE",
+     "gold": true,
+     "desc": "#1 Warzone gun on CODMunity and WarzoneLoadout."
+    },
+    {
+     "img": "../../weapons/mw4/w_PPSh41.png",
+     "name": "PPSh-41",
+     "chip": "CLOSE RANGE",
+     "desc": "Absolute Meta, #1 close range on CODMunity."
+    },
+    {
+     "img": "../../weapons/mw4/w_CSG35.png",
+     "name": "CSG-35",
+     "chip": "CLOSE RANGE",
+     "desc": "Absolute Meta, 1,200 RPM, the other SMG pick."
+    },
+    {
+     "img": "../../weapons/mw4/w_KG7_Vulcan.png",
+     "name": "KG-7 Vulcan",
+     "chip": "SNIPER",
+     "desc": "Absolute Meta, #1 sniper on both trackers."
+    }
+   ]
+  }
+ ],
+ "anatomy": [
+  {
+   "cls": "LONG RANGE · #1",
+   "white": "AXION",
+   "gold": "",
+   "img": "mw4/w_Axion.png",
+   "code": "A04-2TKF8-253WD-11",
+   "apex": "—",
+   "note": "LONG RANGE",
+   "why": "Absolute Meta · ~19% pick rate on CODMunity",
+   "parts": [
+    [
+     "MUZZLE",
+     "FSS IS300",
+     0.02,
+     0.3
+    ],
+    [
+     "BARREL",
+     "SA DMN-L 30\"",
+     0.2,
+     0.3
+    ],
+    [
+     "OPTIC",
+     "LOCUS PX3 CANTED",
+     0.55,
+     0.12
+    ],
+    [
+     "UNDERBARREL",
+     "FSS FIRELINE GRIP",
+     0.339,
+     0.427
+    ],
+    [
+     "MAGAZINE",
+     "100 ROUND DRUM",
+     0.551,
+     0.86
+    ]
+   ]
+  },
+  {
+   "cls": "CLOSE RANGE · ABSOLUTE META",
+   "white": "PPSH-41",
+   "gold": "",
+   "img": "mw4/w_PPSh41.png",
+   "code": "S05-3LZ4W-1YY11",
+   "apex": "—",
+   "note": "CLOSE RANGE",
+   "why": "Buffed Dec 2 · 17.7% pick rate on CODMunity",
+   "parts": [
+    [
+     "MUZZLE",
+     "FTAC SILENT RECON",
+     0.02,
+     0.2
+    ],
+    [
+     "BARREL",
+     "HANBIT RDR-TIGER 50",
+     0.22,
+     0.27
+    ],
+    [
+     "LASER",
+     "SCHLAGER VISIV-5",
+     0.36,
+     0.33
+    ],
+    [
+     "MAGAZINE",
+     "53 ROUND MAG",
+     0.45,
+     0.72
+    ],
+    [
+     "STOCK",
+     "MT-L5 JINHWA",
+     0.9,
+     0.72
+    ]
+   ],
+   "gun_h": 330
+  },
+  {
+   "cls": "CLOSE RANGE · ABSOLUTE META",
+   "white": "CSG-35",
+   "gold": "",
+   "img": "mw4/w_CSG35.png",
+   "code": "S01-3MBW3-4W911",
+   "apex": "—",
+   "note": "CLOSE RANGE",
+   "why": "1,200 RPM · 11.7% pick rate on CODMunity",
+   "parts": [
+    [
+     "MUZZLE",
+     "NIL-RISE 90 COMP",
+     0.03,
+     0.34
+    ],
+    [
+     "LASER",
+     "SZ GEN.6 PEQ",
+     0.2,
+     0.42
+    ],
+    [
+     "REAR GRIP",
+     "MATUZEK FIRE-PRO",
+     0.47,
+     0.62
+    ],
+    [
+     "MAGAZINE",
+     "40 ROUND MAG",
+     0.58,
+     0.93
+    ],
+    [
+     "STOCK",
+     "XRK SLIGHT STOCK",
+     0.95,
+     0.6
+    ]
+   ]
+  },
+  {
+   "cls": "SNIPER · ABSOLUTE META",
+   "white": "KG-7",
+   "gold": "VULCAN",
+   "img": "mw4/w_KG7_Vulcan.png",
+   "code": "R04-3K9Y5-JTFYN-8S51",
+   "apex": "—",
+   "note": "#1 SNIPER",
+   "why": "Faster aim since Dec 2 · weapon level 71",
+   "parts": [
+    [
+     "MUZZLE",
+     "GAUGE-12 MONO",
+     0.03,
+     0.32
+    ],
+    [
+     "BARREL",
+     "HAEBANG RMT762 29\"",
+     0.3,
+     0.4
+    ],
+    [
+     "BOLT",
+     "KT76 LIGHT BOLT",
+     0.6,
+     0.5
+    ],
+    [
+     "AMMO",
+     "7.62X54MMR HIGH VELOCITY",
+     0.68,
+     0.88
+    ],
+    [
+     "STOCK",
+     "TT G76-RP STOCK",
+     0.93,
+     0.75
+    ]
+   ]
+  }
+ ],
+ "slides_after": [
+  {
+   "sec": "CLOSE RANGE",
+   "title": "PPSH OR CSG-35?",
+   "guns": [
+    {
+     "img": "../../weapons/mw4/w_PPSh41.png",
+     "name": "PPSh-41",
+     "chip": "#2 ON CODMUNITY",
+     "gold": true,
+     "desc": "53 rounds, buffed range. Ranked #2 in Warzone on CODMunity."
+    },
+    {
+     "img": "../../weapons/mw4/w_CSG35.png",
+     "name": "CSG-35",
+     "chip": "#3 ON CODMUNITY",
+     "desc": "Fastest fire rate (1,200 RPM). Ranked #3 on CODMunity."
+    }
+   ],
+   "rules": [
+    [
+     "BOTH",
+     "Absolute Meta on CODMunity and both buffed on Dec 2."
+    ],
+    [
+     "PAIR WITH",
+     "The Axion for long range or the KG-7 Vulcan for sniping."
+    ]
+   ]
+  }
+ ],
+ "cta": {
+  "white": "WHICH META",
+  "gold": "DO YOU RUN?",
+  "sub": "PPSH-41 OR CSG-35 WITH YOUR AXION?",
+  "save_kicker": "YOUR WARZONE META CHEAT SHEET",
+  "follow_sub": "FOR DAILY WARZONE + MW4 META",
+  "cutout": {
+   "img": "cx_skin_velikan_default.png",
+   "right": 20,
+   "top": 1000,
+   "w": 360,
+   "fade": 70,
+   "bright": 1.15,
+   "rim": 1,
+   "hide_br": 1
+  }
+ },
+ "caption": "Warzone meta right now after Season 1 Reloaded 🔥 The Dec 2 Warzone patch buffed the Axion and nerfed the Cronen Osprey, so the meta loadout is now Axion for long range (A04-2TKF8-253WD-11), PPSh-41 (S05-3LZ4W-1YY11) or CSG-35 (S01-3MBW3-4W911) for close range and the KG-7 Vulcan as the sniper (R04-3K9Y5-JTFYN-8S51). Every attachment is marked. PPSh or CSG with your Axion? Comment below 👇 Save this & send it to your squad!\n#warzone #warzonemeta #warzoneloadout #mw4 #axion",
+ "first_comment": "PPSh-41 or CSG-35 with your Axion? 👇",
+ "tiktok_title": "Warzone meta right now after Reloaded",
+ "source": "Tier 1: callofduty.com Warzone Season 1 Reloaded patch notes (Dec 2 2026): Axion min dmg 30→32, mid range 54.99→59.99 m, gun kick -8%, view kick -10%, velocity 880→900; Cronen Osprey max 31→30, mid 28→26, min 26→24, headshot 1.23→1.15, recoil +8%, velocity 900→870; PPSh-41 max dmg range 10.01→11 m, mid range 19.99→20.98 m, gun kick -8%, view kick -5%, ADS 210→200 ms; CSG-35 max 26→27, range 11→11.48 m, gun kick -5%; KG-7 Vulcan ADS 610→590 ms; all MW4 weapons ~30% less full-auto sway, ~20% less flinch. Tier 2 (fetched 10.12.2026): codmunity.gg weapon pages: Axion WZ #1 Absolute Meta 21.8% (05.12.) Long Range A04-2TKF8-253WD-11 = Locus PX3 Canted, FSS IS300, SA DMN-L 30\", FSS Fireline Grip, 100 Round Drum; PPSh-41 WZ #2 Absolute Meta 17.7% (03.12.) Close Range S05-3LZ4W-1YY11 = FTAC Silent Recon, Hanbit RDR-Tiger 50, 53 Round Mag, MT-L5 Jinhwa, Schlager Visiv-5; CSG-35 WZ #3 Absolute Meta 11.7% (04.12.) S01-3MBW3-4W911 = NIL-RISE 90 Comp, 40 Round Mag, Matuzek Fire-Pro, XRK Slight Stock, SZ Gen.6 PEQ; CSG-35 1200 RPM (codmunity description); KG-7 Vulcan WZ Absolute Meta (02.12.) R04-3K9Y5-JTFYN-8S51 = Gauge-12 Mono, Haebang RMT762 29\", TT G76-RP Stock, 7.62x54mmR High Velocity, KT76 Light Bolt, weapon level 71. warzoneloadout.games/warzone (updated 05.12.): Axion #1 long range, PPSh-41 #1 close range, CSG-35 #2, KG-7 Vulcan #1 sniper, same builds. Cross-check tourneytimenetwork (07.12.), metaradar (08.12.).",
+ "notes": "Built 10.12.2026. PPSh-41 Warzone build lives here (no separate PPSh post: MP PPSh unchanged since Nov 19, old PPSh post 14K views)."
+}

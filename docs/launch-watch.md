@@ -86,3 +86,5 @@
 - 2026-12-09 23:17 Type 73 post (Fri 17:56) expanded to 8 slides: cover rows, #1 LMG in MP slide (warzoneloadout Dec 4 + codmunity Dec 5: Warzone E tier), build slides in anatomy design, 'two slots differ' comparison; caption adds rank + not-a-Warzone-pick. QA 0/0, verifier PASS, caption OK, byte check identical, tmp cleaned. Note: qa --caption counts '#1' as a hashtag - avoid '#1' in captions.
 - 2026-12-09 23:31 CTA v2 (comment button under SAVE THIS, no chips) rolled out to Reece, Maps, Deathstalker, Type 73. QA 0 errors, verifier PASS.
 - 2026-12-09 23:36 Deathstalker CTA: standing DMZ operator Simone instead of crouching operator. QA 0/0, verifier PASS.
+
+- 2026-12-11: Warzone meta after Reloaded (Axion/PPSh-41/CSG-35/KG-7 WZ builds) scheduled Sat 12.12. 10:04, all mastery camos MW4 Sat 18:03 (user: "vorziehen"). QA 0/0, rules gate OK, verifier fixes applied (PPSh #1 close only on CODMunity, Axion pick ~19%, VEL 46 #2 on WarzoneLoadout), byte check 17/17 identical, Cloudinary tmp cleared. Camos cover = Empyros swatch (was an inner tile of the 12.11. post, not its cover; dupcheck warning). Meta anatomy reserved for Sun 10:00 pending approval.
