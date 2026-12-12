@@ -1,0 +1,345 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "MP",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "mw4 ranked",
+    "mw4 ranked preseason",
+    "cdl moshpit",
+    "mw4 cdl rules"
+  ],
+  "cover": {
+    "kicker": "RANKED PRESEASON IS LIVE",
+    "big": "MW4 RANKED",
+    "small": "EXPLAINED",
+    "sub": "RULES · CDL MAPS · SEASON 2",
+    "lineup": [
+      {
+        "img": "cx_skin_cdlmale_cdlhome.png"
+      },
+      {
+        "img": "cx_skin_cdlmale_cdlaway.png"
+      }
+    ],
+    "h": 470,
+    "lineup_top": 660,
+    "overlap": 10,
+    "chips": [
+      "4V4",
+      "CDL CLASSES",
+      "FRIENDLY FIRE",
+      "SEASON 2"
+    ],
+    "swipe": "SWIPE FOR THE RULES ›",
+    "chips_top": 1150
+  },
+  "slides": [
+    {
+      "sec": "RANKED PRESEASON · CDL MOSHPIT",
+      "title": "RANKED PRESEASON",
+      "title_size": 92,
+      "gap": 16,
+      "blocks": [
+        {
+          "rules": [
+            [
+              "4V4",
+              "Teams of 4, not the usual 6v6."
+            ],
+            [
+              "3 MODES",
+              "Hardpoint, S&D and Hijack."
+            ],
+            [
+              "MAPS",
+              "Only a limited map pool, not every map."
+            ],
+            [
+              "FRIENDLY FIRE",
+              "On: your bullets can hurt your own team."
+            ]
+          ]
+        },
+        {
+          "head": "THE 3 MODES",
+          "cols": 3,
+          "h": 190,
+          "nm": 24,
+          "sb": 18,
+          "gap": 14,
+          "tiles": [
+            {
+              "img": "gfx_mumbai.jpg",
+              "name": "HARDPOINT",
+              "sub": "Capture the rotating zone and hold it"
+            },
+            {
+              "img": "gfx_canyon.jpg",
+              "name": "S&D",
+              "sub": "No respawns: plant or defuse the bomb"
+            },
+            {
+              "img": "gfx_shoothouse.jpg",
+              "name": "HIJACK",
+              "sub": "Carry, throw or pass the Data Spike"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "DEC 7 UPDATE · RANKED PRESEASON",
+      "title": "NO CUSTOM CLASSES",
+      "title_size": 92,
+      "gap": 16,
+      "blocks": [
+        {
+          "settings": [
+            [
+              "CUSTOM LOADOUTS",
+              "OFF",
+              "Ranked Create-a-Class is not ready yet"
+            ],
+            [
+              "RESPAWN MODES",
+              "6 CLASSES",
+              "For Hardpoint and Hijack"
+            ],
+            [
+              "SEARCH & DESTROY",
+              "10 CLASSES",
+              "The one-life mode gets more picks"
+            ],
+            [
+              "RULES",
+              "CDL",
+              "Classes in line with the current CDL rules"
+            ]
+          ]
+        },
+        {
+          "head": "CDL OPERATORS ONLY",
+          "h": 400,
+          "overlap": 10,
+          "lineup": [
+            {
+              "img": "cx_skin_cdlfemale_cdlhome.png"
+            },
+            {
+              "img": "cx_skin_cdlfemale_cdlaway.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "CDL COMPETITIVE SETTINGS V1.0",
+      "title": "THE CDL MAPS",
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 2,
+          "h": 132,
+          "nm": 28,
+          "sb": 19,
+          "gap": 12,
+          "tiles": [
+            {
+              "img": "mp_lotus.jpg",
+              "name": "LOTUS",
+              "sub": "Hardpoint · S&D · Hijack"
+            },
+            {
+              "img": "mp_munition.jpg",
+              "name": "MUNITION",
+              "sub": "Hardpoint · S&D · Hijack"
+            },
+            {
+              "img": "mp_lithium.jpg",
+              "name": "LITHIUM",
+              "sub": "Hardpoint · Hijack"
+            },
+            {
+              "img": "mp_reactoru92.jpg",
+              "name": "REACTOR U92",
+              "sub": "Hardpoint · S&D"
+            },
+            {
+              "img": "mp_rooftops.jpg",
+              "name": "ROOFTOPS",
+              "sub": "Hardpoint · S&D"
+            },
+            {
+              "img": "mp_sentry.jpg",
+              "name": "SENTRY",
+              "sub": "Hardpoint only"
+            },
+            {
+              "img": "mp_coal.jpg",
+              "name": "COAL",
+              "sub": "S&D only"
+            },
+            {
+              "img": "mp_silkworm.jpg",
+              "name": "SILKWORM",
+              "sub": "S&D only"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "CDL COMPETITIVE SETTINGS V1.0",
+      "title": "WHAT PROS CAN'T USE",
+      "title_size": 88,
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 3,
+          "h": 140,
+          "nm": 22,
+          "sb": 17,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "tiles": [
+            {
+              "img": "wx_cdl3_finn.png",
+              "badge": "OFF",
+              "red": 1,
+              "name": "ALL LMGS",
+              "sub": "Whole class restricted"
+            },
+            {
+              "img": "wx_cdl3_mosin.png",
+              "badge": "OFF",
+              "red": 1,
+              "name": "ALL MARKSMAN",
+              "sub": "Whole class restricted"
+            },
+            {
+              "img": "wx_cdl3_rezi.png",
+              "badge": "OFF",
+              "red": 1,
+              "name": "ALL SHOTGUNS",
+              "sub": "Whole class restricted"
+            }
+          ]
+        },
+        {
+          "cols": 2,
+          "h": 140,
+          "nm": 22,
+          "sb": 17,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "tiles": [
+            {
+              "img": "wx_cdl2_astaroth.png",
+              "badge": "OFF",
+              "red": 1,
+              "name": "ASTAROTH .57",
+              "sub": "Named sniper ban"
+            },
+            {
+              "img": "wx_cdl2_signal.png",
+              "badge": "OFF",
+              "red": 1,
+              "name": "SIGNAL 50",
+              "sub": "Named sniper ban"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "ALSO OFF",
+              "All launchers, all Apex attachments and all lasers."
+            ],
+            [
+              "HARDPOINT",
+              "First to 250, 5 minutes, every zone lasts 1 minute."
+            ],
+            [
+              "S&D",
+              "First to 6 rounds, 90 second rounds, 45 second bomb."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "WHEN DOES MW4 RANKED COME OUT?",
+      "title": "FULL RANKED PLAY",
+      "title_size": 92,
+      "gap": 16,
+      "blocks": [
+        {
+          "settings": [
+            [
+              "RELEASE",
+              "SEASON 2",
+              "Infinity Ward: full feature set in the coming weeks"
+            ],
+            [
+              "MODES",
+              "MP + WARZONE",
+              "Ranked for both, said Infinity Ward on Nov 11"
+            ],
+            [
+              "NOT ANNOUNCED",
+              "DATE · SR",
+              "Exact date, SR, ranks and rewards are not out yet"
+            ]
+          ]
+        },
+        {
+          "rules": [
+            [
+              "PRACTICE NOW",
+              "4v4 Preseason with CDL classes."
+            ],
+            [
+              "LEARN THE MAPS",
+              "Lotus and Munition are the only maps in all 3 CDL modes."
+            ],
+            [
+              "CDL RULES",
+              "Version 1.0, the league says maps and modes may change later."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "white": "RANKED OR",
+    "gold": "PUBS?",
+    "sub": "WHAT DO YOU PLAY IN MW4?",
+    "save_kicker": "YOUR MW4 RANKED CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 META + TIPS",
+    "cutout": {
+      "img": "cx_skin_ghost_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com MW4 Season 1 patch notes, Dec 2 2026 (Coming Soon: Ranked Preseason (CDL Moshpit) - 4v4, Hardpoint, Search and Destroy, Hijack, limited map pool, friendly fire enabled) + Dec 7 2026 'Ranked Preseason Playlist' (updates ahead of Ranked Play's launch in Season 2; custom Create-a-Class not ready, Custom Loadouts disabled, curated Default Classes - 6 for respawn modes, 10 for Search and Destroy - in-line with the current CDL ruleset; players spawn with CDL Operators; remains 4v4 on selected maps; Ranked Play's launch with the full feature set in the coming weeks). callofduty.com 'Ready for Launch: Multiplayer Maps and Modes' (21.10.2026) mode descriptions (Hardpoint: capture the rotating Hardpoint and hold it; S&D: no respawns, plant or defuse the bomb; Hijack: carry, throw and pass a single Data Spike). Call of Duty League Competitive Settings V1.0 (callofdutyleague.com, 11.11.2026; page not machine-readable, contents via Tier 2): map pool Hardpoint Lotus/Lithium/Munition/Reactor U92/Rooftops/Sentry, S&D Coal/Lotus/Munition/Reactor U92/Rooftops/Silkworm, Hijack Lotus/Lithium/Munition; restricted all LMGs, marksman rifles, shotguns, launchers, Astaroth .57, Signal 50, all Apex attachments, all lasers; Hardpoint 5 min / 250 / zone lifetime 1 min; S&D 1:30 rounds / 6 rounds / 45 s bomb; 'maps and modes may change at a later date'. Tier 2 (independent): earlyrotate.com CDL 2027 maps & settings (12.11.), neuralboost.gg CDL rules + Hardpoint + S&D pages (19.11./25.11./04.12.), gaming.net CDL guide (10.12.), liquipedia CDL 2027 map pool, hardcoresnd (SnD pool + class bans). Season 2 for MP + Warzone: Infinity Ward weekly update 11.11. as quoted by Insider Gaming + mw4.gg (11.12.) + timesaver.gg. Hijack CDL score limit left out on purpose (earlyrotate 300 vs neuralboost 150 = conflict). Images: official MW4 map loading screens / screenshots (Call of Duty Wiki file mirror + callofduty.com, cached mp_/gfx_), official CDL Home/Away operator skin renders (Call of Duty Wiki Operator Skin images), official weapon renders weapons/mw4.",
+  "notes": "Autopilot 12.12.2026 for Sat 12.12. ~18:00 (slot freed by the user's Type 73 removal). No CSI term left that passes the rules (settings/class/fov/camo covered, m4 blocked by the update rule, Hyeon Burst sources conflict on the current builds -> dropped). 'mw4 ranked' was marked 'NO until official' on 06.12.; it is official since the Dec 2 + Dec 7 patch notes. Explainer pattern (DMZ PvE, Specialist). No dedicated ranked/CDL post before. Season 2 slide has no official image (no Ranked art published) -> rows only on the wallpaper, logged. CTA operator Ghost (standing default skin; not used in the last posts: Kal, Velikan, Dunn, Hunter Killer, Simone). | QA first run: map slide under TikTok UI + 'ruleset' -> fixed. Verifier 12.12.: facts PASS, FAIL on images (mode tiles near-duplicate shots of slide 4 maps -> gfx_mumbai/canyon/shoothouse; slide 5 guns clipped -> per-aspect transparent canvases wx_cdl3_/wx_cdl2_; nits fixed) -> re-check PASS. Scheduled Sat 12.12. 18:04 Berlin (Metricool), QA 0/0, OCR OK, rules gate OK, byte check 7/7, playhq/tmp cleaned.",
+  "caption": "MW4 ranked 🏆 When does Modern Warfare 4 Ranked Play come out? Infinity Ward says Season 2. Until then the Ranked Preseason (CDL Moshpit) is live: 4v4 Hardpoint, Search and Destroy and Hijack with friendly fire on, and since the Dec 7 update only curated Default Classes in line with the CDL rules. Plus all 8 CDL maps and what pros can't use. Ranked or pubs? Comment below 👇 Save this & send it to your squad!\n#mw4 #mw4ranked #mw4rankedplay #cdlmoshpit #mw4competitive",
+  "first_comment": "Ranked or pubs: what do you play in MW4? 👇",
+  "tiktok_title": "MW4 ranked: release date + preseason rules"
+}
