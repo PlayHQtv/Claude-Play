@@ -57,6 +57,11 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 09.12.2026: callofduty.com DMZ Deep Dive Hajin "Locations of Interest" boards (blog body images MW4-DMZ-TOUR-OF-HAJIN-049..051) – official SAM Site / Exfil / UAV Tower / Compound screenshots for topic-matched DMZ slides (crop inside the frame, no labels).
 - 06.12.2026: mw4.gg operator/skin database – only community votes for "meta" (not usable for meta claims); news summaries stay cross-check only.
 
+- 12.12.2026: callofdutyleague.com/en-us/competitive-settings – Tier 1 for CDL maps/modes/restricted items, but the page is not machine-readable (cookie wall) -> read it via Tier 2 recaps.
+- 12.12.2026: neuralboost.gg CDL rules / Hardpoint / S&D / Hijack pages – detailed V1.0 settings tables with dates; earlyrotate.com CDL 2027 maps – same map pool; CONFLICT: CDL Hijack score limit (earlyrotate 300 vs neuralboost 150) -> left out (1 use each).
+- 12.12.2026: codloadout.gitlab.io – Season 1 weapon unlock tiers (Osprey T16, CSG-35 T36, JAK 12/Talonhawk Event Pass) matched official (1 use).
+- 12.12.2026: dmzmap.com Resupply Run X01 guide – reward details beyond the official list (Gilded Guardian value, recipe savings) – single source, not used on slides.
+
 ## Never
 - Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, boosting/blueprint shops with guides (e.g. unplayed.gg – sells weapon-leveling boosts; added 06.12.2026), AI-generated "news" sites, sources with watermarks we would show.
 

@@ -1,0 +1,431 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "MP",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "how to unlock weapons mw4",
+    "mw4 weapon unlock levels",
+    "all mw4 weapons",
+    "mw4 guns list"
+  ],
+  "cover": {
+    "kicker": "EVERY GUN IN ONE POST",
+    "big": "MW4 WEAPONS",
+    "small": "HOW TO UNLOCK",
+    "sub": "ALL 37 WEAPONS · LEVEL OR PASS TIER",
+    "gun": "../_build/s1/wx_cronen_maelstrom.png",
+    "rows": [
+      [
+        "33 LAUNCH WEAPONS",
+        "PLAYER LEVEL 4 TO 55"
+      ],
+      [
+        "4 SEASON 1 WEAPONS",
+        "BATTLE PASS + EVENT PASS"
+      ],
+      [
+        "SAVE IT",
+        "YOUR UNLOCK CHEAT SHEET"
+      ]
+    ],
+    "swipe": "SWIPE FOR EVERY UNLOCK ›"
+  },
+  "slides": [
+    {
+      "sec": "ASSAULT RIFLES · 9 GUNS",
+      "title": "ASSAULT RIFLES",
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 3,
+          "h": 150,
+          "nm": 22,
+          "sb": 16,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "tiles": [
+            {
+              "img": "wu3_han86.png",
+              "badge": "4",
+              "unit": "LV",
+              "name": "HAN 86"
+            },
+            {
+              "img": "wu3_m4.png",
+              "badge": "14",
+              "unit": "LV",
+              "name": "M4"
+            },
+            {
+              "img": "wu3_hyeon.png",
+              "badge": "21",
+              "unit": "LV",
+              "name": "HYEON BURST"
+            },
+            {
+              "img": "wu3_patriot.png",
+              "badge": "27",
+              "unit": "LV",
+              "name": "PATRIOT XMR"
+            },
+            {
+              "img": "wu3_kastov.png",
+              "badge": "34",
+              "unit": "LV",
+              "name": "KASTOV 762"
+            },
+            {
+              "img": "wu3_oden.png",
+              "badge": "39",
+              "unit": "LV",
+              "name": "ODEN"
+            },
+            {
+              "img": "wu3_axion.png",
+              "badge": "52",
+              "unit": "LV",
+              "name": "AXION"
+            },
+            {
+              "img": "wu3_squall.png",
+              "badge": "55",
+              "unit": "LV",
+              "name": "CRONEN SQUALL"
+            },
+            {
+              "img": "wu3_osprey.png",
+              "badge": "T16",
+              "unit": "BP",
+              "name": "CRONEN OSPREY"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "LV",
+              "Main player level: earned in Multiplayer and DMZ."
+            ],
+            [
+              "BP",
+              "Battle Pass tier: Season 1 Battle Pass."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "SMGS · 6 GUNS",
+      "title": "SMGS",
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 3,
+          "h": 150,
+          "nm": 22,
+          "sb": 16,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "tiles": [
+            {
+              "img": "wu3_iso.png",
+              "badge": "4",
+              "unit": "LV",
+              "name": "ISO NIGHTSHADE"
+            },
+            {
+              "img": "wu3_vel46.png",
+              "badge": "5/13",
+              "unit": "LV",
+              "name": "VEL 46"
+            },
+            {
+              "img": "wu3_striga.png",
+              "badge": "18/21",
+              "unit": "LV",
+              "name": "WZ.55 STRIGA"
+            },
+            {
+              "img": "wu3_ppsh.png",
+              "badge": "27/30",
+              "unit": "LV",
+              "name": "PPSH-41"
+            },
+            {
+              "img": "wu3_x58.png",
+              "badge": "34/46",
+              "unit": "LV",
+              "name": "X-58 NYX"
+            },
+            {
+              "img": "wu3_csg35.png",
+              "badge": "T36",
+              "unit": "BP",
+              "name": "CSG-35"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "TWO LEVELS?",
+              "The launch blog lists two levels for these 4 guns and 2 snipers: unlock table and weapon card."
+            ],
+            [
+              "CHECK",
+              "Your Progression menu in game shows the level that counts."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "SHOTGUNS + LMGS",
+      "title": "SHOTGUNS + LMGS",
+      "title_size": 90,
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 3,
+          "h": 150,
+          "nm": 22,
+          "sb": 16,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "head": "SHOTGUNS",
+          "tiles": [
+            {
+              "img": "wu3_rezi.png",
+              "badge": "4",
+              "unit": "LV",
+              "name": "REZI 12"
+            },
+            {
+              "img": "wu3_warlord.png",
+              "badge": "32",
+              "unit": "LV",
+              "name": "WARLORD"
+            },
+            {
+              "img": "wu3_jak12.png",
+              "badge": "FREE",
+              "unit": "EVENT",
+              "name": "JAK 12"
+            }
+          ]
+        },
+        {
+          "cols": 3,
+          "h": 150,
+          "nm": 22,
+          "sb": 16,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "head": "LIGHT MACHINE GUNS",
+          "tiles": [
+            {
+              "img": "wu3_finn.png",
+              "badge": "4",
+              "unit": "LV",
+              "name": "FINN LMG"
+            },
+            {
+              "img": "wu3_type73.png",
+              "badge": "9",
+              "unit": "LV",
+              "name": "TYPE 73"
+            },
+            {
+              "img": "wu3_apoc.png",
+              "badge": "44",
+              "unit": "LV",
+              "name": "APOC-338"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "EVENT",
+              "JAK 12: free track of the War on Christmas Event Pass."
+            ],
+            [
+              "LEVEL 4",
+              "Rezi 12 and FiNN LMG come at Level 4, the first weapon unlock level."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "MARKSMAN + SNIPER RIFLES",
+      "title": "MARKSMAN + SNIPERS",
+      "title_size": 86,
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 3,
+          "h": 150,
+          "nm": 22,
+          "sb": 16,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "head": "MARKSMAN RIFLES",
+          "tiles": [
+            {
+              "img": "wu3_mar9.png",
+              "badge": "4",
+              "unit": "LV",
+              "name": "MAR-9"
+            },
+            {
+              "img": "wu3_oris.png",
+              "badge": "11",
+              "unit": "LV",
+              "name": "ORIS 8.6"
+            },
+            {
+              "img": "wu3_mosin.png",
+              "badge": "36",
+              "unit": "LV",
+              "name": "MOSIN-NAGANT"
+            }
+          ]
+        },
+        {
+          "cols": 3,
+          "h": 150,
+          "nm": 22,
+          "sb": 16,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "head": "SNIPER RIFLES",
+          "tiles": [
+            {
+              "img": "wu3_kg7.png",
+              "badge": "4",
+              "unit": "LV",
+              "name": "KG-7 VULCAN"
+            },
+            {
+              "img": "wu3_astaroth.png",
+              "badge": "10/25",
+              "unit": "LV",
+              "name": "ASTAROTH .57"
+            },
+            {
+              "img": "wu3_signal.png",
+              "badge": "35/50",
+              "unit": "LV",
+              "name": "SIGNAL 50"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "MAX LEVEL",
+              "Max out a gun to unlock its Apex."
+            ],
+            [
+              "TWO LEVELS?",
+              "Astaroth .57 and Signal 50: unlock table vs weapon card."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "PISTOLS · LAUNCHERS · MELEE",
+      "title": "SECONDARIES",
+      "gap": 14,
+      "blocks": [
+        {
+          "cols": 2,
+          "h": 130,
+          "nm": 22,
+          "sb": 16,
+          "bd": 20,
+          "gap": 12,
+          "fit": "ct gl",
+          "head": "PISTOLS",
+          "tiles": [
+            {
+              "img": "wu2_sang.png",
+              "badge": "4",
+              "unit": "LV",
+              "name": "SANG 9MM"
+            },
+            {
+              "img": "wu2_krait.png",
+              "badge": "7",
+              "unit": "LV",
+              "name": "KRAIT P68"
+            },
+            {
+              "img": "wu2_gs50.png",
+              "badge": "41",
+              "unit": "LV",
+              "name": ".50 GS"
+            },
+            {
+              "img": "wu2_mojave.png",
+              "badge": "48",
+              "unit": "LV",
+              "name": "MOJAVE .357"
+            }
+          ]
+        },
+        {
+          "settings": [
+            [
+              "LAUNCHERS",
+              "4 · 23 · 43 · 54",
+              "PILA, RPG-8, JOKR, PM-40 Anvil"
+            ],
+            [
+              "MELEE",
+              "LV 4 + EVENT",
+              "FSS Carbon Edge 1095, ZLR Talonhawk"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "white": "WHICH GUN",
+    "gold": "ARE YOU UNLOCKING?",
+    "sub": "COMMENT YOUR NEXT UNLOCK",
+    "save_kicker": "YOUR MW4 UNLOCK CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 META + TIPS",
+    "cutout": {
+      "img": "cx_skin_sas_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com 'Ready for Launch: All Modern Warfare 4 Operators, Weapons, Equipment, and Multiplayer Create-a-Class Features' (19.10.2026): Main Player Levels (1-55) weapon unlock tables (AR: Han 86 4, M4 14, Hyeon Burst 21, Patriot XMR 27, Kastov 762 34, Oden 39, Axion 52, Cronen Squall 55; SMG: ISO Nightshade 4, VEL 46 5, Wz.55 Striga 18, PPSh-41 30, X-58 Nyx 46; Shotgun: Rezi 12 4, Warlord 32; LMG: FiNN 4, Type 73 9, APOC-338 44; Marksman: MAR-9 4, Oris 8.6 11, Mosin-Nagant 36; Sniper: KG-7 Vulcan 4, Astaroth .57 25, Signal 50 50; Launcher: PILA 4, RPG-8 23, JOKR 43, PM-40 Anvil 54); the same post's weapon cards give VEL 46 13, Striga 21, PPSh-41 27, X-58 Nyx 34, Astaroth .57 10, Signal 50 35 (conflict shown as both values) and the pistol / melee levels (SANG 9mm 4, Krait P68 7, .50 GS 41, Mojave .357 48, FSS Carbon Edge 1095 4); 'unlock as you level up across Multiplayer and DMZ'; Apex unlocks at max weapon level. Season 1: callofduty.com Season 1 blog (28.10.) + Battle Pass blog (05.11.): Cronen Osprey Battle Pass Tier 16, CSG-35 Tier 36. Season 1 Reloaded blog (01.12.) + MW4 patch notes Dec 2: JAK 12 + ZLR Talonhawk on the free track of the War on Christmas Event Pass. Tier 2 (independent, same values incl. the conflict): neonsect.com, pickorban.com, codloadout. Images: official weapon renders weapons/mw4 + _build/w/osprey.png on per-tile transparent canvases wu3_/wu2_.",
+  "notes": "Autopilot 12.12.2026 for Mon 14.12. ~10:00 (reference post of the new week: 'Nachschlagewerk' 1-2/week). New topic: weapon unlock levels were never a post (unlock guide 07.12. = prestige/camos/streaks/perks/operators; Apex reference = Apex + weapon max level). Launchers + melee have no official renders -> text rows. 37 = 33 launch weapons + Osprey, CSG-35, JAK 12, ZLR Talonhawk. | Verifier 12.12.: facts PASS; FAIL on slide 5 orphan word + cover KG-7 = same render as the KG-7 tile -> cover Cronen Maelstrom, rows fixed -> re-check PASS. Scheduled Mon 14.12. 09:56 Berlin, QA 0/0, OCR OK, rules gate OK, byte check 7/7, playhq/tmp cleaned.",
+  "caption": "How to unlock weapons in MW4 🔓 Every Modern Warfare 4 weapon with its unlock level: all 9 assault rifles, 6 SMGs, shotguns, LMGs, marksman and sniper rifles, pistols, launchers and melee. Axion unlocks at level 52, the Cronen Osprey and CSG-35 come from the Season 1 Battle Pass and the JAK 12 from the War on Christmas Event Pass. Which gun are you unlocking next? Comment below 👇 Save this & send it to your squad!\n#mw4 #mw4weapons #mw4unlocks #mw4guns #mw4multiplayer",
+  "first_comment": "Which MW4 gun are you unlocking next? 👇",
+  "tiktok_title": "How to unlock weapons in MW4: every unlock level"
+}

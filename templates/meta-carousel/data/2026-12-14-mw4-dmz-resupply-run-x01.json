@@ -1,0 +1,175 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "DMZ",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "resupply run x01",
+    "mw4 resupply run",
+    "dmz resupply run x01 rewards"
+  ],
+  "overlap_ok": {
+    "2026-12-11-mw4-dmz-deathstalker": "one teaser block 'NEXT: RESUPPLY RUN X01' (dates only); this is the dedicated event guide on launch, topic named by the user's FIXED SLOT PLAN 11.12. ('DMZ Resupply Run X01 from Dec 15')"
+  },
+  "cover": {
+    "bleed": "x01_infil.png",
+    "bleed_top": 640,
+    "kicker": "NEW DMZ EVENT · STARTS DEC 15",
+    "big": "RESUPPLY RUN",
+    "small": "X01",
+    "stamp": "DEC 15 – JAN 5 · THE REWARDS",
+    "swipe": "SWIPE FOR THE REWARDS ›",
+    "big_max": 820
+  },
+  "slides": [
+    {
+      "sec": "DMZ EVENT · DEC 15 – JAN 5",
+      "title": "HOW IT WORKS",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 330,
+          "nm": 30,
+          "sb": 19,
+          "tiles": [
+            {
+              "img": "x01_clean.jpg",
+              "name": "X01",
+              "sub": "Find the requested supplies in X01"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "DATES",
+              "December 15 to January 5."
+            ],
+            [
+              "FIND",
+              "Deploy and gather the requested supplies in X01."
+            ],
+            [
+              "TRADE",
+              "Complete orders for High-Value Items."
+            ],
+            [
+              "FINAL",
+              "Every order done: Advanced SERE Kit."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "RESUPPLY RUN · OFFICIAL REWARDS",
+      "title": "THE REWARDS",
+      "gap": 16,
+      "blocks": [
+        {
+          "rules": [
+            [
+              "X2",
+              "Gilded Guardian of Allegiance"
+            ],
+            [
+              "X2",
+              "Survivor Boxes"
+            ],
+            [
+              "KEYCARDS",
+              "Deep Vault 406 Keycards"
+            ],
+            [
+              "X2",
+              "Large Weapon Backpacks"
+            ],
+            [
+              "X2",
+              "Door Breacher Charges"
+            ],
+            [
+              "X2",
+              "3.5-Plate Armor Vests"
+            ],
+            [
+              "ALL ORDERS",
+              "Advanced SERE Kit: gear + consumables"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "BEFORE YOU DEPLOY",
+      "title": "KNOW X01",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 2,
+          "h": 330,
+          "nm": 26,
+          "sb": 18,
+          "gap": 14,
+          "tiles": [
+            {
+              "img": "x01_upper.png",
+              "name": "UPPER LEVEL",
+              "sub": "Official X01 minimap"
+            },
+            {
+              "img": "x01_lower.png",
+              "name": "LOWER LEVEL",
+              "sub": "Official X01 minimap"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "ALWAYS PVP",
+              "X01 is Contested, even if you come from a Neutral Hajin lobby."
+            ],
+            [
+              "BONUS",
+              "Contested runs give +20% Player and Weapon XP."
+            ],
+            [
+              "NEW PLAYERS",
+              "The Dec 18 to 21 free trial includes the full DMZ."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "white": "ARE YOU",
+    "gold": "RUNNING X01?",
+    "sub": "WHICH REWARD DO YOU WANT?",
+    "save_kicker": "YOUR RESUPPLY RUN CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 DMZ + META",
+    "cutout": {
+      "img": "cx_skin_reece_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com 'Modern Warfare 4 and Warzone Season 1 Reloaded' blog (01.12.2026): Resupply Run: X01 (In-Season) December 15 - January 5; 'offering High-Value Items in exchange for supplies found in X01'; 'Deploy and gather them to trade for High-Value Items'; 'Complete orders to earn a variety of supplies including: Gilded Guardian of Allegiance (x2), Survivor Boxes (x2), Deep Vault 406 Keycards, Large Weapon Backpacks (x2), Door Breacher Charge (x2), 3.5-Plate Armor Vest (x2)'; 'Complete all the orders in the Resupply Run to earn an Advanced SERE Kit, a specialized DMZ Survival Kit containing valuable field equipment and consumables'. Same blog: Contested deployment +20% Player and Weapon XP; X01 always PvP (verified in our 06.12. DMZ PvE post: X01 is always Contested, even from a Neutral lobby); Free Trial Dec 18 10 AM PT - Dec 21 10 AM PT incl. the full DMZ experience. Tier 2: dmzmap.com, dmzcodex.com, dmztracker.gg, neuralboost.gg (same dates/rewards; supply list per order only in game). Images: official X01 Infil Overview, X01 Upper/Lower Level minimaps (Call of Duty Wiki file mirror, originals), official X01 screenshot x01_clean (cached).",
+  "notes": "Autopilot 12.12.2026 for Mon 14.12. ~18:00 (evening before the event; FIXED SLOT PLAN names Resupply Run X01). Reward slide is rows only: no official MW4 icons exist for these DMZ items (wiki search 12.12.: none) -> logged. | Verifier 12.12.: FAIL ('every/all rewards' not in the source = blog says 'including'; orphan word) -> 'THE REWARDS', row shortened, CTA Coffey (heavy green camo) -> Reece default -> re-check PASS. Scheduled Mon 14.12. 17:53 Berlin, QA 0/0, OCR OK, rules gate OK, byte check 5/5, playhq/tmp cleaned.",
+  "caption": "Resupply Run X01 📦 The new Modern Warfare 4 DMZ event runs December 15 to January 5: deploy to X01, gather the requested supplies and complete orders for High-Value Items like the Gilded Guardian of Allegiance, Deep Vault 406 Keycards, Large Weapon Backpacks and 3.5-Plate Armor Vests. Finish every order for the Advanced SERE Kit. Which reward do you want? Comment below 👇 Save this for your next deploy & send it to your squad!\n#mw4 #mw4dmz #resupplyrun #x01 #dmzevent",
+  "first_comment": "Which Resupply Run reward do you want most? 👇",
+  "tiktok_title": "Resupply Run X01: dates + rewards"
+}
