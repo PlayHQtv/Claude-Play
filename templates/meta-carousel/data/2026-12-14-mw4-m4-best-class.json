@@ -1,0 +1,177 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "MULTIPLAYER",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "m4 best class mw4",
+    "m4 loadout mw4",
+    "mw4 m4",
+    "m16 burst mw4"
+  ],
+  "overlap_ok": "user-approved update 12.12.2026 ('M4 best class machen wir', after being told the versatile build equals the 20.11. post): focus is the new M16 Burst Apex from Season 1 Reloaded; the 20.11. M4 build post was made before Reloaded.",
+  "cover": {
+    "kicker": "AFTER SEASON 1 RELOADED",
+    "big": "M4 BEST",
+    "small": "CLASS",
+    "sub": "NEW M16 BURST APEX + META BUILD",
+    "gun": "mw4/w_M4.png",
+    "rows": [
+      [
+        "NEW APEX",
+        "M16 BURST FROM RELOADED"
+      ],
+      [
+        "2 BUILDS",
+        "BURST + FULL-AUTO"
+      ],
+      [
+        "BUILD CODES",
+        "READY TO COPY"
+      ]
+    ],
+    "swipe": "SWIPE FOR BOTH BUILDS ›"
+  },
+  "slides": [
+    {
+      "sec": "NEW IN SEASON 1 RELOADED",
+      "title": "M16 BURST APEX",
+      "gap": 8,
+      "rules": [
+        [
+          "WHAT IT DOES",
+          "Trades the M4's full-auto fire for controlled bursts."
+        ],
+        [
+          "BEST AT",
+          "Medium to long range fights."
+        ],
+        [
+          "HOW TO GET IT",
+          "Free track of the War on Christmas Event Pass."
+        ],
+        [
+          "PREMIUM",
+          "The \"Fir Warning\" M4 Blueprint comes with it."
+        ],
+        [
+          "NO NEW GUN",
+          "Equip it on your M4."
+        ],
+        [
+          "NEXT SLIDE",
+          "The full burst build with its code."
+        ]
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "cls": "ASSAULT RIFLE · NEW APEX",
+      "white": "M4",
+      "gold": "M16 BURST",
+      "img": "mw4/w_M4.png",
+      "code": "A05-43QM8-AZGWX-3411",
+      "apex": "M16 BURST",
+      "note": "BURST",
+      "parts": [
+        [
+          "MUZZLE",
+          "XRK MIL-TAC SUPPRESSOR",
+          0.02,
+          0.22
+        ],
+        [
+          "UNDERBARREL",
+          "FSS TAC90 GRIP",
+          0.3,
+          0.38
+        ],
+        [
+          "OPTIC",
+          "ZLR TYPE C",
+          0.62,
+          0.2
+        ],
+        [
+          "AMMO",
+          "5.56 NATO OVERPRESSURED",
+          0.63,
+          0.7
+        ],
+        [
+          "REAR GRIP",
+          "SCHLAGER STB GRIP",
+          0.79,
+          0.7
+        ]
+      ],
+      "why": "Burst build for mid-long range · weapon level 65"
+    }
+  ],
+  "slides_after": [
+    {
+      "sec": "PREFER FULL-AUTO?",
+      "title": "VERSATILE M4",
+      "gap": 8,
+      "rules": [
+        [
+          "MUZZLE",
+          "FSS IS300"
+        ],
+        [
+          "BARREL",
+          "FT Cannonade 7\""
+        ],
+        [
+          "UNDERBARREL",
+          "FSS Tac90 Grip"
+        ],
+        [
+          "AMMO",
+          "5.56 NATO Overpressured"
+        ],
+        [
+          "REAR GRIP",
+          "Schlager STB Grip"
+        ],
+        [
+          "CODE",
+          "A05-43QCD-D1G9C-A311"
+        ],
+        [
+          "WHY",
+          "The #1 M4 build on CODMunity, from weapon level 22."
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "BURST OR",
+    "gold": "FULL-AUTO?",
+    "sub": "WHICH M4 DO YOU RUN?",
+    "save_kicker": "YOUR M4 CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 META + TIPS",
+    "cutout": {
+      "img": "cx_skin_west_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "caption": "M4 best class in MW4 after Season 1 Reloaded 🔥 The new M16 Burst Apex turns your M4 into a burst rifle for medium to long range, free on the War on Christmas Event Pass. Burst build code: A05-43QM8-AZGWX-3411. Prefer full-auto? The versatile M4 build (A05-43QCD-D1G9C-A311) is the top-ranked M4 loadout on CODMunity. Burst or full-auto, which M4 do you run? Comment below 👇 Save this & send it to your squad!\n#mw4 #m4bestclass #m4loadout #mw4m4 #m16burst",
+  "first_comment": "Burst or full-auto: which M4 do you run? 👇",
+  "tiktok_title": "M4 best class MW4: new M16 Burst Apex",
+  "source": "Official MW4/Warzone Season 1 Reloaded patch notes (callofduty.com, Dec 2026): M16 Burst Apex Attachment for the M4, trades full-auto for controlled bursts, improved range and stability at medium to long distances, unlockable via War on Christmas Event Pass. Free track: timesaver.gg, theclick.gg, gamertagmythras. 'Fir Warning' M4 Blueprint (w/ M16 Burst Apex) on the premium track, M16 Burst Apex on the free track: official Season 1 Reloaded announcement (callofduty.com) + theclick.gg. MP builds: CODMunity M4 page (MP last updated 11/12/2026): Versatile #1 Meta A05-43QCD-D1G9C-A311 lvl 22 (IS300, Cannonade 7, STB Grip, 5.56 Overpressured, Tac90); Apex Attachment M16 Burst A05-43QM8-AZGWX-3411 lvl 65 (XRK Mil-Tac Suppressor lvl 65, ZLR Type C, STB, 5.56 Overpressured, Tac90). WarzoneLoadout M4 page (11.12.): Versatile build + Apex build XRK Mil-Tac, ZLR Type C, Tac90, STB, M16 Burst, lvl 65 (matches).",
+  "notes": "Built in the main chat 12.12.2026 for Mon 14.12. ~09:56 (replaces the weapon unlocks post, user: 'M4 best class machen wir anstatt die ganzen Waffen'). Slides 02 + 05 are text slides: no clean official M16 Burst image exists (promos have a baked-in logo, wx/wr_m16_burst files are M4 renders), and a second M4 render would repeat the anatomy image (uniform rule 7). M4 tier claims avoided (WarzoneLoadout A tier, #9 Versatile; not #1). CTA West: topic match (Marine Corps M16), distinct from Hunter Killer (Sun 18:07) and Reece (Mon 17:53). | Verifier 12.12.: FAIL fixed (blueprint name is 'Fir Warning' per the official announcement; orphan words on slide 02 removed; caption shortened and the CODMunity ranking attributed). CTA crop at the legs = standard CTA position (right 20/top 1000/w 360) like every post."
+}
