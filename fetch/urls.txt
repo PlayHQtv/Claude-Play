@@ -1,3 +1,4 @@
-fetch/files/q_x01.json https://callofduty.fandom.com/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=100&srsearch=X01+MW4
-fetch/files/q_dmz.json https://callofduty.fandom.com/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=100&srsearch=DMZ+MW4+icon
-fetch/files/q_dmz2.json https://callofduty.fandom.com/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=100&srsearch=Survivor+Box+OR+Backpack+OR+SERE+OR+Breacher+OR+Gilded+OR+Keycard+MW4
+fetch/files/x01_infil.png https://static.wikia.nocookie.net/callofduty/images/b/ba/X01_Infil_Overview_DMZ_MW4.png/revision/latest
+fetch/files/x01_promo.jpg https://static.wikia.nocookie.net/callofduty/images/c/c7/X01_Promo_MW4.jpg/revision/latest
+fetch/files/x01_upper.png https://static.wikia.nocookie.net/callofduty/images/c/c7/X01_UpperLevel_MiniMap_MW4.png/revision/latest
+fetch/files/x01_lower.png https://static.wikia.nocookie.net/callofduty/images/6/65/X01_LowerLevel_MiniMap_MW4.png/revision/latest
