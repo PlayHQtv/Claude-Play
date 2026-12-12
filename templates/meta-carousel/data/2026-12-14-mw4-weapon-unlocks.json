@@ -144,25 +144,25 @@
             },
             {
               "img": "wu3_vel46.png",
-              "badge": "5/13",
+              "badge": "5",
               "unit": "LV",
               "name": "VEL 46"
             },
             {
               "img": "wu3_striga.png",
-              "badge": "18/21",
+              "badge": "18",
               "unit": "LV",
               "name": "WZ.55 STRIGA"
             },
             {
               "img": "wu3_ppsh.png",
-              "badge": "27/30",
+              "badge": "30",
               "unit": "LV",
               "name": "PPSH-41"
             },
             {
               "img": "wu3_x58.png",
-              "badge": "34/46",
+              "badge": "46",
               "unit": "LV",
               "name": "X-58 NYX"
             },
@@ -177,12 +177,12 @@
         {
           "rules": [
             [
-              "TWO LEVELS?",
-              "The launch blog lists two levels for these 4 guns and 2 snipers: unlock table and weapon card."
+              "FAST START",
+              "ISO Nightshade at Level 4, VEL 46 right after at Level 5."
             ],
             [
-              "CHECK",
-              "Your Progression menu in game shows the level that counts."
+              "WHERE",
+              "Profile, then Progression shows every unlock you get by leveling up."
             ]
           ]
         }
@@ -322,13 +322,13 @@
             },
             {
               "img": "wu3_astaroth.png",
-              "badge": "10/25",
+              "badge": "25",
               "unit": "LV",
               "name": "ASTAROTH .57"
             },
             {
               "img": "wu3_signal.png",
-              "badge": "35/50",
+              "badge": "50",
               "unit": "LV",
               "name": "SIGNAL 50"
             }
@@ -341,8 +341,8 @@
               "Max out a gun to unlock its Apex."
             ],
             [
-              "TWO LEVELS?",
-              "Astaroth .57 and Signal 50: unlock table vs weapon card."
+              "PRESTIGE",
+              "Fully level a gun to Prestige it."
             ]
           ]
         }
@@ -423,8 +423,8 @@
       "hide_br": 1
     }
   },
-  "source": "Tier 1: callofduty.com 'Ready for Launch: All Modern Warfare 4 Operators, Weapons, Equipment, and Multiplayer Create-a-Class Features' (19.10.2026): Main Player Levels (1-55) weapon unlock tables (AR: Han 86 4, M4 14, Hyeon Burst 21, Patriot XMR 27, Kastov 762 34, Oden 39, Axion 52, Cronen Squall 55; SMG: ISO Nightshade 4, VEL 46 5, Wz.55 Striga 18, PPSh-41 30, X-58 Nyx 46; Shotgun: Rezi 12 4, Warlord 32; LMG: FiNN 4, Type 73 9, APOC-338 44; Marksman: MAR-9 4, Oris 8.6 11, Mosin-Nagant 36; Sniper: KG-7 Vulcan 4, Astaroth .57 25, Signal 50 50; Launcher: PILA 4, RPG-8 23, JOKR 43, PM-40 Anvil 54); the same post's weapon cards give VEL 46 13, Striga 21, PPSh-41 27, X-58 Nyx 34, Astaroth .57 10, Signal 50 35 (conflict shown as both values) and the pistol / melee levels (SANG 9mm 4, Krait P68 7, .50 GS 41, Mojave .357 48, FSS Carbon Edge 1095 4); 'unlock as you level up across Multiplayer and DMZ'; Apex unlocks at max weapon level. Season 1: callofduty.com Season 1 blog (28.10.) + Battle Pass blog (05.11.): Cronen Osprey Battle Pass Tier 16, CSG-35 Tier 36. Season 1 Reloaded blog (01.12.) + MW4 patch notes Dec 2: JAK 12 + ZLR Talonhawk on the free track of the War on Christmas Event Pass. Tier 2 (independent, same values incl. the conflict): neonsect.com, pickorban.com, codloadout. Images: official weapon renders weapons/mw4 + _build/w/osprey.png on per-tile transparent canvases wu3_/wu2_.",
-  "notes": "Autopilot 12.12.2026 for Mon 14.12. ~10:00 (reference post of the new week: 'Nachschlagewerk' 1-2/week). New topic: weapon unlock levels were never a post (unlock guide 07.12. = prestige/camos/streaks/perks/operators; Apex reference = Apex + weapon max level). Launchers + melee have no official renders -> text rows. 37 = 33 launch weapons + Osprey, CSG-35, JAK 12, ZLR Talonhawk. | Verifier 12.12.: facts PASS; FAIL on slide 5 orphan word + cover KG-7 = same render as the KG-7 tile -> cover Cronen Maelstrom, rows fixed -> re-check PASS. Scheduled Mon 14.12. 09:56 Berlin, QA 0/0, OCR OK, rules gate OK, byte check 7/7, playhq/tmp cleaned.",
+  "source": "Tier 1: callofduty.com 'Ready for Launch: All Modern Warfare 4 Operators, Weapons, Equipment, and Multiplayer Create-a-Class Features' (19.10.2026): Main Player Levels (1-55) weapon unlock tables (AR: Han 86 4, M4 14, Hyeon Burst 21, Patriot XMR 27, Kastov 762 34, Oden 39, Axion 52, Cronen Squall 55; SMG: ISO Nightshade 4, VEL 46 5, Wz.55 Striga 18, PPSh-41 30, X-58 Nyx 46; Shotgun: Rezi 12 4, Warlord 32; LMG: FiNN 4, Type 73 9, APOC-338 44; Marksman: MAR-9 4, Oris 8.6 11, Mosin-Nagant 36; Sniper: KG-7 Vulcan 4, Astaroth .57 25, Signal 50 50; Launcher: PILA 4, RPG-8 23, JOKR 43, PM-40 Anvil 54); the weapon cards of the same post show other numbers for 6 guns (VEL 46 13, Striga 21, PPSh-41 27, X-58 Nyx 34, Astaroth .57 10, Signal 50 35); the official Progression & Prestige blog (level 1-5 unlock the VEL 46) and the level-by-level tables (Prima Games) confirm the unlock-table values -> single values used (user 12.12.: two values confusing) and the pistol / melee levels (SANG 9mm 4, Krait P68 7, .50 GS 41, Mojave .357 48, FSS Carbon Edge 1095 4); 'unlock as you level up across Multiplayer and DMZ'; Apex unlocks at max weapon level. Season 1: callofduty.com Season 1 blog (28.10.) + Battle Pass blog (05.11.): Cronen Osprey Battle Pass Tier 16, CSG-35 Tier 36. Season 1 Reloaded blog (01.12.) + MW4 patch notes Dec 2: JAK 12 + ZLR Talonhawk on the free track of the War on Christmas Event Pass. Tier 2 (independent, same values incl. the conflict): neonsect.com, pickorban.com, codloadout. Images: official weapon renders weapons/mw4 + _build/w/osprey.png on per-tile transparent canvases wu3_/wu2_.",
+  "notes": "Autopilot 12.12.2026 for Mon 14.12. ~10:00 (reference post of the new week: 'Nachschlagewerk' 1-2/week). New topic: weapon unlock levels were never a post (unlock guide 07.12. = prestige/camos/streaks/perks/operators; Apex reference = Apex + weapon max level). Launchers + melee have no official renders -> text rows. 37 = 33 launch weapons + Osprey, CSG-35, JAK 12, ZLR Talonhawk. | Verifier 12.12.: facts PASS; FAIL on slide 5 orphan word + cover KG-7 = same render as the KG-7 tile -> cover Cronen Maelstrom, rows fixed -> re-check PASS. Scheduled Mon 14.12. 09:56 Berlin, QA 0/0, OCR OK, rules gate OK, byte check 7/7, playhq/tmp cleaned. | 12.12. main chat: 'two levels' removed (user: confusing). Unlock-table values confirmed by the official Progression & Prestige blog + Prima level list; rows replaced (FAST START, WHERE, PRESTIGE). Slides 03 + 05 re-rendered.",
   "caption": "How to unlock weapons in MW4 🔓 Every Modern Warfare 4 weapon with its unlock level: all 9 assault rifles, 6 SMGs, shotguns, LMGs, marksman and sniper rifles, pistols, launchers and melee. Axion unlocks at level 52, the Cronen Osprey and CSG-35 come from the Season 1 Battle Pass and the JAK 12 from the War on Christmas Event Pass. Which gun are you unlocking next? Comment below 👇 Save this & send it to your squad!\n#mw4 #mw4weapons #mw4unlocks #mw4guns #mw4multiplayer",
   "first_comment": "Which MW4 gun are you unlocking next? 👇",
   "tiktok_title": "How to unlock weapons in MW4: every unlock level"

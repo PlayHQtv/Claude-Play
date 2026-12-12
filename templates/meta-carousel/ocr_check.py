@@ -56,6 +56,10 @@ def lev(a, b):
 def main():
     data, out = sys.argv[1], sys.argv[2]
     d = json.load(open(data))
+    only = [x for x in os.environ.get('ONLY', '').split(',') if x]
+    if only:  # partial re-render (ONLY=03,05): check only the data of those slides (01 = cover, 02.. = slides, last = cta)
+        parts = [d.get('cover')] + list(d.get('slides', [])) + [d.get('cta')]
+        d = [parts[int(n) - 1] for n in only if 0 < int(n) <= len(parts)]
     slides = sorted(os.path.join(out, f) for f in os.listdir(out) if f.endswith('.jpg'))
     if not slides:
         print('OCR ERROR: no slides in', out); sys.exit(1)
