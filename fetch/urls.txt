@@ -1,0 +1,3 @@
+fetch/files/q_x01.json https://callofduty.fandom.com/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=100&srsearch=X01+MW4
+fetch/files/q_dmz.json https://callofduty.fandom.com/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=100&srsearch=DMZ+MW4+icon
+fetch/files/q_dmz2.json https://callofduty.fandom.com/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=100&srsearch=Survivor+Box+OR+Backpack+OR+SERE+OR+Breacher+OR+Gilded+OR+Keycard+MW4
