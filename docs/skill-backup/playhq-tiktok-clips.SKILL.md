@@ -563,6 +563,7 @@ firstCommentText stays ONE short question. TikTok title = search term. Spell che
 - The daily autopilot must NOT schedule a normal post in a reserved launch slot (Season 1 Reloaded: 03.12. 10:00).
 
 ## SELF-IMPROVEMENT IN ALL AREAS (user 24.11.2026: "Erweitere auch deine Quellen selbstständig. Du musst immer besser werden in allen Bereichen")
+- RUN REPORT FILE (user 12.12.2026): every scheduled run (News-Radar and the weekly optimization) also saves its German report to docs/reports/YYYY-MM-DD-radar.md or -weekly.md. Rules are in docs/reports/README.md: no IDs, URLs or account names, at most about 40 lines, committed with the last commit, keep the newest 30 files.
 - SOURCES: docs/sources/mw4.md (+ gta6.md) is a living list. Every run adds useful new sources as candidates; the weekly task promotes (3 correct uses) or drops (1 clear error) them. Official first, leaks never.
 - TRENDS: when the user sends Creator Search Insights screenshots, save them as docs/trends/<date>.md with status per term (posted / new / never).
 - QUALITY: the weekly task also reviews the week's verifier findings, QA errors, user complaints and incidents and turns every repeated mistake into a rule or an automatic check (qa.py / prep.sh) so it cannot happen again.
@@ -709,6 +710,7 @@ Analysis 19.11. (50 posts, Metricool): "Best <gun> build MW4" posts = 4k–11k v
 The newest docs/trends/2026-12-09.md has a FIXED SLOT PLAN table. The autopilot follows it slot by slot (news first is the only override; listed fallbacks for fact problems). Sat 12.12. ~10:00 is RESERVED for the Meta Anatomy task – never fill it from the autopilot.
 
 ## RULES GATE (user 09.12.2026: "Für alle Posts müssen nun die neuen Regeln gelten und keine Fehler passieren")
+- RUN REPORT FILE (user 12.12.2026): every scheduled run (News-Radar and the weekly optimization) also saves its German report to docs/reports/YYYY-MM-DD-radar.md or -weekly.md. Rules are in docs/reports/README.md: no IDs, URLs or account names, at most about 40 lines, committed with the last commit, keep the newest 30 files.
 - ORIGINALS ONLY (user 11.12.2026): every image is fetched as the largest original file – Wiki `.../revision/latest` without scale-to-width, press kit / callofduty.com without resize parameters (imwidth, w, width, ...), never WordPress `-1024x576` copies or `_thumb` files. tools/secure.py refuses such URLs ("SOURCE ERROR") and prints the original URL. `--allow-small` only when no larger version exists anywhere; say so in the report.
 - OCR GATE (11.12.2026): prep.sh runs ocr_check.py (Tesseract) after QA: every build code and every text line of the data must be readable on the rendered slides, else "OCR ERROR - stop".
 - LEAK GATE (11.12.2026): before EVERY commit/push run `bash bin/leakscan.sh` (gitleaks 8.30.1 + .gitleaks.toml + private rule from $PHQ_LEAK in /tmp/phq.env + commit-identity check). Must print LEAKSCAN OK. `--history` scans all branches.
