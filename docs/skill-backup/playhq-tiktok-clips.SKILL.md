@@ -13,6 +13,13 @@ Always answer the user in German. The user wants to do as little as possible him
 - Already scheduled, user-approved posts stay as they are (incl. the 3 posts of 12.12.: Sat 18:04 MW4 ranked, Mon 14.12. 09:56 weapon unlocks, Mon 17:53 Resupply Run X01). Moving a scheduled post -> propose, never do it alone. Fixing a factual/design error in a scheduled, unpublished post stays allowed and is named in the report.
 - Big news: same-day draft + immediate message/push so it can go live the same day after the OK.
 
+## NEWS-RADAR = RESEARCH ONLY (user 12.12.2026: "Der Newsradar soll ja eigentlich nur gucken, was gibt es Neues" + "du sollst mich ... beim Erstellen von weiteren Posts dann erinnern")
+- The daily News-Radar run only researches. It checks all sources as before, rates every finding (BIG/MEDIUM/SMALL, post-worthy or not, best format, already covered) and writes it to docs/reports/YYYY-MM-DD-radar.md.
+- The radar does not build, draft or schedule anything, and it does not change rules or posts.
+- Topic choice and post building happen only in the main chat with the user, using the user's Creator Search Insights. Explained and informative carousels work best.
+- Main chat: at the start of every post-planning conversation, read the newest radar reports and remind the user of BIG news and post-worthy findings that are not yet covered.
+- Already scheduled, user-approved posts stay as they are.
+
 ## SHARED STATE (12.12.2026) – every chat and scheduled run works from the same data
 - Start of every session: git fetch + rebase brand-assets and read this file, docs/reach-log.md (newest entries), docs/trends/ (newest files, FIXED SLOT PLAN), docs/sources/mw4.md; then getScheduledPosts (scheduled + drafts) in Metricool.
 - Every user decision that changes rules or the slot plan goes into this file (+ the autopilot prompt via update_trigger when it concerns the autopilot) and is committed, so the next session sees it.
