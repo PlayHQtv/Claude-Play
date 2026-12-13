@@ -7,6 +7,8 @@ O=/tmp/out_$T; U=/tmp/up_$T; rm -rf $O $U; mkdir -p $U
 python3 -c "import spellchecker, cv2" 2>/dev/null || pip install -q --break-system-packages pyspellchecker opencv-python-headless >/dev/null 2>&1
 # images with baked-in logos/watermarks never go on a slide (incident 28.11.; list in img_blocklist.txt)
 B=$(grep -oE '"[^"]*\.(png|jpe?g|webp)"' $D | tr -d '"' | xargs -r -n1 basename | grep -Ef <(grep -v '^#' img_blocklist.txt) || true); [ -z "$B" ] || { echo "BLOCKED IMAGE (baked-in logo): $B - stop"; exit 1; }
+# Never-list sources (vendor shops / leak sites) must not appear in the data file (13.12.2026: 2 vendor citations in one week)
+BS=$(grep -oiEf <(grep -v "^#" source_blocklist.txt) $D | sort -u | tr "\n" " " || true); [ -z "$BS" ] || { echo "BLOCKED SOURCE (Never list): $BS- stop"; exit 1; }
 python3 topic_check.py $D || { echo "TOPIC OVERLAP - stop"; exit 1; }
 # uniform weapon images: no grey gunsmith photos next to cut-outs, no tiny guns from a canvas of another tile aspect (repeated 05.12.)
 # rules of 09.12.2026 (anatomy builds, CTA v2 + standing operator, wallpaper, caption lint) - hard gate
