@@ -38,6 +38,22 @@ EMPTY_JS = r"""() => { const fr = e => e.closest('.top,.logo,.corner,.topo,.bg,.
   const txt = [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim());
   if (img || txt || e.classList.contains('hud')) R.push([r.top, r.bottom]); }
  return R; }"""
+# ORPHAN WORD (verifier findings 11.12. Type 73 slide 4 + 12.12. weapon unlocks: a lone word on the last line of a text block)
+ORPHAN_JS = r"""() => { const fr = e => e.closest('.top,.logo,.corner,.topo,.bg,.vign,.streak,.foot'); const out = [];
+ for (const e of document.querySelectorAll('body *')) {
+  if (fr(e) || e.children.length) continue; const cs = getComputedStyle(e);
+  if (cs.visibility === 'hidden' || cs.display === 'none' || parseFloat(cs.fontSize) > 48) continue;
+  const words = []; const rg = document.createRange();
+  for (const n of e.childNodes) { if (n.nodeType !== 3) continue; const re = /\S+/g; let m;
+   while ((m = re.exec(n.textContent))) { rg.setStart(n, m.index); rg.setEnd(n, m.index + m[0].length); const q = rg.getClientRects()[0]; if (q) words.push([q.top, m[0]]); } }
+  if (words.length < 4) continue;
+  const last = Math.max(...words.map(w => w[0])), first = Math.min(...words.map(w => w[0]));
+  if (last - first < 4) continue;
+  const tail = words.filter(w => w[0] > last - 4).map(w => w[1]);
+  if (tail.length === 1 && /[A-Za-z0-9]{2,}/.test(tail[0])) out.push(e.innerText.trim());
+ }
+ return out; }"""
+
 EMPTY_TOP, EMPTY_BOTTOM, EMPTY_MAX = 150, 1320, 260  # content zone (below logo row, above the TikTok caption); max allowed empty band in px
 
 
@@ -136,6 +152,8 @@ def check(out_dir):
             spell(d['text'], warns, nm)
             # EMPTY AREA (user 30.11.2026: "Relativ leere Folien müssen besser gefüllt werden auf logische Art"):
             # largest vertical band in the content zone (below the header, above the TikTok caption) with no text, image or glass box
+            for o in pg.evaluate(ORPHAN_JS):
+                warns.append(f'{nm}: orphan word on the last line: "...{o[-40:]}" - reword or rebalance the line')
             spans = pg.evaluate(EMPTY_JS)
             gap, ga, gb = empty_gap(spans)
             if gap > EMPTY_MAX:

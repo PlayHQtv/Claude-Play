@@ -515,7 +515,8 @@ Caption = ~350–500 characters, natural English, no keyword spam. TikTok shows 
 4. Line break + exactly 5 hashtags.
 firstCommentText stays ONE short question. TikTok title = search term. Spell check + lint with `python3 templates/meta-carousel/qa.py --caption "<text>"`.
 
-### WARZONE TARGETING on build posts (weekly reach change 29.11.2026 – TEST until 13.12., see docs/reach-log.md)
+### WARZONE TARGETING on build posts (weekly reach change 29.11.2026 – TEST ENDED 13.12.2026: FAILED -> roll back proposed, see docs/reach-log.md)
+- Verdict 13.12.: Warzone-targeted builds day-3 median ~460 (CSG-35 ~620, Axion 458, Warlord 241) vs MP-only builds 22.–29.11. 533 (-14 %, target was +20 %); search share ~51 % vs 46 % (only this part passed). Proposed to the user: new build posts go back to "Best <gun> build MW4" (title + caption line 1) + MP tags; Warzone wording only when the post IS a Warzone post (e.g. "Warzone meta right now", 909 views / 47 % search). Applies after the user's OK in the main chat; scheduled posts unchanged.
 - A build post whose VERIFIED slides contain a Warzone build targets Warzone search too: TikTok title "Best <gun> build MW4 + Warzone: 3 loadouts + codes", caption line 1 "Best <gun> build MW4 + Warzone 🔥", hashtags `#mw4 #<gun> #mw4loadout #warzoneloadout #warzone`.
 - No Warzone build on the slides -> keep "Best <gun> build MW4" + MP tags (never promise Warzone content the post doesn't have).
 - Reason: Warzone-targeted builds (VEL 46, ISO Nightshade, Mosin) ~1,085 views at day 3 vs MP-only builds ~545; CSI "meta warzone mw4" 1.03M. Measured 06.12./13.12.: keep if day-3 median ≥ +20 % and search share ≥ MP-only median, else roll back.
@@ -526,6 +527,15 @@ firstCommentText stays ONE short question. TikTok title = search term. Spell che
 - Reason (data 06.12.): "Best perks MW4" 37 % and "How to level up weapons fast in MW4" 67 % search share vs "MW4 prestige explained" 3 % and "MW4 tips and tricks" 3 %; explainers win via For You, but their search tail is missing.
 - Build posts keep the WARZONE TARGETING test wording (two tests, two post types, no overlap).
 - Measured 13.12./20.12.: search share + views at day 3 and day 7 of the changed posts (unlock guide 07.12., settings 08.12., snipers 09.12., maps 10.12.) vs earlier explainers at the same age (tips 3 %, prestige 3 %, best AR 24 %, perks 37 %, weapon XP 67 %). Keep if median search share at day 7 ≥ 25 % with day-3 views not below the explainer median; else roll back.
+
+## Automatic checks added 13.12.2026 (weekly run, both tested)
+- qa.py ORPHAN WORD: warns when a text block (font ≤ 48 px, ≥ 4 words, no inline children) ends with ONE word on its last line (verifier findings 11.12. Type 73 slide 4 + 12.12. weapon unlocks). Fix = reword or rebalance; QA must stay 0/0. Tested: synthetic orphan -> flagged, balanced / heading / one-line -> not flagged; published Oden build post -> 0 hits.
+- bin/prep.sh BLOCKED SOURCE: stops when the data JSON mentions a Never-list source from templates/meta-carousel/source_blocklist.txt (boosting/currency shops, leak sites; u7buy was cited in the Reece post 10.12., unplayed.gg flagged 06.12.). Tested: Reece data -> blocked, M4 data -> pass.
+
+- Verifier prompt rule (repeated 11.12. Specialist + 12.12. X01): every absolute word on slides/caption (every, all, full, complete, always, never, only) must be quoted from the source; otherwise reword ("rewards include").
+
+### PROPOSED reach change 13.12.2026 (needs the user's OK in the main chat – NOT active yet)
+- SLOT BY TRAFFIC TYPE: the For-You explainer / reference post of a day (big evergreen term) goes to the 10:00 slot, the search build/loadout post to 18:00. Data: 10:00 median 1,219 / 802 vs 18:00 663 / 508 (last two weeks); explainers at 10:00 median ~1,230 (8 posts: tips, prestige, DMZ PvE, settings, camos, Deathstalker, War on Christmas, Reece) vs at 18:00 ~514 (unlock guide, Apex, snipers, maps, Juggernaut, reWASD, ranked); builds are less slot-sensitive (10:00 1,219 vs 18:00 ~850). Measure 14.–27.12. (see docs/reach-log.md 13.12.).
 
 ## Automatic check added 06.12.2026 – uniform weapon images
 - bin/prep.sh runs `uniform_check.py <data.json>` and stops with "NOT UNIFORM" when: a tile grid with weapon images mixes opaque (grey gunsmith) images with cut-outs; a contain-fit weapon cut-out fills < 75 % of its tile (canvas made for another tile aspect → tiny gun); weapon cut-outs in one grid differ in fill by > 0.15; or the cover gun is not a transparent cut-out while the tiles use cut-outs. Emblem/camo grids are not flagged. Tested 06.12.: the pre-fix sniper data (05.12.) fails with 4 errors, all current data files pass.

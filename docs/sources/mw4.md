@@ -22,6 +22,7 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - Creator builds (only with credit, cross-checked): JustHazzardous, Astroboost
 - wzstats.gg – Warzone + MW4 MP builds, TTK/stats comparator (promoted 06.12.2026: 3+ correct uses that matched codmunity/warzoneloadout/official notes: KG-7, Warlord, Axion WZ; MW4 MP stats page Dec 04 matches the Dec 2 notes)
 - timesaver.gg – patch-note + event trackers, cross-check only (promoted 06.12.2026: 3 correct uses: patch summaries 26.11./29.11. and the War on Christmas schedule + Event Pass rewards, all matching the official Reloaded blog)
+- AllThingsHow (allthings.how) – menu paths, settings, operator/DMZ unlock guides (promoted 13.12.2026: 5 correct uses that matched official text/other Tier 2: controller settings 25.11., movement menus 26.11., settings explained 08.12., Reece unlock 10.12., Deathstalker 11.12.)
 - GameSpot – settings menus + guides (promoted 29.11.2026: 5+ correct uses that matched official menus / other Tier 2: Warzone settings, color settings, aim assist, movement settings, tips & tricks, KG-7 build)
 
 ## Candidates (evaluate, do not use alone)
@@ -64,8 +65,15 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 
 - 13.12.2026: gamerfuzion.com MW4 hotfix summaries – dated recaps of fixes that are only posted on the official CoD Updates X account (Dec 9 hotfix), flags when the official patch-notes page has not been updated yet (1 use, cross-check only).
 
+- 13.12.2026 (weekly): codloadout.gitlab.io – 2nd correct use (weapon unlock tiers 12.12. + its 08.12. data file matches codmunity pick rates/builds). Strong point: every value is labelled "Activision-published" or "community-reported" with a read date, publishes no invented TTK -> good for official unlock levels / fire rate / Apex facts. 1 more use for Tier 2.
+- 13.12.2026: codmunity.gg/patch-notes/mw4/<date>/stats – before/after TTK + stat table per weapon for every patch (12 of 14 weapons on Dec 2). Part of Tier 2 codmunity; best source for buff/nerf bars (values still checked against the official notes).
+- 13.12.2026: mw4intel.app/weapons – weapon database (tier, TTK by range, popularity, unlock level, changelog). Tier/popularity use a different method than codmunity (Axion A tier / 5.7 % vs codmunity Absolute Meta / 21.3 %) -> never mix the two in one claim; TTK cross-check only (candidate, 0 uses).
+- 13.12.2026: gamertagmythras.com – 2nd correct use (M4 post 14.12. + holiday events page: War on Christmas schedule + free trial = official blog 1:1).
+- 13.12.2026: esports.gg – 2nd use (settings 08.12., Specialist 11.12.); dmztracker.gg – 2nd use (Deathstalker 09.12., Resupply Run X01 12.12.); neuralboost.gg – 2 uses (CDL rules 12.12., X01) with one open conflict vs earlyrotate (Hijack score limit) -> no promotion while the conflict is open; upblazed.com – new candidate (mastery camo challenges matched the official progression blog, 1 use); mw4.gg – 1 documented use (ranked 12.12.).
+- Status 13.12.: games.gg, Mobalytics, codmetahub, botlobbies stay at 2 uses (no new use this week). No clear factual error in any source this week -> nothing dropped.
+
 ## Never
-- Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, boosting/blueprint shops with guides (e.g. unplayed.gg – sells weapon-leveling boosts; added 06.12.2026), AI-generated "news" sites, sources with watermarks we would show.
+- Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, boosting/blueprint shops with guides (e.g. unplayed.gg – sells weapon-leveling boosts; added 06.12.2026; u7buy and ggmarket.net – game-currency / boosting shops, added 13.12.2026: u7buy was cited as a Tier 2 cross-check in the Reece post 10.12. -> never again), AI-generated "news" sites, sources with watermarks we would show.
 
 ## Log
 - 24.11.2026: file created from the sources used 02.–24.11.
@@ -75,3 +83,4 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 29.11.2026: hardcoresnd.com news – exact summary of Infinity Ward X fix posts, flags what is only on X vs in the official patch notes (cross-check only)
 - 29.11.2026 (weekly): GameSpot promoted to Tier 2; candidates added (codmunity TTK + stats comparator, wzstats MW4 stats, codmunity Warzone meta); vendor/leak Reloaded sites added to Never.
 - 06.12.2026 (weekly): wzstats + timesaver promoted to Tier 2; candidates added (killstreaks.com, games.gg); codmetahub + botlobbies at 2 uses; unplayed.gg (boost shop) added to Never. No clear error found this week -> nothing dropped.
+- 13.12.2026 (weekly): AllThingsHow promoted to Tier 2; candidates added (codmunity patch stats pages, mw4intel weapon DB, upblazed); codloadout + gamertagmythras + esports.gg + dmztracker at 2 uses; u7buy + ggmarket.net added to Never (vendor shops). No clear error -> nothing dropped.

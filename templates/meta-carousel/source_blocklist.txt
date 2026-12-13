@@ -1,0 +1,11 @@
+# regex per line (case-insensitive), matched against the whole data JSON (bin/prep.sh stops on a hit)
+# Never-list of docs/sources/mw4.md: boosting / game-currency shops and leak sites must never be cited as a source.
+# Added 13.12.2026 after two vendor citations in one week (unplayed.gg flagged 06.12., u7buy cited in the Reece post 10.12.).
+u7buy
+unplayed\.gg
+ggmarket
+kingboost
+epinpay
+mmoexp
+fenixbazaar
+\bu4n\b
