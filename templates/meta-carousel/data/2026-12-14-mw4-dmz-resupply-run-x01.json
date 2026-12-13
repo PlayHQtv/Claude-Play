@@ -74,30 +74,31 @@
       "gap": 16,
       "blocks": [
         {
+          "cols": 1,
+          "h": 330,
+          "nm": 30,
+          "sb": 19,
+          "tiles": [
+            {
+              "img": "x01_infil.png",
+              "name": "X01",
+              "sub": "Every order is completed in X01"
+            }
+          ]
+        },
+        {
           "rules": [
             [
-              "X2",
-              "Gilded Guardian of Allegiance"
-            ],
-            [
-              "X2",
-              "Survivor Boxes"
+              "X2 EACH",
+              "Gilded Guardian of Allegiance and Survivor Boxes"
             ],
             [
               "KEYCARDS",
               "Deep Vault 406 Keycards"
             ],
             [
-              "X2",
-              "Large Weapon Backpacks"
-            ],
-            [
-              "X2",
-              "Door Breacher Charges"
-            ],
-            [
-              "X2",
-              "3.5-Plate Armor Vests"
+              "X2 EACH",
+              "Large Weapon Backpacks, Door Breacher Charges, 3.5-Plate Armor Vests"
             ],
             [
               "ALL ORDERS",
@@ -168,7 +169,7 @@
     }
   },
   "source": "Tier 1: callofduty.com 'Modern Warfare 4 and Warzone Season 1 Reloaded' blog (01.12.2026): Resupply Run: X01 (In-Season) December 15 - January 5; 'offering High-Value Items in exchange for supplies found in X01'; 'Deploy and gather them to trade for High-Value Items'; 'Complete orders to earn a variety of supplies including: Gilded Guardian of Allegiance (x2), Survivor Boxes (x2), Deep Vault 406 Keycards, Large Weapon Backpacks (x2), Door Breacher Charge (x2), 3.5-Plate Armor Vest (x2)'; 'Complete all the orders in the Resupply Run to earn an Advanced SERE Kit, a specialized DMZ Survival Kit containing valuable field equipment and consumables'. Same blog: Contested deployment +20% Player and Weapon XP; X01 always PvP (verified in our 06.12. DMZ PvE post: X01 is always Contested, even from a Neutral lobby); Free Trial Dec 18 10 AM PT - Dec 21 10 AM PT incl. the full DMZ experience. Tier 2: dmzmap.com, dmzcodex.com, dmztracker.gg, neuralboost.gg (same dates/rewards; supply list per order only in game). Images: official X01 Infil Overview, X01 Upper/Lower Level minimaps (Call of Duty Wiki file mirror, originals), official X01 screenshot x01_clean (cached).",
-  "notes": "Autopilot 12.12.2026 for Mon 14.12. ~18:00 (evening before the event; FIXED SLOT PLAN names Resupply Run X01). Reward slide is rows only: no official MW4 icons exist for these DMZ items (wiki search 12.12.: none) -> logged. | Verifier 12.12.: FAIL ('every/all rewards' not in the source = blog says 'including'; orphan word) -> 'THE REWARDS', row shortened, CTA Coffey (heavy green camo) -> Reece default -> re-check PASS. Scheduled Mon 14.12. 17:53 Berlin, QA 0/0, OCR OK, rules gate OK, byte check 5/5, playhq/tmp cleaned.",
+  "notes": "Autopilot 12.12.2026 for Mon 14.12. ~18:00 (evening before the event; FIXED SLOT PLAN names Resupply Run X01). Reward slide is rows only: no official MW4 icons exist for these DMZ items (wiki search 12.12.: none) -> logged. | Verifier 12.12.: FAIL ('every/all rewards' not in the source = blog says 'including'; orphan word) -> 'THE REWARDS', row shortened, CTA Coffey (heavy green camo) -> Reece default -> re-check PASS. Scheduled Mon 14.12. 17:53 Berlin, QA 0/0, OCR OK, rules gate OK, byte check 5/5, playhq/tmp cleaned. | 13.12. main chat (user OK): rewards slide gets the official X01 aerial image (x01_infil.png, not used elsewhere in this post); reward rows grouped (same items, same counts). Post moved to Mon 09:54 (explain posts first slot).",
   "caption": "Resupply Run X01 📦 The new Modern Warfare 4 DMZ event runs December 15 to January 5: deploy to X01, gather the requested supplies and complete orders for High-Value Items like the Gilded Guardian of Allegiance, Deep Vault 406 Keycards, Large Weapon Backpacks and 3.5-Plate Armor Vests. Finish every order for the Advanced SERE Kit. Which reward do you want? Comment below 👇 Save this for your next deploy & send it to your squad!\n#mw4 #mw4dmz #resupplyrun #x01 #dmzevent",
   "first_comment": "Which Resupply Run reward do you want most? 👇",
   "tiktok_title": "Resupply Run X01: dates + rewards"

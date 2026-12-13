@@ -18,6 +18,7 @@ Always answer the user in German. The user wants to do as little as possible him
 - Build / loadout / class posts always go in the second slot (~18:00, 17:50–18:10).
 - On a day with two explain posts or two build posts, ask the user; never put a build in the morning slot on your own.
 - Applied first on Mon 14.12.: Resupply Run X01 moved to 09:54, M4 Best Class moved to 18:02.
+- EXPLAIN POSTS PERFORM BEST (user 13.12.2026: "Explained Posts kommen super gut an. Viel erklären, vergleichen und zeigen ist wichtig"): every post explains a lot, compares (before/after, A vs B, which one when) and shows it with official images on every slide.
 
 ## NEWS-RADAR = RESEARCH ONLY (user 12.12.2026: "Der Newsradar soll ja eigentlich nur gucken, was gibt es Neues" + "du sollst mich ... beim Erstellen von weiteren Posts dann erinnern")
 - The daily News-Radar run only researches. It checks all sources as before, rates every finding (BIG/MEDIUM/SMALL, post-worthy or not, best format, already covered) and writes it to docs/reports/YYYY-MM-DD-radar.md.
