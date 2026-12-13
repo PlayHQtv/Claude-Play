@@ -13,6 +13,12 @@ Always answer the user in German. The user wants to do as little as possible him
 - Already scheduled, user-approved posts stay as they are (incl. the 3 posts of 12.12.: Sat 18:04 MW4 ranked, Mon 14.12. 09:56 weapon unlocks, Mon 17:53 Resupply Run X01). Moving a scheduled post -> propose, never do it alone. Fixing a factual/design error in a scheduled, unpublished post stays allowed and is named in the report.
 - Big news: same-day draft + immediate message/push so it can go live the same day after the OK.
 
+## SLOT ORDER (user 13.12.2026: "Erklär Posts erster Slot und builds immer zweiter Slot")
+- Explain / informative posts always go in the first slot (~10:00, 09:50–10:10).
+- Build / loadout / class posts always go in the second slot (~18:00, 17:50–18:10).
+- On a day with two explain posts or two build posts, ask the user; never put a build in the morning slot on your own.
+- Applied first on Mon 14.12.: Resupply Run X01 moved to 09:54, M4 Best Class moved to 18:02.
+
 ## NEWS-RADAR = RESEARCH ONLY (user 12.12.2026: "Der Newsradar soll ja eigentlich nur gucken, was gibt es Neues" + "du sollst mich ... beim Erstellen von weiteren Posts dann erinnern")
 - The daily News-Radar run only researches. It checks all sources as before, rates every finding (BIG/MEDIUM/SMALL, post-worthy or not, best format, already covered) and writes it to docs/reports/YYYY-MM-DD-radar.md.
 - The radar does not build, draft or schedule anything, and it does not change rules or posts.
