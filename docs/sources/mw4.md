@@ -62,6 +62,8 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - 12.12.2026: codloadout.gitlab.io – Season 1 weapon unlock tiers (Osprey T16, CSG-35 T36, JAK 12/Talonhawk Event Pass) matched official (1 use).
 - 12.12.2026: dmzmap.com Resupply Run X01 guide – reward details beyond the official list (Gilded Guardian value, recipe savings) – single source, not used on slides.
 
+- 13.12.2026: gamerfuzion.com MW4 hotfix summaries – dated recaps of fixes that are only posted on the official CoD Updates X account (Dec 9 hotfix), flags when the official patch-notes page has not been updated yet (1 use, cross-check only).
+
 ## Never
 - Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, boosting/blueprint shops with guides (e.g. unplayed.gg – sells weapon-leveling boosts; added 06.12.2026), AI-generated "news" sites, sources with watermarks we would show.
 
