@@ -1,0 +1,340 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "CAMPAIGN",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "out in the cold",
+    "safety's on",
+    "can't touch this",
+    "no more rules",
+    "mw4 easter eggs"
+  ],
+  "cover": {
+    "bleed": "oic_price_keyart.jpg",
+    "bleed_top": 600,
+    "kicker": "MW4 CAMPAIGN · MISSION 2",
+    "big": "OUT IN THE",
+    "small": "COLD",
+    "stamp": "HOW TO SOLVE · TROPHIES · SECRETS",
+    "swipe": "SWIPE FOR THE FULL GUIDE ›",
+    "big_max": 860
+  },
+  "slides": [
+    {
+      "sec": "MISSION 2 · PRICE · NEW YORK",
+      "title": "HOW TO SOLVE IT",
+      "rules": [
+        [
+          "1 FOLLOW",
+          "Keep Milena in view or you fail."
+        ],
+        [
+          "2 LOCATE",
+          "Clear the VIP floor. Never hit civilians."
+        ],
+        [
+          "3 CHASE",
+          "Sprint before every jump."
+        ],
+        [
+          "4 FIGHT",
+          "Block, parry, counter, takedown."
+        ]
+      ],
+      "shot": "oic_club.jpg"
+    },
+    {
+      "sec": "THE NEW MELEE SYSTEM",
+      "title": "BLOCK VS PARRY",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 320,
+          "nm": 30,
+          "sb": 19,
+          "tiles": [
+            {
+              "img": "oic_makarov.png",
+              "pos": "50% 60%",
+              "name": "MAKAROV",
+              "sub": "The final fight uses the same melee rules"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "BLOCK",
+              "Hold block to absorb a hit."
+            ],
+            [
+              "PARRY",
+              "Block just before the hit lands."
+            ],
+            [
+              "COUNTER",
+              "Attack right after a parry."
+            ],
+            [
+              "TAKEDOWN",
+              "Press the prompt to finish him."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "WHAT YOU FIGHT WITH",
+      "title": "YOUR WEAPONS",
+      "guns": [
+        {
+          "img": "oic_w_Krait_P68.png",
+          "name": "Krait P68",
+          "chip": "PISTOL",
+          "desc": "Pistol for the VIP floor fight."
+        },
+        {
+          "img": "oic_w_50_GS.png",
+          "name": ".50 GS",
+          "chip": "PISTOL",
+          "desc": "Also found in this level."
+        },
+        {
+          "img": "oic_w_VEL_46.png",
+          "name": "VEL 46",
+          "chip": "SMG",
+          "desc": "Drops before the kitchen."
+        }
+      ],
+      "rules": [
+        [
+          "CLUB",
+          "Melee only at the start: no gun."
+        ]
+      ]
+    },
+    {
+      "sec": "GOLD TROPHY 1 OF 2",
+      "title": "SAFETY'S ON",
+      "rules": [
+        [
+          "GOAL",
+          "Kitchen: 5 enemies, no shots, Hardened+"
+        ],
+        [
+          "PREP",
+          "Grab 2 empty bottles in the lounge."
+        ],
+        [
+          "HOW",
+          "Bottle to disarm, melee at the doorway."
+        ]
+      ],
+      "shot": "oic_price_op.jpg"
+    },
+    {
+      "sec": "GOLD TROPHY 2 OF 2",
+      "title": "CAN'T TOUCH THIS",
+      "rules": [
+        [
+          "GOAL",
+          "Beat Makarov, no hit taken, Veteran+."
+        ],
+        [
+          "PHASES",
+          "Knife bout, then a two-phase fistfight."
+        ],
+        [
+          "HOW",
+          "Parry every lunge, then counter."
+        ]
+      ],
+      "shot": "oic_alley_art.jpg"
+    },
+    {
+      "sec": "THE 2 TROPHIES COMPARED",
+      "title": "WHICH IS HARDER?",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 2,
+          "h": 215,
+          "nm": 26,
+          "sb": 18,
+          "gap": 14,
+          "fit": "ct",
+          "tiles": [
+            {
+              "img": "oic_tr_safety.png",
+              "name": "SAFETY'S ON",
+              "sub": "Kitchen · Hardened+"
+            },
+            {
+              "img": "oic_tr_touch.png",
+              "name": "CAN'T TOUCH THIS",
+              "sub": "Alley · Veteran+"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "FAILS IF",
+              "Safety's On: you fire. Can't Touch This: you get hit."
+            ],
+            [
+              "BOTH",
+              "Gold trophy, 50 Gamerscore each."
+            ],
+            [
+              "HARDER",
+              "Can't Touch This: Veteran and zero hits."
+            ],
+            [
+              "TIP",
+              "Switch difficulty in the pause menu right before each part."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "EASTER EGGS + SECRET TROPHIES",
+      "title": "THE SECRETS",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 300,
+          "nm": 30,
+          "sb": 19,
+          "tiles": [
+            {
+              "img": "oic_select.png",
+              "pos": "50% 50%",
+              "name": "NEW YORK CHASE",
+              "sub": "Official mission select screen"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "CLUB",
+              "A guard does Henry Cavill's arm reload."
+            ],
+            [
+              "CHASE",
+              "The apartment TV looks like GTA 6."
+            ],
+            [
+              "HIDDEN",
+              "Finish the campaign, then on Realism."
+            ],
+            [
+              "NOTE",
+              "No collectibles in this mission."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "sec": "WHAT YOU GET",
+      "title": "THE REWARD",
+      "hero": "oic_card.png",
+      "hero_max": 250,
+      "rules": [
+        [
+          "UNLOCK",
+          "Finish Out in the Cold: the No More Rules Calling Card."
+        ],
+        [
+          "WHEN",
+          "It unlocks the moment the mission ends."
+        ],
+        [
+          "USE IT",
+          "Show it off in Multiplayer and DMZ."
+        ],
+        [
+          "ALL 16",
+          "16 total: 8 Operators, 5 XP tokens, card, screen, emblem."
+        ]
+      ],
+      "hero_w": 980
+    },
+    {
+      "sec": "MISSION VS MULTIPLAYER",
+      "title": "PLAY IT IN MP",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 2,
+          "h": 300,
+          "nm": 26,
+          "sb": 18,
+          "gap": 14,
+          "tiles": [
+            {
+              "img": "mp_rooftops.jpg",
+              "name": "ROOFTOPS",
+              "sub": "6v6 · Hotel Times West"
+            },
+            {
+              "img": "mp_nyc.jpg",
+              "name": "NYC",
+              "sub": "2v2 Gunfight · downtown"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "ROOFTOPS",
+              "Snowy New York hotel roofs: greenhouse, boiler room, patio."
+            ],
+            [
+              "NYC",
+              "Wintry night downtown with a big stage in the middle."
+            ],
+            [
+              "MISSION",
+              "Price's chase runs over the Hotel Times West roof."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "white": "DID YOU GET",
+    "gold": "BOTH TROPHIES?",
+    "sub": "WHICH ONE WAS HARDER FOR YOU?",
+    "save_kicker": "YOUR OUT IN THE COLD CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 GUIDES + META",
+    "cutout": {
+      "img": "cx_skin_price_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com/modernwarfare4/campaign ('close-quarters combat in New York'; 'operator-turned-outlaw Captain Price'); callofduty.com 'Ready for Launch: Multiplayer Maps and Modes' (21.10.2026): Rooftops 6v6 = snow-lined rooftops of New York's 'Hotel Times West' (greenhouse, HVAC, boiler room, patio...), NYC 2v2 Gunfight = wintry night downtown, large stage in the center. Official trophy/achievement texts (Steam list as reported by howtovideogame/IGN/Game8/CoD Wiki): Safety's On = 'Defeat all enemies in the kitchen of Out in the Cold without firing your gun on Hardened or harder' (Gold, 50 G); Can't Touch This = 'Defeat Makarov on Veteran difficulty or higher without getting hit in the alley' (Gold, 50 G). CoD Wiki 'Out in the Cold' (infobox + weapon loadout): mission 2, John Price, New York City, enemies Konni Group / Milena Romanova / Makarov / Nox Club bouncers, next Following Orders, weapons found: Krait P68, .50 GS, VEL 46; multiplayer maps tied to the level: NYC, Rooftops. Tier 2 (walkthroughs, all agree): Game8 (objectives Follow Milena / Locate Makarov / Chase Makarov / Fight Makarov; losing Milena or shooting civilians fails; chase has no gunfights; VEL 46 dropped in the hallway before the kitchen; bottles disarm), KeenGamer (mission 2 of 16, No More Rules calling card, each of the 16 missions has one reward, rewards carry into MP and DMZ), CODEX (melee: block, parry just before the hit, counter; doorway tip), QuestDuo/dotgg (route over the Hotel Times West roof; parry Makarov's knife; nothing missable, missions replayable), Hardcore Gamer (one hit fails Can't Touch This). Images: CoD Wiki file mirror originals: OutInTheCold SelectScreen MW4, Campaign Promo22 MW4 (cropped above the baked-in logos), SafetysOn / CantTouchThis Achievement Images + Trophy Icons, Makarov 2026 Infobox MW4, NoMoreRules CallingCard MW4, Price Reveal MW4 (key art, no logo); weapon renders weapons/mw4; mp_rooftops / mp_nyc official map images (cached); CTA cx_skin_price_default. Secrets (Tier 2, two independent outlets agree: fanboydestroy.com + css3clickchart.com 03.11.2026, vandal 27.10.2026): club guard does the Henry Cavill arm reload (Mission: Impossible - Fallout nod); TV in the apartment during the chase shows a GTA-6-like game screen. Collectibles: none in this mission (CODEX, AFK Times: collectibles only in Following Orders, Stranded, Escape). Secret trophies Hold the Line (finish on any difficulty) and Was It Worth It? (Realism) are hidden (allthings.how, AFK Times). Safety's On prep: 2 empty bottles from the lounge tables; switch difficulty via pause before the part; Can't Touch This = knife bout + two-phase fistfight (Hardcore Gamer). Sprint before jumps (CODEX), jump on roof slides (Game8). Slide 5 image: official Price Operator Default MW4 render (CoD Wiki).",
+  "notes": "Main chat 14.12.2026 (user: 'Mache mir den vollständigen und sehr ausführlichen Post mit vielen visuellen Elementen'), CSI 14.12.: 'out in the cold mw4' 267K +1000%. Explain post -> Tue 15.12. ~10:00 slot. No story spoilers (Milena's fate, the ending and Price's capture left out on purpose). | 14.12. 20:24 user: 'explained how to solve post mit den rewards und geheimen Missionen sowie die Trophäen' -> how-to-solve structure + SECRETS slide. No secret missions exist in this level (told the user). | Verifier 14.12. FAIL (secret trophies overstated, 'no secret mission' unsourced, same Price face on slides 5+9, kicker tight) -> fixed: slide 5 now official Price operator render. | Re-check PASS. Scheduled Tue 15.12. 10:03 Berlin (Metricool id 468396339, uuid -2993904860608574007), QA 0/0, OCR OK, byte check 11/11, playhq/tmp cleaned.",
+  "caption": "How to solve Out in the Cold ❄️ Mission 2 of the Modern Warfare 4 campaign, step by step: the 4 objectives, block vs parry, every weapon you find, both Gold trophies (Safety's On and Can't Touch This), the 2 easter eggs and the No More Rules calling card. Which trophy was harder for you? 👇 Save this for your run!\n#mw4 #mw4campaign #modernwarfare4 #outinthecold #mw4tips",
+  "first_comment": "Safety's On or Can't Touch This: which one took you longer? 👇",
+  "tiktok_title": "Out in the Cold: how to solve it"
+}
