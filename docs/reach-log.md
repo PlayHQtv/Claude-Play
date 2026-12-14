@@ -177,3 +177,4 @@
 
 - 2026-12-14: user approved: build titles back to "Best <weapon> build MW4" (Warzone-targeting test failed: day 3 -14 %). Slot order explain ~10:00 / builds ~18:00 is now a user rule (13.12.).
 - 14.12.2026: Out in the Cold how-to-solve explain post (CSI 267K +1000%), user asked for full detail incl. rewards/secrets/trophies -> Tue 15.12. 10:03.
+- 14.12.2026 (user: plan until Friday, watch the radar's suggestions, Reddit demand): Tue 18:00 Shotzzy classes, Wed 10:00 Slay Drop explained, Wed 18:00 FiNN LMG DMZ build; free trial dropped by the user.

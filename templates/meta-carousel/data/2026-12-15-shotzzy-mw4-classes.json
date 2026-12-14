@@ -1,0 +1,226 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "MULTIPLAYER",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "shotzzy",
+    "shotzzy mw4",
+    "shotzzy loadout"
+  ],
+  "overlap_ok": {
+    "2026-11-21-best-vel46-build-mw4": "different build: Shotzzy's own VEL 46 class from his verified CODMunity profile (CSI 'shotzzy mw4' 253K, user plan 14.12.)",
+    "2026-11-02-best-han86-build-mw4": "different build: Shotzzy's own Han 86 class",
+    "2026-11-10-best-iso-nightshade-build-mw4": "different build: Shotzzy's own ISO Nightshade class",
+    "2026-12-13-mw4-meta-anatomy": "the meta round-up had a different VEL 46 build; this post is Shotzzy's classes"
+  },
+  "cover": {
+    "kicker": "OPTIC TEXAS PRO · MW4",
+    "big": "SHOTZZY'S",
+    "small": "CLASSES",
+    "sub": "HIS 3 MW4 BUILDS, EVERY ATTACHMENT",
+    "gun": "mw4/w_VEL_46.png",
+    "rows": [
+      [
+        "3 CLASSES",
+        "VEL 46 · ISO NIGHTSHADE · HAN 86"
+      ],
+      [
+        "SOURCE",
+        "HIS VERIFIED CODMUNITY PROFILE"
+      ],
+      [
+        "BONUS",
+        "HIS SENS, FOV + BUTTON LAYOUT"
+      ]
+    ],
+    "swipe": "SWIPE FOR HIS BUILDS ›"
+  },
+  "slides": [
+    {
+      "sec": "SHOTZZY'S 3 GUNS COMPARED",
+      "title": "WHICH ONE WHEN",
+      "guns": [
+        {
+          "img": "../../weapons/mw4/w_VEL_46.png",
+          "name": "VEL 46",
+          "chip": "CLOSE RANGE",
+          "gold": true,
+          "desc": "His newest class, updated Oct 30."
+        },
+        {
+          "img": "../../weapons/mw4/w_ISO_Nightshade.png",
+          "name": "ISO Nightshade",
+          "chip": "CLOSE RANGE",
+          "desc": "His other SMG class."
+        },
+        {
+          "img": "../../weapons/mw4/w_Han_86.png",
+          "name": "Han 86",
+          "chip": "VERSATILE",
+          "desc": "His versatile AR class."
+        }
+      ],
+      "rules": [
+        [
+          "SETUP",
+          "1.75 sens · FOV 100 · Default Flipped"
+        ]
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "cls": "SMG · CLOSE RANGE",
+      "white": "VEL",
+      "gold": "46",
+      "img": "mw4/w_VEL_46.png",
+      "apex": "—",
+      "note": "CLOSE RANGE",
+      "code_label": "SHOTZZY · LAST UPDATED",
+      "code": "OCT 30, 2026",
+      "why": "Shotzzy's newest MW4 class",
+      "gun_h": 470,
+      "parts": [
+        [
+          "MUZZLE",
+          "TA TACPRO-56",
+          0.04,
+          0.24
+        ],
+        [
+          "BARREL",
+          "VB-46 SERIES 11",
+          0.13,
+          0.22
+        ],
+        [
+          "UNDERBARREL",
+          "FSS TAC90 GRIP",
+          0.24,
+          0.33
+        ],
+        [
+          "REAR GRIP",
+          "LM COMBAT GRIP",
+          0.6,
+          0.55
+        ],
+        [
+          "STOCK",
+          "VEL 46 EXTENDED",
+          0.95,
+          0.35
+        ]
+      ]
+    },
+    {
+      "cls": "SMG · CLOSE RANGE",
+      "white": "ISO",
+      "gold": "NIGHTSHADE",
+      "img": "mw4/w_ISO_Nightshade.png",
+      "apex": "—",
+      "note": "4 ATTACHMENTS",
+      "code_label": "SHOTZZY · LAST UPDATED",
+      "code": "OCT 23, 2026",
+      "why": "Only 4 attachments: one slot left free",
+      "parts": [
+        [
+          "MUZZLE",
+          "HAEBANG ORC70",
+          0.03,
+          0.36
+        ],
+        [
+          "BARREL",
+          "ZLR CARBON-900",
+          0.16,
+          0.33
+        ],
+        [
+          "UNDERBARREL",
+          "FSS TAC90 GRIP",
+          0.26,
+          0.42
+        ],
+        [
+          "STOCK",
+          "EXP G2-44 STOCK",
+          0.95,
+          0.42
+        ]
+      ]
+    },
+    {
+      "cls": "ASSAULT RIFLE · VERSATILE",
+      "white": "HAN",
+      "gold": "86",
+      "img": "mw4/w_Han_86.png",
+      "apex": "—",
+      "note": "VERSATILE",
+      "code_label": "SHOTZZY · LAST UPDATED",
+      "code": "OCT 26, 2026",
+      "why": "His only AR class, with an optic",
+      "parts": [
+        [
+          "BARREL",
+          "HANBIT LIGHTNING-7 465MM",
+          0.12,
+          0.24
+        ],
+        [
+          "OPTIC",
+          "ZLR TYPE C",
+          0.66,
+          0.17
+        ],
+        [
+          "UNDERBARREL",
+          "FSS FIRELINE GRIP",
+          0.42,
+          0.36
+        ],
+        [
+          "AMMO",
+          "5.56 NATO HIGH VELOCITY",
+          0.58,
+          0.75
+        ],
+        [
+          "REAR GRIP",
+          "FTAC GRIPLORD 80",
+          0.74,
+          0.62
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "WHICH CLASS",
+    "gold": "DO YOU COPY?",
+    "sub": "VEL 46, ISO NIGHTSHADE OR HAN 86?",
+    "save_kicker": "YOUR PRO CLASS CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 META + PRO CLASSES",
+    "cutout": {
+      "img": "cx_skin_dallas_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1 for the builds: Shotzzy's verified CODMunity profile (codmunity.gg/profile/Shotzzy, 'Verified', 'Player for @OpTicTexas'), MW4 loadouts: VEL 46 Close Range (VB-46 Series 11 / TA TacPro-56 / FSS Tac90 Grip / LM Combat Grip / VEL 46 Extended, last updated 30/10/2026), Han 86 Versatile (Hanbit Lightning-7 465mm / FSS Fireline Grip / 5.56 NATO High Velocity / FTAC Griplord 80 / ZLR Type C, 26/10/2026), ISO Nightshade Close Range (ZLR Carbon-900 / Haebang ORC70 / FSS Tac90 Grip / EXP G2-44 Stock, 23/10/2026). The profile FAQ names the VEL 46 (Oct 30) as his latest MW4 update. No build codes are published for these classes, so the code bar shows the last-updated date. Tier 2 settings: thecodlocker.com (read off his stream, Oct 2026): sensitivity 1.75 / 1.75, Default Flipped, swap bumpers On, FOV 100. Images: weapon renders weapons/mw4 (official gunsmith renders, cut out); no photo of Shotzzy (people rule).",
+  "notes": "Main chat 14.12.2026: user plan until Friday (Tue 18:00 build = Shotzzy, CSI 'shotzzy mw4' 253K). Build slot. thecodlocker shows a different VEL 46 from his stream (Fireline/30 Round Mag/U-Turn) -> we use his own CODMunity profile only. | Verifier 14.12. FAIL ('longer fights' = inference) -> 'His versatile AR class.', caption fixed, cover bonus row precise. | Re-check PASS. Scheduled Tue 15.12. 17:57 (Metricool 468487996), QA 0/0, OCR OK, byte check 6/6, tmp cleaned.",
+  "caption": "Shotzzy's MW4 classes 🎯 The OpTic Texas pro's 3 Modern Warfare 4 builds from his verified CODMunity profile: VEL 46 and ISO Nightshade for close range, Han 86 as his versatile AR, every attachment marked, plus his sensitivity and button layout. Which class do you copy? Comment below 👇 Save this for your next match!\n#mw4 #shotzzy #mw4loadout #optictexas #mw4classes",
+  "first_comment": "VEL 46, ISO Nightshade or Han 86: which Shotzzy class are you copying? 👇",
+  "tiktok_title": "Shotzzy's MW4 classes"
+}

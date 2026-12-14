@@ -1,0 +1,144 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "DMZ",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "finn lmg",
+    "best finn lmg build",
+    "finn lmg dmz"
+  ],
+  "overlap_ok": {
+    "2026-11-24-best-lmg-mw4": "LMG round-up before Season 1 Reloaded; this is the dedicated FiNN DMZ build (CODMunity DMZ long range #3, Absolute Meta, Dec 3)",
+    "2026-12-11-type-73-apex-build-mw4": "Type 73 only appears as a comparison row",
+    "2026-11-27-best-type-73-build-mw4": "Type 73 only appears as a comparison row",
+    "2026-12-14-mw4-weapon-unlocks": "the unlock-levels list (draft) only names the FiNN's unlock level; this is its build"
+  },
+  "cover": {
+    "kicker": "DMZ · ABSOLUTE META",
+    "big": "BEST FINN LMG",
+    "small": "BUILD MW4",
+    "sub": "THE TOP LMG IN DMZ RIGHT NOW",
+    "gun": "mw4/w_FiNN_LMG.png",
+    "rows": [
+      [
+        "DMZ RANK",
+        "#3 LONG RANGE, TOP LMG"
+      ],
+      [
+        "COMPARED",
+        "VS TYPE 73 + APOC-338"
+      ],
+      [
+        "BUILD CODE",
+        "READY TO COPY"
+      ]
+    ],
+    "swipe": "SWIPE FOR THE BUILD ›"
+  },
+  "slides": [
+    {
+      "sec": "DMZ LONG RANGE META · DEC 3",
+      "title": "WHICH LMG IN DMZ",
+      "guns": [
+        {
+          "img": "../../weapons/mw4/w_FiNN_LMG.png",
+          "name": "FiNN LMG",
+          "chip": "#3",
+          "gold": true,
+          "desc": "Top LMG: 4% pick rate."
+        },
+        {
+          "img": "../../weapons/mw4/w_Type_73.png",
+          "name": "Type 73",
+          "chip": "#12",
+          "desc": "Second LMG: 2.2% pick rate."
+        },
+        {
+          "img": "../../weapons/mw4/w_APOC338.png",
+          "name": "APOC-338",
+          "chip": "#14",
+          "desc": "Third LMG: 1.8% pick rate."
+        }
+      ],
+      "rules": [
+        [
+          "RANK",
+          "Behind only the M4 + Patriot XMR."
+        ]
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "cls": "LMG · DMZ LONG RANGE",
+      "white": "FINN",
+      "gold": "LMG",
+      "img": "mw4/w_FiNN_LMG.png",
+      "apex": "—",
+      "note": "LONG RANGE",
+      "code": "L03-VJYFT-FR2S1-1",
+      "why": "Absolute Meta in DMZ · weapon level 51",
+      "parts": [
+        [
+          "MUZZLE",
+          "XRK MIL-TAC SUPPRESSOR",
+          0.03,
+          0.25
+        ],
+        [
+          "UNDERBARREL",
+          "BRUEN RENEGADE GRIP",
+          0.33,
+          0.5
+        ],
+        [
+          "OPTIC",
+          "KV CORSAC HOLO",
+          0.6,
+          0.22
+        ],
+        [
+          "MAGAZINE",
+          "150 ROUND BOX MAG",
+          0.6,
+          0.75
+        ],
+        [
+          "REAR GRIP",
+          "FTAC R7 WRAP",
+          0.73,
+          0.72
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "FINN OR",
+    "gold": "TYPE 73?",
+    "sub": "WHICH LMG DO YOU TAKE INTO DMZ?",
+    "save_kicker": "YOUR DMZ LMG CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 DMZ + META",
+    "cutout": {
+      "img": "cx_skin_coffey_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1 data source: codmunity.gg/best-loadouts/mw4-dmz/long-range (Last Updated 03/12/2026): #1 M4 19.4%, #2 Patriot XMR 7.6%, #3 FiNN LMG 4% pick: XRK Mil-Tac Suppressor (Muzzle), KV Corsac Holo (Optic), FTAC R7 Wrap (Rear Grip), 150 Round Box Mag (Magazine), Bruen Renegade Grip (Underbarrel), code L03-VJYFT-FR2S1-1; #12 Type 73 2.2%, #14 APOC-338 1.8% (the only other LMGs in the list). codmunity.gg/weapon/mw4/finn-lmg: 'Modern Warfare 4 · DMZ: Long Range Absolute Meta'; build L03-VJYFT-FR2S1-1 'Weapon Level for this loadout 51'. Images: official gunsmith renders weapons/mw4 (cut out). CTA Coffey default operator.",
+  "notes": "Main chat 14.12.2026: user plan, Wed 18:00 build slot 'Du entscheidest' -> FiNN LMG DMZ (no dedicated FiNN post yet, DMZ Absolute Meta). Title rule 'Best <weapon> build MW4'. | Verifier PASS. Scheduled Wed 16.12. 18:04 (Metricool 468542385), QA 0/0, OCR OK, byte check 4/4, tmp cleaned.",
+  "caption": "Best FiNN LMG build MW4 🔥 The FiNN is the top LMG in the DMZ long range meta right now: third overall behind the M4 and Patriot XMR, ahead of the Type 73 and APOC-338. Every attachment is marked, build code inside. FiNN or Type 73, which LMG do you take into DMZ? 👇 Save this for your next deploy!\n#mw4 #mw4dmz #dmz #dmzloadout #finnlmg",
+  "first_comment": "FiNN LMG or Type 73: which one do you run in DMZ? 👇",
+  "tiktok_title": "Best FiNN LMG build MW4"
+}
