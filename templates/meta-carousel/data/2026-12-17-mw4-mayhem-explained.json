@@ -1,0 +1,200 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "CAMPAIGN",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "mayhem mw4",
+    "skeet shooting",
+    "mayhem walkthrough"
+  ],
+  "cover": {
+    "bleed": "may_cover.jpg",
+    "bleed_top": 620,
+    "kicker": "MW4 CAMPAIGN · MISSION 1",
+    "big": "MAYHEM",
+    "small": "EXPLAINED",
+    "stamp": "HOW TO SOLVE · TROPHY · SECRETS",
+    "swipe": "SWIPE FOR THE FULL GUIDE ›",
+    "big_max": 860
+  },
+  "slides": [
+    {
+      "sec": "MISSION 1 · PARK · SOUTH KOREA",
+      "title": "HOW TO SOLVE IT",
+      "shot": "may_street.jpg",
+      "rules": [
+        [
+          "1 STORE",
+          "Shop with Dunn, then pay the cashier."
+        ],
+        [
+          "2 STADIUM",
+          "Follow your squad into the stadium."
+        ],
+        [
+          "3 CONVOY",
+          "Stay prone and hide. Spotted = failed."
+        ],
+        [
+          "4 TUNNEL",
+          "Push the fuel truck, then fire the RPG."
+        ]
+      ]
+    },
+    {
+      "sec": "WHAT YOU FIGHT WITH",
+      "title": "YOUR WEAPONS",
+      "guns": [
+        {
+          "img": "../../weapons/mw4/w_Han_86.png",
+          "name": "Han 86",
+          "chip": "START",
+          "gold": true,
+          "desc": "Your starting rifle."
+        },
+        {
+          "img": "../../weapons/mw4/w_SANG_9mm.png",
+          "name": "SANG 9mm",
+          "chip": "START",
+          "desc": "Your starting pistol."
+        },
+        {
+          "img": "../../weapons/mw4/w_Kastov_762.png",
+          "name": "Kastov 762",
+          "chip": "FOUND",
+          "desc": "Picked up during the mission."
+        },
+        {
+          "img": "../../weapons/mw4/w_PPSh41.png",
+          "name": "PPSh-41",
+          "chip": "FOUND",
+          "desc": "Picked up during the mission."
+        }
+      ],
+      "rules": [
+        [
+          "ALSO",
+          "Mosin-Nagant + the RPG-8 for the end."
+        ]
+      ]
+    },
+    {
+      "sec": "SILVER TROPHY",
+      "title": "SKEET SHOOTING",
+      "shot": "may_skeet.jpg",
+      "rules": [
+        [
+          "GOAL",
+          "10 paratroopers down before they land."
+        ],
+        [
+          "WHERE",
+          "The stadium field, first big fight."
+        ],
+        [
+          "HOW",
+          "Semi-auto or short bursts, look up early."
+        ],
+        [
+          "MISSED?",
+          "Pause and load the last checkpoint."
+        ]
+      ]
+    },
+    {
+      "sec": "THE STORE · EASTER EGGS",
+      "title": "THE SECRETS",
+      "shot": "may_squad.jpg",
+      "rules": [
+        [
+          "RAMEN",
+          "Dunn throws you a ramen cup. Catch it!"
+        ],
+        [
+          "CATCH",
+          "He might joke about your spidey-sense."
+        ],
+        [
+          "MEDICINE",
+          "Ju Kwon needs the stomach medicine."
+        ],
+        [
+          "CHOICES",
+          "Your answers don't change the story."
+        ]
+      ]
+    },
+    {
+      "sec": "WHAT YOU GET",
+      "title": "THE REWARD",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 2,
+          "h": 300,
+          "nm": 26,
+          "sb": 18,
+          "gap": 14,
+          "tiles": [
+            {
+              "img": "cx_skin_cho_default.png",
+              "fit": "ct",
+              "name": "CHO",
+              "sub": "Base Operator"
+            },
+            {
+              "img": "mp_silkworm.jpg",
+              "name": "SILKWORM",
+              "sub": "This mission's MP map"
+            }
+          ]
+        },
+        {
+          "rules": [
+            [
+              "UNLOCK",
+              "Finish Mayhem: the Cho Base Operator."
+            ],
+            [
+              "USE IT",
+              "In Multiplayer and DMZ."
+            ],
+            [
+              "MP MAP",
+              "Silkworm, also set in South Korea."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "white": "DID YOU GET",
+    "gold": "SKEET SHOOTING?",
+    "sub": "CATCH THE RAMEN OR LET IT DROP?",
+    "save_kicker": "YOUR MAYHEM CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 GUIDES + META",
+    "cutout": {
+      "img": "cx_skin_dunn_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: Official trophy text 'Kill 10 paratroopers in Mayhem before they hit the ground' (Steam list via CoD Wiki/IGN/Game8; Silver, 50 G). CoD Wiki 'Mayhem (level)': mission 1, Park Hyun-Jun, Hajin, South Korea; starting loadout Han 86 + Sang 9mm; found in level Kastov 762, PPSh-41, Sang 9mm, Mosin-Nagant, RPG-8; multiplayer map Silkworm; trivia: Dunn throws a ramen cup, catching it triggers a unique animation and lines about Park's spidey-sense; next mission Out in the Cold. callofduty.com launch maps blog: Silkworm = 'dense, urban South Korean shopping district', 6v6. Tier 2: Game8 (4 objectives: Help Dunn at the Convenience Store, Go to the Stadium, Find the Convoy's Origin, Destroy the Tunnel; pay the cashier; prone behind parked cars; RPG at the fuel truck; reward Cho), dotgg/KeenGamer (dialogue choices don't change the story, stomach medicine for Ju Kwon, Cho Base Operator usable in MP and DMZ, no collectibles), VGTimes (spotted during the stealth part = mission failure), allthings.how (semi-auto/short bursts, look up right away, load last checkpoint, any difficulty). Images: CoD Wiki originals Campaign Promo3/Promo6 MW4 (cropped above the baked-in logos), SkeetShooting Achievement Image MW4, ROK US Marines Korea MW4; weapon renders weapons/mw4; Cho + Dunn official operator renders; mp_silkworm official map image (cached). Silkworm official blurb (MW4 MP blog 21.08.): South Korean shopping district, convenience store, gaming den and central subway entrance.",
+  "notes": "Main chat 14.12.2026: user plan, Thu 17.12. 10:00 explain = campaign mission 1 Mayhem (Out in the Cold format worked; user wants explain + rewards + secrets + trophies). No story spoilers (blast casualties left out). | Verifier 15.12. FAIL (spidey line is randomized; Silkworm tile read as reward) -> fixed. Scheduled Metricool Thu 17.12.2026 10:06 Europe/Berlin (TikTok, id 468593899); verifier PASS; byte check 7/7 OK; Cloudinary tmp deleted.",
+  "caption": "Mayhem explained 💥 Mission 1 of the Modern Warfare 4 campaign, step by step: the 4 objectives, every weapon you get, how to earn Skeet Shooting (10 paratroopers before they land), the ramen easter egg in the store and the Cho Operator reward. Did you catch the ramen? 👇 Save this for your run!\n#mw4 #mw4campaign #modernwarfare4 #mw4mayhem #mw4tips",
+  "first_comment": "Skeet Shooting: first try or did it take a few checkpoints? 👇",
+  "tiktok_title": "Mayhem: how to solve it"
+}

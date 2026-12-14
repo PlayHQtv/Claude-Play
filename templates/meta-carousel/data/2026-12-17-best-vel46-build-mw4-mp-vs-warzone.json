@@ -1,0 +1,179 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "MP + WARZONE",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "vel 46 warzone build",
+    "vel 46 multiplayer vs warzone",
+    "vel 46 sniper support"
+  ],
+  "overlap_ok": {
+    "2026-11-21-best-vel46-build-mw4": "user OK 14.12.: 'VEL 46 MP vs Warzone' (CSI 'vel 46 build mw4' 843K); the Warzone build was never shown",
+    "2026-12-13-mw4-meta-anatomy": "the MP build is shown again only as the comparison side of MP vs Warzone (user OK 14.12.)",
+    "2026-12-15-shotzzy-mw4-classes": "Shotzzy's own VEL 46 is a different build"
+  },
+  "cover": {
+    "kicker": "SAME GUN, TWO BUILDS",
+    "big": "BEST VEL 46",
+    "small": "BUILD MW4",
+    "sub": "MULTIPLAYER VS WARZONE",
+    "gun": "mw4/w_VEL_46.png",
+    "rows": [
+      [
+        "MULTIPLAYER",
+        "VERSATILE · ABSOLUTE META"
+      ],
+      [
+        "WARZONE",
+        "SNIPER SUPPORT · META TIER"
+      ],
+      [
+        "BUILD CODES",
+        "BOTH READY TO COPY"
+      ]
+    ],
+    "swipe": "SWIPE FOR BOTH BUILDS ›"
+  },
+  "slides": [
+    {
+      "sec": "VEL 46 · MULTIPLAYER VS WARZONE",
+      "title": "WHAT CHANGES",
+      "rules": [
+        [
+          "ROLE",
+          "MP: versatile. Warzone: sniper support."
+        ],
+        [
+          "TIER",
+          "MP: Absolute Meta. WZ: Meta, #5."
+        ],
+        [
+          "SAME",
+          "Both use the VB-46 Series 11 barrel."
+        ],
+        [
+          "KEY SWAP",
+          "MP: Snap Apex. WZ: 60 Round Drum."
+        ]
+      ],
+      "shot": "vel_ka.jpg"
+    }
+  ],
+  "anatomy": [
+    {
+      "cls": "MULTIPLAYER · VERSATILE",
+      "white": "VEL",
+      "gold": "46",
+      "img": "mw4/w_VEL_46.png",
+      "code": "S03-43QCD-D4EP7-KU11",
+      "apex": "VEL 46 SNAP",
+      "note": "MULTIPLAYER",
+      "why": "Absolute Meta · weapon level 60",
+      "gun_h": 470,
+      "parts": [
+        [
+          "MUZZLE",
+          "FSS CRACKDOWN",
+          0.04,
+          0.24
+        ],
+        [
+          "BARREL",
+          "VB-46 SERIES 11",
+          0.13,
+          0.22
+        ],
+        [
+          "UNDERBARREL",
+          "FSS TAC90 GRIP",
+          0.24,
+          0.33
+        ],
+        [
+          "AMMO",
+          "4.6X30MM OVERPRESSURED",
+          0.53,
+          0.82
+        ],
+        [
+          "REAR GRIP",
+          "SAKIN RUBBER GRIP",
+          0.6,
+          0.55
+        ]
+      ]
+    },
+    {
+      "cls": "WARZONE · SNIPER SUPPORT",
+      "white": "VEL",
+      "gold": "46",
+      "img": "mw4/w_VEL_46.png",
+      "code": "S03-3K9Y5-K3HJT-KW11",
+      "apex": "—",
+      "note": "WARZONE",
+      "why": "Meta tier · #5 in the Warzone ranking",
+      "gun_h": 470,
+      "parts": [
+        [
+          "MUZZLE",
+          "XRK HERDER 40",
+          0.04,
+          0.24
+        ],
+        [
+          "BARREL",
+          "VB-46 SERIES 11",
+          0.13,
+          0.22
+        ],
+        [
+          "REAR GRIP",
+          "V46 R-SKEL GRIP",
+          0.6,
+          0.55
+        ],
+        [
+          "AMMO",
+          "4.6X30MM HIGH VELOCITY",
+          0.47,
+          0.66
+        ],
+        [
+          "MAGAZINE",
+          "60 ROUND DRUM",
+          0.56,
+          0.95
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "MP OR",
+    "gold": "WARZONE?",
+    "sub": "WHERE DO YOU RUN THE VEL 46?",
+    "save_kicker": "YOUR VEL 46 CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 + WARZONE META",
+    "cutout": {
+      "img": "cx_skin_ghost_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 2 data source codmunity.gg/weapon/mw4/vel-46: 'As of 04/12/2026 (Season 1), the VEL 46 ranks #5 in the Warzone meta ranking, in the Meta tier. Its pick rate is 5.7%. Its top build (Sniper Support) uses XRK Herder 40, VB-46 Series 11, 60 Round Drum, V46 R-Skel Grip, and 4.6x30mm High Velocity', build code S03-3K9Y5-K3HJT-KW11 (Muzzle/Barrel/Magazine/Rear Grip/Ammunition). MP: Versatile build Absolute Meta, Multiplayer pick rate 8.3%, build code S03-43QCD-D4EP7-KU11, weapon level 60, attachments FSS Crackdown, VB-46 Series 11, FSS Tac90 Grip, 4.6x30mm Overpressured, Sakin Rubber Grip, VEL 46 Snap Apex (as verified for the 13.12. meta anatomy post, codmunity 02.12.). Images: official gunsmith render (weapons/mw4), official Season 1 key art ka_s1_bp_wide (cached, cropped), CTA Ghost default operator.",
+  "notes": "Main chat 14.12.2026: user picked 'VEL 46 MP vs Warzone' for a build slot -> Thu 17.12. ~18:00 (Shotzzy with his own VEL on Tue, two days apart). Scheduled Metricool Thu 17.12.2026 17:53 Europe/Berlin (TikTok, id 468593990); verifier PASS; byte check 5/5 OK; Cloudinary tmp deleted.",
+  "caption": "Best VEL 46 build MW4 ⚔️ Same SMG, two jobs: the Absolute Meta Multiplayer build with the VEL 46 Snap Apex vs the Warzone sniper support build with the 60 Round Drum. Both build codes inside, every attachment marked, plus what changes between them. Where do you run the VEL 46? 👇 Save this for your next match!\n#mw4 #warzone #vel46 #mw4loadout #warzoneloadout",
+  "first_comment": "VEL 46: Multiplayer or Warzone build? 👇",
+  "tiktok_title": "Best VEL 46 build MW4: MP vs Warzone"
+}
