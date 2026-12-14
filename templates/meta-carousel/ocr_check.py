@@ -33,6 +33,15 @@ def ocr(path, codes=False):
     for psm in ('11', '6'):
         r = subprocess.run(['tesseract', path, '-', '--psm', psm, '-l', 'eng'], capture_output=True, text=True)
         out.append(r.stdout)
+    # 3rd pass (14.12.2026): overlapping horizontal bands. A bright photo on part of the slide can make Tesseract's
+    # page layout drop clearly legible lines elsewhere (Slay Drop cover kicker); per-band reads still need real legibility.
+    import cv2
+    img = cv2.imread(path)
+    for i, y in enumerate(range(0, img.shape[0], 240)):
+        band = f'/tmp/_ocrb_{os.getpid()}_{os.path.basename(path)}_{i}.png'
+        cv2.imwrite(band, img[y:y + 360])
+        r = subprocess.run(['tesseract', band, '-', '--psm', '6', '-l', 'eng'], capture_output=True, text=True)
+        os.remove(band); out.append(r.stdout)
     if codes:  # 2x upscale + code alphabet only: build codes in the bold display font
         import cv2
         big = f'/tmp/_ocr_{os.getpid()}_{os.path.basename(path)}.png'

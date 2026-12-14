@@ -69,7 +69,7 @@ def anatomy(a, d):
             + f'<img class="agun" src="/weapons/{a["img"]}" style="left:{ix:.0f}px;top:{iy:.0f}px;width:{iw:.0f}px">'
             + '<svg width="1080" height="1440" style="position:absolute;left:0;top:0;z-index:3;pointer-events:none">' + ''.join(svg) + '</svg>' + boxes
             + f'<div class="hud bar" style="position:absolute;left:50px;width:885px;top:{bar_y}px;height:110px;display:flex;align-items:center;gap:24px;padding:0 28px;z-index:4">'
-            + apex + f'<div style="text-align:right"><small>{E(a.get("note", "BUILD"))} · CODE</small><b>{E(a["code"])}</b></div></div>')
+            + apex + f'<div style="text-align:right"><small>{E(a.get("code_label", a.get("note", "BUILD") + " · CODE"))}</small><b>{E(a["code"])}</b></div></div>')
     return S1.page(body, {**d, 'footer': ''})
 
 
