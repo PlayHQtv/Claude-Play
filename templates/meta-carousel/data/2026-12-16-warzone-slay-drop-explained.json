@@ -53,12 +53,12 @@
     {
       "sec": "HOLIDAY GIFT CRATES",
       "title": "WHAT'S INSIDE",
-      "hero": "ev_klaus_cover.jpg",
-      "hero_max": 380,
+      "hero": "ev_klaus.png",
+      "hero_max": 430,
       "rules": [
         [
           "SPECIALIST",
-          "All base perks, no Elite perks."
+          "Can be inside a gift."
         ],
         [
           "CLASSIFIED",
@@ -71,6 +71,30 @@
         [
           "NAUGHTY",
           "Or an explosive surprise. Stay sharp."
+        ]
+      ],
+      "hero_w": 980
+    },
+    {
+      "sec": "THE TWO BIG PRIZES",
+      "title": "WHY YOU WANT ONE",
+      "shot": "sd_spec.jpg",
+      "rules": [
+        [
+          "SPECIALIST",
+          "Every base perk, but no Elite perks."
+        ],
+        [
+          "MORE",
+          "2+ Specialists can drop in one match."
+        ],
+        [
+          "CLASSIFIED",
+          "1 of 4 MW4 guns that beat their class."
+        ],
+        [
+          "CARRY IT",
+          "Specialist + UAV, but your area shows."
         ]
       ]
     },
@@ -96,6 +120,29 @@
           "Many gifts: Specialist, guns or boom."
         ]
       ]
+    },
+    {
+      "sec": "WAR ON CHRISTMAS · ALSO LIVE",
+      "title": "MORE IN WARZONE",
+      "shot": "sd_talon.jpg",
+      "rules": [
+        [
+          "SNOWBALLS",
+          "Loot coolers, throw them like knives."
+        ],
+        [
+          "SNOW",
+          "Melting snow patches across Hajin."
+        ],
+        [
+          "FREE PASS",
+          "JAK 12, ZLR Talonhawk, M16 Burst."
+        ],
+        [
+          "PREMIUM",
+          "The Klaus Operator."
+        ]
+      ]
     }
   ],
   "cta": {
@@ -115,9 +162,9 @@
       "hide_br": 1
     }
   },
-  "source": "Tier 1: Raven Warzone Season 1 Reloaded patch notes (callofduty.com, 02.12.2026): Slay Drop = new Public Event, 'A festively wrapped aircraft will airdrop multiple Holiday Gift Crates into the field', 'potential to contain highly coveted rewards such as Specialist and Classified Weapons', more than one Specialist possible, 'chance to reveal some naughty surprises', 'There might even be a Weapon Camo', 'enabled two weeks after the launch of Season 01 Reloaded' (launch Dec 2 -> Dec 16). CoD blog Season 1 Reloaded (01.12.): Slay Drop occurs 'across all maps in Core Battle Royale and Resurgence', 'a more explosive gift raining down'; Scheduled Operations: Dec 16 'Seasonal Supply Crates are dropping in Hajin ... Claim the high-tier loot... or trigger a naughty surprise'. Raven Warzone Season 1 patch notes (05.-19.11.): Specialist = 'all base perks', 'will not include elite perks'; Supply Drop = multiple crates, each 'enough loot to fully equip one player'; Specialist Drop = 'A single Specialist Crate', 'enough Specialist rewards to equip an entire squad'; Classified Weapon = 'A single Classified Weapon Crate', 'one of four powerful weapons', 'significantly outperform others in their respective classes', carrying it grants Specialist + persistent UAV but 'reveals the holder's general location'. Images: official Season 1 Reloaded blog images MW4-S1RELOADED-ANNOUNCEMENT-015/016/017 (cropped above the baked-in logos), official War on Christmas Klaus key art ev_klaus_cover (cached; Klaus = Premium Track Operator of the War on Christmas Event Pass, patch notes 02.12.), CTA Hunter Killer operator.",
-  "notes": "Main chat 14.12.2026: user plan (Wed 10:00 explain = Slay Drop on event day). Radar 14.12. warns: exact start time unknown -> wording 'Dec 16' only from the official 'two weeks after' + Scheduled Ops date; no time given. | Verifier 14.12. FAIL (snow sniper art is not event art; Classified wording) -> Klaus event art, row fixed, shots cropped 1920x800 for margin. | Re-check PASS. Scheduled Wed 16.12. 09:58 (Metricool 468542311), QA 0/0, OCR OK, byte check 5/5, tmp cleaned.",
-  "caption": "Slay Drop explained 🎁 The new Warzone Public Event: a festive plane drops several Holiday Gift Crates in Core Battle Royale and Resurgence. Inside: Specialist, Classified Weapons, maybe a weapon camo, or an explosive surprise. Here's how it compares to Supply Drop, Specialist Drop and Classified Weapon. Nice or naughty, what did you get? 👇 Save this for your next drop!\n#warzone #mw4 #slaydrop #warzonetips #warzoneevent",
+  "source": "Tier 1: Raven Warzone Season 1 Reloaded patch notes (callofduty.com, 02.12.2026): Slay Drop = new Public Event, 'A festively wrapped aircraft will airdrop multiple Holiday Gift Crates into the field', 'potential to contain highly coveted rewards such as Specialist and Classified Weapons', more than one Specialist possible, 'chance to reveal some naughty surprises', 'There might even be a Weapon Camo', 'enabled two weeks after the launch of Season 01 Reloaded' (launch Dec 2 -> Dec 16). CoD blog Season 1 Reloaded (01.12.): Slay Drop occurs 'across all maps in Core Battle Royale and Resurgence', 'a more explosive gift raining down'; Scheduled Operations: Dec 16 'Seasonal Supply Crates are dropping in Hajin ... Claim the high-tier loot... or trigger a naughty surprise'. Raven Warzone Season 1 patch notes (05.-19.11.): Specialist = 'all base perks', 'will not include elite perks'; Supply Drop = multiple crates, each 'enough loot to fully equip one player'; Specialist Drop = 'A single Specialist Crate', 'enough Specialist rewards to equip an entire squad'; Classified Weapon = 'A single Classified Weapon Crate', 'one of four powerful weapons', 'significantly outperform others in their respective classes', carrying it grants Specialist + persistent UAV but 'reveals the holder's general location'. Images: official Season 1 Reloaded blog images MW4-S1RELOADED-ANNOUNCEMENT-015/016/017 (cropped above the baked-in logos), official War on Christmas Klaus key art ev_klaus_cover (cached; Klaus = Premium Track Operator of the War on Christmas Event Pass, patch notes 02.12.), CTA Hunter Killer operator. Added 16.12.: Warzone Season 1 patch notes (19.11.): Classified Weapon: carrying 'grants Specialist and a persistent UAV effect, but reveals the holder's general location to enemies'. Season 1 Reloaded patch notes (02.12.): Snowballs = 'Lethal Equipment item found in Snowball Coolers', 'function similarly to Throwing Knives but have a larger reserve capacity'; Ground Snow = 'Patches of melting snow ... throughout the map ... Hajin'; Event Pass free rewards incl. JAK 12 Shotgun and ZLR Talonhawk Melee, Premium Track unlocks the Klaus Operator; blog: free track incl. M16 Burst Apex Attachment. Images added: official Season 1 Reloaded blog Specialist patch art (s1r_011c, cropped), official ZLR Talonhawk promo (cropped above the logo).",
+  "notes": "Main chat 14.12.2026: user plan (Wed 10:00 explain = Slay Drop on event day). Radar 14.12. warns: exact start time unknown -> wording 'Dec 16' only from the official 'two weeks after' + Scheduled Ops date; no time given. | Verifier 14.12. FAIL (snow sniper art is not event art; Classified wording) -> Klaus event art, row fixed, shots cropped 1920x800 for margin. | Re-check PASS. Scheduled Wed 16.12. 09:58 (Metricool 468542311), QA 0/0, OCR OK, byte check 5/5, tmp cleaned. | 16.12. 06:40 user: 'Mehr Inhalt. Folie 3 unscharf' -> slide 3 hero now ev_klaus.png (1020x1440 portrait, downscaled = sharp), +2 slides (Specialist/Classified prizes on official Specialist patch art s1r_011c; War on Christmas extras on official ZLR Talonhawk promo cropped above logo).",
+  "caption": "Slay Drop explained 🎁 The new Warzone Public Event: a festive plane drops several Holiday Gift Crates in Core Battle Royale and Resurgence. Inside: Specialist, Classified Weapons, maybe a weapon camo, or an explosive surprise. Plus how it compares to Supply Drop, Specialist Drop and Classified Weapon, and what else War on Christmas brings to Warzone. Nice or naughty, what did you get? 👇 Save this for your next drop!\n#warzone #mw4 #slaydrop #warzonetips #warzoneevent",
   "first_comment": "First Slay Drop gift: Specialist, Classified Weapon or boom? 👇",
   "tiktok_title": "Slay Drop explained"
 }
