@@ -18,7 +18,8 @@
     "2026-11-08-best-wz55-striga-build-mw4": "Multiplayer builds from launch (S04-697YD/8V3VY); this is the new DMZ close range build S04-AUYBZ-5A471-1 (CODMunity DMZ close range #2, 11.12.)",
     "2026-11-08-best-smg-mw4-season-1": "SMG round-up at launch, MP codes only",
     "2026-11-16-best-warzone-loadout": "Warzone Striga build S04-AUXZ6, not DMZ",
-    "2026-12-17-best-vel46-build-mw4-mp-vs-warzone": "VEL 46 only appears as a comparison row"
+    "2026-12-17-best-vel46-build-mw4-mp-vs-warzone": "VEL 46 only appears as a comparison row",
+    "2026-12-14-mw4-weapon-unlocks": "the unlock-levels list (draft) only names the Striga's unlock level; this is its DMZ build"
   },
   "cover": {
     "kicker": "DMZ · CLOSE RANGE META",
@@ -58,7 +59,7 @@
           "name": "WZ.55 Striga",
           "chip": "#2",
           "gold": true,
-          "desc": "Silenced build: 4.3% pick rate."
+          "desc": "Second SMG: 4.3% pick rate."
         },
         {
           "img": "../../weapons/mw4/w_PPSh41.png",
