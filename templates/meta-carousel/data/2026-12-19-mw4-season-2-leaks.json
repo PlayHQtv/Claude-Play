@@ -1,0 +1,217 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "SEASON 2",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "mw4 season 2",
+    "season 2 leaks",
+    "season 2 release date"
+  ],
+  "overlap_ok": {
+    "2026-12-12-mw4-ranked-explained": "Ranked is one slide of a Season 2 roundup (new: Season 2 timing, Warzone Ranked)"
+  },
+  "cover": {
+    "bleed": "ds_infil.jpg",
+    "bleed_top": 620,
+    "kicker": "LEAKS + EVERYTHING WE KNOW",
+    "big": "MW4",
+    "small": "SEASON 2",
+    "stamp": "NOT OFFICIAL · LEAKS + ESTIMATES",
+    "swipe": "SWIPE FOR THE LEAKS ›",
+    "big_max": 860
+  },
+  "slides": [
+    {
+      "sec": "RELEASE DATE · ESTIMATE, NOT OFFICIAL",
+      "title": "WHEN IT DROPS",
+      "shot": "s2_x01.jpg",
+      "rules": [
+        [
+          "EXPECTED",
+          "Jan 6 or 7, 2027."
+        ],
+        [
+          "WHY",
+          "Resupply Run X01 ends on Jan 5."
+        ],
+        [
+          "IW SAID",
+          "Right at the top of the year."
+        ],
+        [
+          "TIME",
+          "Usually 9 AM PT = 18:00 CET."
+        ]
+      ]
+    },
+    {
+      "sec": "DMZ · CONFIRMED ON VIDEO",
+      "title": "RUSSIA IS COMING",
+      "shot": "s2_map.jpg",
+      "rules": [
+        [
+          "MAP",
+          "Hajin pushes north into Russia."
+        ],
+        [
+          "SIZE",
+          "Biggest expansion IW has done."
+        ],
+        [
+          "MODES",
+          "Grows in DMZ and Warzone."
+        ],
+        [
+          "PVE",
+          "Neutral deploy comes with it."
+        ]
+      ]
+    },
+    {
+      "sec": "DMZ · LEAKED, NOT CONFIRMED",
+      "title": "LEAKED ORDERS",
+      "shot": "s2_gas.jpg",
+      "rules": [
+        [
+          "ORDER 1",
+          "Exfil before the bio sample is lost."
+        ],
+        [
+          "ORDER 2",
+          "Hack a UAV tower while sedated."
+        ],
+        [
+          "ORDER 3",
+          "Red Russian phones, then a Dynamic Op."
+        ],
+        [
+          "PLACES",
+          "Oilrig, Gorod, Milla, Trefoil, Pyramiden."
+        ]
+      ]
+    },
+    {
+      "sec": "WARZONE · SEASON 2",
+      "title": "WHAT'S NEW",
+      "shot": "s2_wz.jpg",
+      "rules": [
+        [
+          "VONDEL",
+          "Returns as a Resurgence map."
+        ],
+        [
+          "PRIVATE",
+          "Private Match comes back."
+        ],
+        [
+          "STATS",
+          "Combat Record + Leaderboards open."
+        ],
+        [
+          "DRONE",
+          "Grabber Drone lifts downed enemies."
+        ]
+      ]
+    },
+    {
+      "sec": "MULTIPLAYER + WARZONE",
+      "title": "RANKED PLAY",
+      "hero": "cx_skin_cdlmale_cdlhome.png",
+      "hero_w": 980,
+      "hero_max": 420,
+      "rules": [
+        [
+          "MODES",
+          "Ranked for MP and Warzone."
+        ],
+        [
+          "TEAM",
+          "Built with Treyarch and Raven."
+        ],
+        [
+          "PRESEASON",
+          "Live now: 4v4 with CDL rules."
+        ],
+        [
+          "START",
+          "Day 1 or mid-season: unknown."
+        ]
+      ]
+    },
+    {
+      "sec": "WEAPONS · LEAKED, NOT CONFIRMED",
+      "title": "RUMORED GUNS",
+      "shot": "s2_guns.jpg",
+      "rules": [
+        [
+          "AR",
+          "TAQ-56, CR-19 with an Apex."
+        ],
+        [
+          "SMG",
+          "ISO Caster, PM-9, Fennec 45."
+        ],
+        [
+          "HEAVY",
+          "Warden shotgun, M51 LMG."
+        ],
+        [
+          "MORE",
+          "Sahara 300, MORS, Serpent, knife."
+        ]
+      ]
+    },
+    {
+      "sec": "RUMORS · NOT CONFIRMED",
+      "title": "MORE TO COME",
+      "shot": "s2_ops.jpg",
+      "rules": [
+        [
+          "OPERATOR",
+          "Archer rumored as Battle Pass face."
+        ],
+        [
+          "MAPS",
+          "Vote on block-out community maps."
+        ],
+        [
+          "PASS",
+          "New 100-tier Battle Pass expected."
+        ],
+        [
+          "WEEKLIES",
+          "Weekly Challenges may return."
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "WHAT DO YOU",
+    "gold": "WANT MOST?",
+    "sub": "RUSSIA, RANKED OR NEW GUNS?",
+    "save_kicker": "YOUR SEASON 2 CHEAT SHEET",
+    "follow_sub": "FOR SEASON 2 NEWS FIRST",
+    "cutout": {
+      "img": "cx_skin_velikan_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "User 16.12. 21:05: leaks allowed this time, mark as not official. Official: Infinity Ward 11.11. weekly update (via Insider Gaming): Ranked for Warzone and multiplayer in Season 2 with Treyarch and Raven; Ranked Preseason (CDL Moshpit) 4v4, curated classes (MW4 patch notes 02./07.12.); Warzone Season 1 patch notes: Private Match returns in Season 2, Combat Record + Leaderboards open in Season 2, Grabber Drone gets ability to pick up downed enemies. Infinity Ward videos (via GamerFuzion 14.12., COD Central): 'Right at the top of the year' (Ward Room 01.12.), DMZ Russia 'progression of a map', 'that size of expansion is not something we've done before', grows in DMZ and Warzone; Vondel returns as Resurgence map; Neutral PvE deploy carries into new area. Estimates: timesaver.gg / DETONATED / bestloadout: Jan 6/7 2027, Resupply Run X01 ends Jan 5, 9 AM PT start. Leaks: @CODWarfareForum 02.12. (4 DMZ orders), Nov leak (Oilrig, Gorod, Milla, Trefoil, Pyramiden); rumored weapons list DETONATED 08.12./bestloadout 10.12. (TAQ-56, CR-19/Apex, ISO Caster, PM-9, Fennec 45, Warden, M51, Sahara 300, MORS, Serpent 10mm, Butterfly Knife); Archer as possible Battle Pass face (DETONATED speculation); community block-out map vote (DETONATED via IW 30.10.); 100-tier pass expected (timesaver); weekly challenges claim gamescreed (not confirmed per GamerFuzion). Images: official DMZ/Warzone key art and screenshots (ds_infil, ds_map_c, ds_promo_c, X01 key art, FOB guide 012, MW4 screenshots cropped above logos), CDL operator skin render, Velikan operator.",
+  "notes": "Main chat 16.12. 21:05: user wants a Season 2 carousel incl. leaks, exception to official-only rule, with a not-official note. Build efficiently.",
+  "caption": "MW4 Season 2: everything we know so far 👀 Expected date, DMZ heading into Russia, leaked orders and places, Vondel and Private Match in Warzone, Ranked Play and the rumored new guns and operators. Heads up: the date and the leaks are not official yet. Which one are you most hyped for? 👇 Save this and check back when the blog drops!\n#mw4 #mw4season2 #warzone #dmz #codleaks",
+  "first_comment": "Russia, Ranked or new guns: what are you waiting for? 👇",
+  "tiktok_title": "MW4 Season 2: leaks + what we know"
+}
