@@ -489,3 +489,5 @@ cet
 bio
 leaderboards
 treyarch
+stim
+instr

@@ -1,0 +1,265 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "MOVEMENT",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "mw4 movement mechanics",
+    "warzone movement",
+    "tactical sprint"
+  ],
+  "overlap_ok": {
+    "2026-11-17-mw4-movement-tips": "launch tips (8 new moves); this is the full mechanics guide: Tac Sprint MP vs Warzone with numbers, Warzone S1 slide changes, dive, perks, settings",
+    "2026-12-08-mw4-settings-explained": "settings posts only mention Tactical Sprint as a setting; this post explains the mechanic (perk vs default, speed, duration) and has no settings slide",
+    "2026-11-11-best-mw4-settings": "settings posts only mention Tactical Sprint as a setting; this post explains the mechanic (perk vs default, speed, duration) and has no settings slide",
+    "2026-11-20-warzone-mw4-settings": "settings posts only mention Tactical Sprint as a setting; this post explains the mechanic (perk vs default, speed, duration) and has no settings slide",
+    "2026-11-28-mw4-movement-settings": "settings posts only mention Tactical Sprint as a setting; this post explains the mechanic (perk vs default, speed, duration) and has no settings slide"
+  },
+  "cover": {
+    "bleed": "mm_cover.jpg",
+    "bleed_top": 620,
+    "kicker": "MULTIPLAYER VS WARZONE",
+    "big": "MW4 MOVEMENT",
+    "small": "EXPLAINED",
+    "stamp": "EVERY MECHANIC + THE NUMBERS",
+    "swipe": "SWIPE FOR THE FULL GUIDE ›",
+    "big_max": 860
+  },
+  "slides": [
+    {
+      "sec": "MOVEMENT 1/9 · THE SYSTEM",
+      "title": "HOW IT WORKS",
+      "shot": "mm_basics.jpg",
+      "rules": [
+        [
+          "NO OMNI",
+          "No sprinting or diving any way."
+        ],
+        [
+          "CHAIN",
+          "Sprint, slide, mantle, climb, prone."
+        ],
+        [
+          "STAMINA",
+          "Stride changes as stamina drains."
+        ],
+        [
+          "MODES",
+          "Same move set in MP, DMZ, WZ."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 2/9 · MULTIPLAYER",
+      "title": "TAC SPRINT IN MP",
+      "shot": "mm_bloodrush.jpg",
+      "rules": [
+        [
+          "PERK",
+          "Only with Blood Rush (Perk 2)."
+        ],
+        [
+          "UNLOCK",
+          "Blood Rush unlocks at Player Level 4."
+        ],
+        [
+          "INPUT",
+          "Sprint button starts it by default."
+        ],
+        [
+          "REFILL",
+          "Kills refill stamina, Stim refreshes it."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 3/9 · WARZONE",
+      "title": "TAC SPRINT IN WZ",
+      "shot": "mm_airbase.jpg",
+      "rules": [
+        [
+          "DEFAULT",
+          "Every Operator has it, no perk needed."
+        ],
+        [
+          "SPEED",
+          "About +0.5 m/s, weapon-based."
+        ],
+        [
+          "TIME",
+          "Up to 4 seconds at full stamina."
+        ],
+        [
+          "TRICK",
+          "Melee out: it never runs out."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 4/9 · SLIDES",
+      "title": "SLIDE TYPES",
+      "shot": "mm_slide.jpg",
+      "rules": [
+        [
+          "SLIDE",
+          "Crouch out of a sprint, as always."
+        ],
+        [
+          "SUPINE",
+          "Double-tap crouch: longer, lower, on your back."
+        ],
+        [
+          "MANTLE",
+          "Mantle into a slide over cover."
+        ],
+        [
+          "CANCEL",
+          "No patch has removed slide cancel."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 5/9 · WARZONE SEASON 1",
+      "title": "FASTER SLIDES",
+      "shot": "mm_imjin.jpg",
+      "rules": [
+        [
+          "COOLDOWN",
+          "400 ms less between two slides."
+        ],
+        [
+          "TO SPRINT",
+          "Slide-to-sprint delay removed."
+        ],
+        [
+          "TO JUMP",
+          "200 ms faster, 25% less height penalty."
+        ],
+        [
+          "ADS",
+          "No slide distance penalty while aiming."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 6/9 · MANTLING",
+      "title": "MANTLE CONTROL",
+      "shot": "mm_mantle.jpg",
+      "rules": [
+        [
+          "MOMENTUM",
+          "Your speed carries over the obstacle."
+        ],
+        [
+          "STEER",
+          "Steer left or right mid-mantle."
+        ],
+        [
+          "ADS",
+          "Aim down sights while you come over."
+        ],
+        [
+          "ABORT",
+          "Cancel the mantle after it starts."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 7/9 · CLIMB + HANG",
+      "title": "VERTICAL MOVES",
+      "shot": "mm_climb.jpg",
+      "rules": [
+        [
+          "PIPES",
+          "Climb pipes, hold crouch to slide down."
+        ],
+        [
+          "SHIMMY",
+          "Move left or right while hanging."
+        ],
+        [
+          "HANG LEAN",
+          "Aim while hanging, lean and turn 360°."
+        ],
+        [
+          "CLIMB JUMP",
+          "Jump any way from ledge, ladder, pipe."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 8/9 · DIVE + WARZONE PERKS",
+      "title": "DIVE + PERKS",
+      "shot": "mm_cheongun.jpg",
+      "rules": [
+        [
+          "DIVE",
+          "Forward dive out of a sprint."
+        ],
+        [
+          "WZ DIVE",
+          "Dive-to-Fire is faster in Warzone."
+        ],
+        [
+          "MOUNTAINEER",
+          "Faster climbs + mantles, combat roll."
+        ],
+        [
+          "DRILL INSTR.",
+          "More squad sprint speed in Warzone."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 9/9 · SUMMARY",
+      "title": "MP VS WARZONE",
+      "shot": "mm_settings.jpg",
+      "rules": [
+        [
+          "TAC SPRINT",
+          "MP: Blood Rush perk. WZ: built in."
+        ],
+        [
+          "SLIDES",
+          "WZ got faster slide timings in S1."
+        ],
+        [
+          "PERKS",
+          "MP: Blood Rush. WZ: Mountaineer, Drill."
+        ],
+        [
+          "THE REST",
+          "Mantle, climb, hang: same in both."
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "WHICH MOVE",
+    "gold": "DO YOU ABUSE?",
+    "sub": "SUPINE SLIDE · MANTLE SLIDE · TAC SPRINT",
+    "save_kicker": "YOUR MW4 MOVEMENT CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 + WARZONE TIPS",
+    "cutout": {
+      "img": "cx_skin_reece_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com blog 'Modern Warfare 4 Multiplayer: Movement, Gunplay, Modes & Maps' (21.08.2026): Mantle Slide, Mantle Momentum, Mantle Steering (steer, ADS, abort), Supine Slide (double-tap crouch during sprint), Pipe Climb + Fast Pipe Slide (hold crouch), Hang Shimmy, Hang Lean (360°), Climbing Jump, chaining sprint/slide/mantle/climb/prone; Tactical Sprint 'movement now changes as stamina is depleted' (posture and stride). callofduty.com MW4 launch patch notes (Oct 2026): Tactical Sprint moved to Blood Rush (second perk tier), pressing sprint triggers it by default, single-tap/double-tap options in Movement Advanced Settings; launch perk list: Blood Rush kills refill stamina, Stim refreshes Tactical Sprint; Create-a-Class blog: Blood Rush unlocks at Player Level 4. Warzone Season 1 patch notes (Raven, 05.11.): Tactical Sprint default, ~0.5 m/s depending on weapon, up to four seconds at full stamina, no stamina use with Melee Weapon; Slide: cooldown -400 ms, slide-to-sprint delay removed, slide-to-jump -200 ms and -25% height penalty, ADS slide distance penalty removed; Dive-to-Fire improved; Perks: Mountaineer (faster climbing and mantling, combat roll), Drill Instructor (increases squad sprint speed). Tier 2: tourneytimenetwork/gameboost (no omnimovement; slide cancel not removed in any patch notes; dive forward), senseos (same moves in MP, DMZ, Warzone),  Images: official MW4 MP deep-dive screenshots (mv_004/010/011/012/016, cropped above logos), official Blood Rush perk art, official Hajin POI screenshots (Chang-San Air Base, Imjin, Cheongun), official PC Intel art (summary slide), Reece operator.",
+  "notes": "Main chat 17.12. 00:03: CSI 'mw4 movement mechanics' 109.8K +1000%, 'call of duty warzone movement' 294.6K +869%. User: 'Mache den movement Post sehr detailliert, bebildert und logisch fertig'. Settings slide replaced by MP vs Warzone summary (movement settings already had their own post 28.11.). | verifier FAIL (NO OMNI dive wording, caption settings) -> fixed + nits applied.",
+  "caption": "MW4 movement explained 🏃 Every mechanic in one guide: how Tactical Sprint works in Multiplayer (Blood Rush) vs Warzone (default, about +0.5 m/s for up to 4 seconds), all slide types, the faster Warzone slides, mantle control, climbing and hanging, dive and the movement perks. Which move do you use most? 👇 Save this for your next match!\n#mw4 #warzone #mw4movement #mw4tips #warzonetips",
+  "first_comment": "Supine Slide, Mantle Slide or Tac Sprint with a knife out: what's your go-to? 👇",
+  "tiktok_title": "MW4 movement explained"
+}
