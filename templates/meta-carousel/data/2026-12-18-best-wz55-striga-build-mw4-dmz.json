@@ -1,0 +1,144 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "DMZ",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "wz.55 striga",
+    "best striga build",
+    "striga dmz"
+  ],
+  "overlap_ok": {
+    "2026-11-08-best-wz55-striga-build-mw4": "Multiplayer builds from launch (S04-697YD/8V3VY); this is the new DMZ close range build S04-AUYBZ-5A471-1 (CODMunity DMZ close range #2, 11.12.)",
+    "2026-11-08-best-smg-mw4-season-1": "SMG round-up at launch, MP codes only",
+    "2026-11-16-best-warzone-loadout": "Warzone Striga build S04-AUXZ6, not DMZ",
+    "2026-12-17-best-vel46-build-mw4-mp-vs-warzone": "VEL 46 only appears as a comparison row"
+  },
+  "cover": {
+    "kicker": "DMZ · CLOSE RANGE META",
+    "big": "BEST STRIGA",
+    "small": "BUILD MW4",
+    "sub": "THE #2 SMG IN DMZ RIGHT NOW",
+    "gun": "mw4/w_Wz55_Striga.png",
+    "rows": [
+      [
+        "DMZ RANK",
+        "#2 CLOSE RANGE"
+      ],
+      [
+        "COMPARED",
+        "VS VEL 46 + PPSH-41"
+      ],
+      [
+        "BUILD CODE",
+        "READY TO COPY"
+      ]
+    ],
+    "swipe": "SWIPE FOR THE BUILD ›"
+  },
+  "slides": [
+    {
+      "sec": "DMZ CLOSE RANGE META · DEC 11",
+      "title": "WHICH SMG IN DMZ",
+      "guns": [
+        {
+          "img": "../../weapons/mw4/w_VEL_46.png",
+          "name": "VEL 46",
+          "chip": "#1",
+          "desc": "Most picked SMG: 6.4%."
+        },
+        {
+          "img": "../../weapons/mw4/w_Wz55_Striga.png",
+          "name": "WZ.55 Striga",
+          "chip": "#2",
+          "gold": true,
+          "desc": "Silenced build: 4.3% pick rate."
+        },
+        {
+          "img": "../../weapons/mw4/w_PPSh41.png",
+          "name": "PPSh-41",
+          "chip": "#3",
+          "desc": "Third SMG: 2.7% pick rate."
+        }
+      ],
+      "rules": [
+        [
+          "WHY STRIGA",
+          "Silenced, with a 50 Round Drum."
+        ]
+      ]
+    }
+  ],
+  "anatomy": [
+    {
+      "cls": "SMG · DMZ CLOSE RANGE",
+      "white": "WZ.55",
+      "gold": "STRIGA",
+      "img": "mw4/w_Wz55_Striga.png",
+      "apex": "—",
+      "note": "CLOSE RANGE",
+      "code": "S04-AUYBZ-5A471-1",
+      "why": "#2 close range build in DMZ · no Apex needed",
+      "parts": [
+        [
+          "MUZZLE",
+          "FTAC SILENT RECON",
+          0.86,
+          0.17
+        ],
+        [
+          "OPTIC",
+          "ZLR TYPE C",
+          0.42,
+          0.05
+        ],
+        [
+          "STOCK",
+          "EXP CALVARY II STOCK",
+          0.04,
+          0.45
+        ],
+        [
+          "REAR GRIP",
+          "STRIGA WOOD GRIP",
+          0.6,
+          0.45
+        ],
+        [
+          "MAGAZINE",
+          "50 ROUND DRUM MAG",
+          0.55,
+          0.8
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "VEL 46 OR",
+    "gold": "STRIGA?",
+    "sub": "WHICH SMG DO YOU TAKE INTO DMZ?",
+    "save_kicker": "YOUR DMZ SMG CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 DMZ + META",
+    "cutout": {
+      "img": "cx_skin_coffey_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1 data source: codmunity.gg/best-loadouts/mw4-dmz/close-range (Last Updated 11/12/2026): #1 VEL 46 SMG 6.4% pick, #2 WZ.55 Striga SMG 4.3% pick: FTAC Silent Recon (Muzzle), ZLR Type C (Optic), EXP Calvary II Stock (Stock), Striga Wood Grip (Rear Grip), 50 Round Drum Mag (Magazine), code S04-AUYBZ-5A471-1; #3 PPSh-41 SMG 2.7% pick. FTAC Silent Recon is a 'Heavy Silencer' (codmunity.gg/weapon/mw4/wz55-striga attachment table). Images: official gunsmith renders weapons/mw4 (cut out). CTA Coffey default operator.",
+  "notes": "Main chat 16.12.2026: Fri 18.12. 18:00 build slot, my choice. Signal 50 dropped (CODMunity DMZ tier 'Average Performers'), M4/Patriot DMZ codes already posted -> WZ.55 Striga DMZ build (new code, #2 DMZ close range). Title rule 'Best <weapon> build MW4'.",
+  "caption": "Best WZ.55 Striga build MW4 🔥 The Striga is the number two SMG in the DMZ close range meta right now, right behind the VEL 46 and ahead of the PPSh-41. Silenced, 50 Round Drum, every attachment marked and the build code inside. VEL 46 or Striga, which SMG do you take into DMZ? 👇 Save this for your next deploy!\n#mw4 #mw4dmz #dmz #striga #mw4loadout",
+  "first_comment": "VEL 46 or Striga: which SMG do you run in DMZ? 👇",
+  "tiktok_title": "Best WZ.55 Striga build MW4"
+}
