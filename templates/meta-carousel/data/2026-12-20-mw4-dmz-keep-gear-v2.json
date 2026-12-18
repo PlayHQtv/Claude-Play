@@ -1,0 +1,155 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "DMZ",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "dmz secure slots",
+    "dmz weapon insurance",
+    "operator rescue beacon",
+    "dmz mia"
+  ],
+  "cover": {
+    "bleed": "dz2_cover.jpg",
+    "bleed_top": 620,
+    "kicker": "MW4 DMZ · ASKED A LOT",
+    "big": "KEEP YOUR",
+    "small": "GEAR",
+    "stamp": "WHAT YOU LOSE · HOW TO SAVE IT",
+    "swipe": "SWIPE FOR THE GUIDE ›",
+    "big_max": 860
+  },
+  "slides": [
+    {
+      "sec": "FAILED EXFIL · THE RULES",
+      "title": "WHAT YOU LOSE",
+      "hero": "dz2_lose.jpg",
+      "hero_w": 980,
+      "hero_max": 440,
+      "rules": [
+        [
+          "LOST",
+          "All unsecured gear."
+        ],
+        [
+          "KEPT",
+          "Your Stash and your DMZ XP."
+        ],
+        [
+          "OPERATOR",
+          "Goes MIA: no deploy until rescued."
+        ],
+        [
+          "FREE KIT",
+          "A Free Loadout is there every deploy."
+        ]
+      ]
+    },
+    {
+      "sec": "PROTECTION 1 OF 3",
+      "title": "SECURE SLOTS",
+      "hero": "dz2_ready.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "KEEPS",
+          "Secure Slot items survive a failed exfil."
+        ],
+        [
+          "HOW",
+          "Hold Square or X on an item to secure it."
+        ],
+        [
+          "GET IT",
+          "Medium Backpack from the 3D Printer."
+        ],
+        [
+          "COST",
+          "50 Synthetics + 5 Rigid Synthetics."
+        ]
+      ]
+    },
+    {
+      "sec": "THE 3 PROTECTIONS COMPARED",
+      "title": "WHICH ONE WHEN",
+      "hero": "dz2_when.jpg",
+      "hero_w": 980,
+      "hero_max": 440,
+      "rules": [
+        [
+          "SECURE SLOT",
+          "Keeps loot. Built into some backpacks."
+        ],
+        [
+          "INSURANCE",
+          "Equipped weapons go back to the Stash."
+        ],
+        [
+          "BEACON",
+          "Rescues your Operator for no cost."
+        ],
+        [
+          "USED UP",
+          "Insurance + Beacon, even on exfil."
+        ]
+      ]
+    },
+    {
+      "sec": "YOUR OPERATOR DIED",
+      "title": "RESCUE OR DISMISS",
+      "hero": "dz2_select.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "RESCUE",
+          "Pay DMZ Cash and keep all Traits."
+        ],
+        [
+          "PRICE",
+          "More Trait Points = a higher price."
+        ],
+        [
+          "GEAR",
+          "A rescued Operator comes back empty."
+        ],
+        [
+          "DISMISS",
+          "Start over with a new Operator."
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "WHAT DID YOU",
+    "gold": "LOSE LAST RUN?",
+    "sub": "WHAT GOES IN YOUR SECURE SLOT?",
+    "save_kicker": "YOUR DMZ SURVIVAL CHEAT SHEET",
+    "follow_sub": "FOR DAILY MW4 DMZ GUIDES",
+    "cutout": {
+      "img": "cx_skin_dunn_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com 'DMZ Deep Dive, Part 2: How to Play – Forward Operating Base (FOB) Full Intel Guide' (09.10.2026): MIA Operators 'cannot deploy again until they are recovered'; 'Spend DMZ Cash to bring an MIA Operator back while preserving all of their Traits'; 'The cost to recover an Operator is determined by their Trait Points. The more Traits, the more expensive their return'; 'Recovered Operators return without their gear'; dismiss and start fresh with a new Operator; Medium Backpack recipe 50 Synthetics + 5 Rigid Synthetics, 'Secure slots, insuring you don't lose an item if you fail to exfil'; Stash/Loadout infographic: 'Certain types of Backpacks add Secure Slots keeping items safe even if you don't exfil'; Operators Station infographic: 'All unsecured gear is lost'. Xbox Wire 20.10.2026 (official): 'you're able to secure a Free Loadout every time you deploy'. callofduty.com DMZ Deep Dive (06.06.2026): players keep earning XP, MIA rescue with cash. In-game tooltips quoted by dmzmap.com: Weapon Insurance Contract 'Insures all equipped weapons. They will be returned to the Stash if held upon death.'; Operator Rescue Beacon 'Rescues Operator for no cost in case of failure to exfil.' Tier 2: Game Rant 27.10. (both consumed even on exfil; Secure: hold Square/X), dmztracker/gamer.org (toggles on the deploy screen; Stash kept), allthings.how (Stash + DMZ XP kept). Reddit demand (r/DMZ, r/modernwarfare4, Dec 2026): lost gear after crashes, 'losing all the gear you've built up'. Images v2: official FOB guide images 048, 019, 015 (cropped above the logo strip only), 046 and 007 (full frames, no logo). Images v1 (replaced): official FOB guide images MW4-DMZ-FOB-046 (Ready Up screen), -048 (exfil art, cropped above the logo), -016 (Basic Pack panel and loadout row), -046 (also the Medium Backpack panel with Secure Slots, a separate non-overlapping crop from the Ready Up screen), -045 (deploy station art), -006 (Missing in Action panel), cropped without logos; CTA Blix default operator.",
+  "notes": "Main chat 14.12.2026: user asked to dig through Reddit for sought content and drop the free trial -> Fri 18.12. 10:00 explain: DMZ what you keep / lose (top Reddit pain point). | 16.12. verifier PASS (+ applied optional fixes: SECURE SLOT wording, caption length, CTA operator Dunn instead of Blix). User: 'Plane ihn dann ein'. | Scheduled Fri 18.12. 10:01 (Metricool 470756192, uuid 3125010548187873631), 6 slides, QA 0/0, OCR OK, byte check 6/6, tmp cleaned. | 18.12. REBUILD v2 after user complaint (cut UI crops, headless operator, blurry upscales): every image now shown as full frame (hero), only the logo strip at the bottom removed (y>900); official FOB guide images 048, 019, 046 (full Ready Up screen), 015, 007 (full Select Operator screen).",
+  "caption": "DMZ: how to keep your gear 🎒 What you lose on a failed exfil, what you keep, and the 3 ways to protect it: Secure Slots, Weapon Insurance Contracts and Operator Rescue Beacons. Rescue Beacons and Insurance are used up even when you exfil. Plus rescue vs dismiss when your Operator goes MIA. What goes in your Secure Slot? 👇 Save this before your next deploy!\n#mw4 #mw4dmz #dmz #dmztips #dmzguide",
+  "first_comment": "What's the worst thing you ever lost in DMZ? 👇",
+  "tiktok_title": "DMZ: how to keep your gear",
+  "overlap_ok": {
+    "2026-12-18-mw4-dmz-keep-gear-explained": "clean rebuild of the same post (user asked 18.12.), the old one gets deleted by the user"
+  }
+}
