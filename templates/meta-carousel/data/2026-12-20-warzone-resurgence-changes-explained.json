@@ -1,0 +1,253 @@
+{
+  "game": "CALL OF DUTY · MW4",
+  "badge": "WARZONE",
+  "wallpaper": {
+    "img": "wp_bp_s1_city.jpg",
+    "bright": 0.6,
+    "sat": 0.9,
+    "top": 30,
+    "bottom": 55,
+    "edge": 0.03
+  },
+  "topic_keys": [
+    "mw4 resurgence map changes explained",
+    "warzone resurgence changes",
+    "zodiac resurgence"
+  ],
+  "overlap_ok": {},
+  "cover": {
+    "bleed": "rs_cover.jpg",
+    "bleed_top": 620,
+    "kicker": "WARZONE · ZODIAC + REBIRTH",
+    "big": "RESURGENCE",
+    "small": "CHANGES EXPLAINED",
+    "stamp": "MAPS · LOOT · DROP KITS · MODES",
+    "swipe": "SWIPE FOR EVERY CHANGE ›",
+    "big_max": 860
+  },
+  "slides": [
+    {
+      "sec": "RESURGENCE 1/8 · NEW MAP",
+      "title": "ZODIAC",
+      "hero": "rs_squad.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "WHERE",
+          "DRC drone factory, South Korea."
+        ],
+        [
+          "SIZE",
+          "Compact map with 10 POIs."
+        ],
+        [
+          "TRAINS",
+          "Double railway, moving trains."
+        ],
+        [
+          "ROUTES",
+          "Underground tunnels and rooftops."
+        ]
+      ]
+    },
+    {
+      "sec": "RESURGENCE 2/8 · ZODIAC LOOT",
+      "title": "LOOT THE TRAINS",
+      "hero": "rs_tunnel.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "LEGENDARY",
+          "0 to 5 Legendary boxes per train."
+        ],
+        [
+          "BASIC",
+          "4 to 12 Basic boxes per train."
+        ],
+        [
+          "SPAWNS",
+          "About 25% fewer trains than beta."
+        ],
+        [
+          "CRATES",
+          "Breakable, now with equipment."
+        ]
+      ]
+    },
+    {
+      "sec": "RESURGENCE 3/8 · RETURNING MAP",
+      "title": "REBIRTH ISLAND",
+      "hero": "rs_rebirth.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "BACK",
+          "Returned during Season 1."
+        ],
+        [
+          "PLAYLIST",
+          "Extreme Resurgence with Zodiac."
+        ],
+        [
+          "CRATES",
+          "Breakable crates on both maps."
+        ],
+        [
+          "OBJECTS",
+          "Season 1: only Fuel Barrels here."
+        ]
+      ]
+    },
+    {
+      "sec": "RESURGENCE 4/8 · NEW MECHANIC",
+      "title": "MOVE THE MAP",
+      "hero": "rs_ramp.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "WHAT",
+          "Dumpsters, barrels, wedges, spools."
+        ],
+        [
+          "COVER",
+          "Push them for cover on the fly."
+        ],
+        [
+          "WEDGES",
+          "Help vehicles over obstacles."
+        ],
+        [
+          "BLOCK",
+          "Block routes or set traps."
+        ]
+      ]
+    },
+    {
+      "sec": "RESURGENCE 5/8 · RESURGENCE ONLY",
+      "title": "DROP KITS",
+      "hero": "rs_rally.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "INSURED",
+          "Keep all your Cash on redeploy."
+        ],
+        [
+          "ARMORED",
+          "Full armor + a Self-Revive Kit."
+        ],
+        [
+          "LOADOUT",
+          "Redeploy with your current kit."
+        ],
+        [
+          "RADAR",
+          "Ping, UAV and Supply Sweep."
+        ]
+      ],
+      "foot": "ONLY ONE KIT · USED UP ON REDEPLOY"
+    },
+    {
+      "sec": "RESURGENCE 6/8 · LOOT + EVENTS",
+      "title": "NEW TOOLS",
+      "hero": "rs_loaded.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "TRADE",
+          "Swap a gun for a higher rarity."
+        ],
+        [
+          "BIOMETRIC",
+          "Better Keycard rewards."
+        ],
+        [
+          "JAILBREAK",
+          "Event redeploys all dead players."
+        ],
+        [
+          "PRICES",
+          "Self-Revive $4,000, Plate $300."
+        ]
+      ]
+    },
+    {
+      "sec": "RESURGENCE 7/8 · PLAYLISTS",
+      "title": "THE MODES",
+      "hero": "rs_massive.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "RALLY",
+          "Zodiac, 20 players, no gas."
+        ],
+        [
+          "MASSIVE",
+          "Hajin, up to 120 players."
+        ],
+        [
+          "LOADED",
+          "Spawn with your Loadout."
+        ],
+        [
+          "EXTREME",
+          "Zodiac + Rebirth, 25 Quads."
+        ]
+      ]
+    },
+    {
+      "sec": "RESURGENCE 8/8 · RELOADED 02.12.",
+      "title": "LATEST CHANGES",
+      "hero": "rs_ltm.jpg",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "EXTREME",
+          "Quads: 11 squads up to 25."
+        ],
+        [
+          "PLATES",
+          "More Armor Plates in Extreme."
+        ],
+        [
+          "WINGMAN",
+          "Its benefits now stay after death."
+        ],
+        [
+          "NEW MODE",
+          "Snipers + Launchers on Zodiac."
+        ]
+      ]
+    }
+  ],
+  "cta": {
+    "white": "ZODIAC OR",
+    "gold": "REBIRTH?",
+    "sub": "WHICH RESURGENCE MAP DO YOU DROP?",
+    "save_kicker": "YOUR RESURGENCE CHEAT SHEET",
+    "follow_sub": "FOR DAILY WARZONE + MW4 GUIDES",
+    "cutout": {
+      "img": "cx_skin_dallas_default.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360,
+      "fade": 70,
+      "bright": 1.15,
+      "rim": 1,
+      "hide_br": 1
+    }
+  },
+  "source": "Tier 1: callofduty.com blog 'Call of Duty: Warzone Season 1: Everything You Need to Know' (Nov 2026): Zodiac = new Resurgence map, compact, DRC Advanced Systems drone assembly and manufacturing HQ in South Korea, ten POIs, double railway with moving trains, underground tunnels; Rebirth Island returning (In-Season); Rally Point (Zodiac, max 20, no circle, infinite Resurgence), Massive Resurgence (Hajin, max 120), Loaded Resurgence (Zodiac/Rebirth, max 44, deploy with Loadout, Perks through eliminations). callofduty.com Warzone Season 1 patch notes (05.11.2026): Zodiac 10 POIs, industrial interiors, elevated rooftops, underground passages, moving trains; train spawn rates reduced ~25%, each train 0-5 Legendary + 4-12 Basic Supply Boxes; Lethal and Tactical Equipment added to breakable crates; Breakable Crates on Rebirth Island and Zodiac; Interactable Objects (dumpsters, fuel barrels, concrete cylinders, wooden boxes/ramps, wire spools), only Fuel Barrels on Rebirth Island in S1; Drop Kits Resurgence only: Insured (keep all Cash on redeploy), Armored (full Armor + Self-Revive Kit), Loadout (redeploy with current Loadout), Radar (Radar Ping, UAV, Supply Sweep), one equipped, consumed on redeploy; Weapon Trade Station, Biometric Scanner (better Keycard rewards at Buy Stations); Jailbreak public event (redeploys all eliminated players); Resurgence prices Self-Revive $4,000, Gas Mask $4,000, Armor Plate $300. callofduty.com Warzone Season 1 Reloaded patch notes (02.12.2026): Extreme Resurgence squads on Zodiac and Rebirth Island 11 -> 25 in Quads, increased Armor Plate availability; Loaded Resurgence players retain equipped weapons after redeploy, extra Perk per elimination; Wingman benefits persist after death (reduced Buy Back, faster redeploy in Resurgence); Snipers and Launchers limited-time mode on Zodiac. Images: official callofduty.com S1 Warzone blog images 011/016 (right panel only, no logo/text), 012/013/020/024/025/026 cropped above the Warzone logo (y<880), Reloaded patch notes image Launchers-and-Snipers (full).",
+  "notes": "Main chat 18.12. 14:56: CSI 'mw4 resurgence map changes explained' 2.6M +43.8%. User: 'Baue alle relevanten Posts nach unseren Standards und mache keine Fehler. Zeige dann alle Posts als Vorschau'. Preview only, not scheduled. | Verifier 18.12.: FAIL -> fixed (wedges wording, Rebirth S1 barrels, Loaded row removed (not new in Reloaded), caption \"Everything\").",
+  "caption": "MW4 Resurgence changes explained 🔄 The big changes in Warzone Resurgence: the new Zodiac map (10 POIs, moving trains full of loot), Rebirth Island back in Extreme Resurgence, movable objects, the 4 Drop Kits, Jailbreak and the Weapon Trade Station, the Resurgence modes and the Reloaded changes like 25 squads in Extreme. Zodiac or Rebirth, where do you drop? 👇 Save this!\n#warzone #mw4 #resurgence #warzonetips #zodiac",
+  "first_comment": "Zodiac or Rebirth Island: which Resurgence map is better? 👇",
+  "tiktok_title": "MW4 Resurgence changes explained"
+}

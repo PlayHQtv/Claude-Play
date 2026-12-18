@@ -1,0 +1,116 @@
+{
+  "hdr": "SALES",
+  "series_no": 7,
+  "source": "Source: Take-Two (2013 + 20.11.2026), Circana (17.12.)",
+  "notes": "Main chat 18.12. 14:56: CSI 'how big can gta 6 revenue get?' 48.5M, radar 18.12. 'post-wuerdig: JA (bedingt) Rekord-/Zahlen-Karussell gta 6 sales, nur mit offiziellen Zahlen'. User: 'GTA kannst du mit betrachten. Baue alle relevanten Posts nach unseren Standards und mache keine Fehler.' Facts: Take-Two/Rockstar press release 20.11.2026 (SEC 8-K exhibit 99.1): day one retail sales $3.79B (company estimate through end of 19.11.), 'new record for entertainment across any medium', 'biggest entertainment launch in history', 32.5M units pre-release 'a new record across all platforms', 'near perfect score of 99 on Metacritic'. Circana November report 17.12. (Piscatella, circana.com video games page): biggest video game launch in US history in dollar sales; best-selling game life-to-date across PS5 and Xbox Series (dollar sales); November US spending $7.14B, +31%, November record (previous 2020 $6.97B). Circana 02.12.: biggest US physical launch since Zelda TotK in units and dollars. GTA V comparison: Take-Two 2013 ($800M day one, $1B in three days). Preview only, not scheduled. | Verifier 18.12.: FAIL -> fixed (cover label US Nov. game spend).",
+  "cover": {
+    "amb": "g_vc08_amb.jpg",
+    "kicker": "GTA 6 NEWS · OFFICIAL NUMBERS",
+    "big": "GTA 6 <em>SALES</em><br>RECORDS",
+    "size": 168,
+    "neon": "how big is it?",
+    "neon_top": 655,
+    "panels": [],
+    "sun_top": 520,
+    "swipe": "SWIPE FOR THE NUMBERS <b>›</b>",
+    "bgshot": "g_vc08.jpg",
+    "rstar": false,
+    "rstar_left": 268,
+    "cutout": {
+      "img": "cut_jeep.png",
+      "right": -150,
+      "top": 880,
+      "h": 520
+    },
+    "times_title": "THE NUMBERS",
+    "times_top": 790,
+    "times": [
+      [
+        "DAY ONE SALES",
+        "$3.79B"
+      ],
+      [
+        "PRE-RELEASE",
+        "32.5M"
+      ],
+      [
+        "US GAME SPEND",
+        "$7.14B"
+      ],
+      [
+        "METACRITIC",
+        "99"
+      ]
+    ],
+    "times_note": "Take-Two + Circana",
+    "bg_opacity": 0.55
+  },
+  "tips": [
+    {
+      "shot": "g_vc14.jpg",
+      "kicker": "TAKE-TWO · DAY ONE",
+      "title": "$3.79 <em>BILLION</em>",
+      "body": "Day one retail sales, a Take-Two <b>estimate</b> through November 19. Called the <span class=\"hl\">biggest entertainment launch</span> in history."
+    },
+    {
+      "shot": "g_club.jpg",
+      "kicker": "TAKE-TWO · BEFORE LAUNCH",
+      "title": "32.5 <em>MILLION</em>",
+      "body": "Copies sold <b>before release</b>, a new record across <span class=\"hl\">all platforms</span> according to Take-Two.",
+      "idx_right": true
+    },
+    {
+      "shot": "g_vc15.jpg",
+      "kicker": "CIRCANA · USA",
+      "title": "BIGGEST US <em>LAUNCH</em>",
+      "body": "The biggest video game launch in <b>US history</b>, measured in <span class=\"hl\">dollar sales</span>."
+    },
+    {
+      "shot": "g_ucheetah1.jpg",
+      "kicker": "CIRCANA · PS5 + XBOX SERIES",
+      "title": "ALREADY <em>TOP SELLER</em>",
+      "body": "The best-selling game <b>life-to-date</b> on PS5 and Xbox Series in the US, in <span class=\"hl\">dollar sales</span>.",
+      "idx_right": true
+    },
+    {
+      "shot": "g_rooftop.jpg",
+      "kicker": "CIRCANA · NOVEMBER 2026",
+      "title": "$7.14 <em>BILLION</em>",
+      "body": "US video game spending in November, <b>up 31%</b>. The highest November <span class=\"hl\">Circana has recorded</span>."
+    },
+    {
+      "shot": "g_keys.jpg",
+      "kicker": "TAKE-TWO · REVIEWS",
+      "title": "99 ON <em>METACRITIC</em>",
+      "body": "Take-Two's launch release lists a <b>99</b> on Metacritic, <span class=\"hl\">near perfect</span> in its own words.",
+      "idx_right": true
+    },
+    {
+      "shot": "g_vc24.jpg",
+      "kicker": "2013 VS 2026",
+      "title": "VS <em>GTA V</em>",
+      "body": "GTA V made <b>$1 billion in 3 days</b> in 2013. GTA 6 made <span class=\"hl\">$3.79 billion</span> by the end of day one."
+    }
+  ],
+  "cta": {
+    "amb": "g_vc25_amb.jpg",
+    "title": "BOUGHT IT<br><em>DAY ONE?</em>",
+    "neon": "yes or no",
+    "cutout": {
+      "img": "cut_boss.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360
+    },
+    "save_small": "YOUR GTA 6 RECORD SHEET"
+  },
+  "topic_keys": [
+    "gta 6 sales",
+    "gta 6 revenue",
+    "gta 6 records"
+  ],
+  "verified": false,
+  "caption": "GTA 6 sales records 💰 The official numbers: $3.79 billion in day one retail sales and 32.5 million copies sold before release (Take-Two), the biggest video game launch in US history and a record $7.14 billion US November (Circana), plus how it compares to GTA V. Did you buy it on day one? 👇 Save this!\n#gta6 #grandtheftauto6 #gtavi #gta6news #rockstargames",
+  "first_comment": "Did you buy GTA 6 on day one? 👇",
+  "tiktok_title": "GTA 6 sales records"
+}

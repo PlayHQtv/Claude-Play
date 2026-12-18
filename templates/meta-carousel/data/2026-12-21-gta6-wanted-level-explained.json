@@ -1,0 +1,121 @@
+{
+  "hdr": "WANTED LEVEL",
+  "series_no": 6,
+  "source": "Source: GTA 6 in-game Help pages, GTABase, GamesRadar",
+  "notes": "Main chat 18.12. 14:56: CSI '6 stars gta 6' 1.88M +31.4%, 'gta 6 features fans care about' 48.5M. User: 'GTA kannst du mit betrachten. Baue alle relevanten Posts nach unseren Standards und mache keine Fehler. Zeige dann alle Posts als Vorschau'. Facts: in-game Help page text (Wanted Levels: Cops Responding, Suspect Unknown, In Pursuit, Visual Lost, Heat; Evading: hide, keep moving, K9, tactical gunfire; Busted: pocket cash + small BuckMe maintenance fee, unowned weapons, stash bags most likely lost) as quoted by allthings.how; hollow stars = Suspect Unknown (GTABase, Beebom); red stars = lost the cops but heat remains (GamesRadar, gtavids, Forbes); heat icons face/appearance, outfit, vehicle, weapon, partner, CCTV and how to clear them (GTABase, GamesRadar); six-star maximum (GTABase, Red Bull, CBR). ATM tip: GTABase. No per-star triggers (not confirmed by official text). Preview only, not scheduled. | Verifier 18.12.: FAIL -> fixed (caption stars wording, pursuit tip from Help text, cover list title).",
+  "cover": {
+    "amb": "g_vc22_amb.jpg",
+    "kicker": "GTA 6 TIP #6 · STARS · HEAT · ESCAPE",
+    "big": "GTA 6 <em>WANTED</em><br>LEVEL",
+    "size": 168,
+    "neon": "up to 6 stars",
+    "neon_top": 655,
+    "panels": [],
+    "sun_top": 520,
+    "swipe": "SWIPE: HOW TO ESCAPE <b>›</b>",
+    "bgshot": "g_vc22.jpg",
+    "rstar": false,
+    "rstar_left": 268,
+    "cutout": {
+      "img": "cut_jason_cash.png",
+      "right": -40,
+      "top": 860,
+      "h": 560
+    },
+    "times_title": "THE MAIN STATES",
+    "times_top": 790,
+    "times": [
+      [
+        "COPS RESPONDING",
+        "01"
+      ],
+      [
+        "SUSPECT UNKNOWN",
+        "02"
+      ],
+      [
+        "IN PURSUIT",
+        "03"
+      ],
+      [
+        "VISUAL LOST",
+        "04"
+      ],
+      [
+        "HEAT",
+        "05"
+      ]
+    ],
+    "times_note": "named on the in-game Help pages",
+    "bg_opacity": 0.5
+  },
+  "tips": [
+    {
+      "shot": "g_mk02.jpg",
+      "kicker": "STATE 1 · COPS RESPONDING",
+      "title": "GET OUT <em>NOW</em>",
+      "body": "A crime was reported and the cops are <b>on their way</b>. The game calls this your <span class=\"hl\">best chance</span> to escape.",
+      "idx_right": true
+    },
+    {
+      "shot": "g_vc06.jpg",
+      "kicker": "STATE 2 · HOLLOW STARS",
+      "title": "SUSPECT <em>UNKNOWN</em>",
+      "body": "The cops don't know <b>who you are</b>. Keep a <span class=\"hl\">low profile</span> and leave without drawing attention.",
+      "idx_right": true
+    },
+    {
+      "shot": "g_jl17.jpg",
+      "kicker": "STATE 3 · UP TO 6 STARS",
+      "title": "IN <em>PURSUIT</em>",
+      "body": "Worse crimes mean <b>more stars</b>. Shoot out <span class=\"hl\">cop car tires</span>. Helicopters may <b>retreat</b> if shot at."
+    },
+    {
+      "shot": "g_kalaga.jpg",
+      "kicker": "STATE 4 · FLASHING STARS",
+      "title": "VISUAL <em>LOST</em>",
+      "body": "Leave the <b>search radius</b> without being seen and the stars flash. <span class=\"hl\">Stay hidden</span> and they lose you.",
+      "idx_right": true
+    },
+    {
+      "shot": "g_vc26.jpg",
+      "kicker": "STATE 5 · RED STARS",
+      "title": "THE <em>HEAT</em>",
+      "body": "Your <b>last known area</b> stays hot on the map. Get spotted or <span class=\"hl\">commit a crime</span> there and the stars come back."
+    },
+    {
+      "shot": "g_vc20.jpg",
+      "kicker": "RED ICONS UNDER THE STARS",
+      "title": "CHANGE YOUR <em>LOOK</em>",
+      "body": "Icons show what cops know: <b>face, outfit, car, weapon, partner, CCTV</b>. Mask up, <span class=\"hl\">change clothes</span>, swap cars, split up.",
+      "idx_right": true
+    },
+    {
+      "shot": "g_vc21.jpg",
+      "kicker": "BUSTED OR WASTED",
+      "title": "WHAT YOU <em>LOSE</em>",
+      "body": "Your <b>pocket cash</b>, a small BuckMe fee, unowned weapons and most likely your <span class=\"hl\">stash bags</span>. Bank cash first."
+    }
+  ],
+  "cta": {
+    "amb": "g_vc08_amb.jpg",
+    "title": "HOW MANY<br><em>STARS?</em>",
+    "neon": "your record 1–6",
+    "cutout": {
+      "img": "cut_suit.png",
+      "right": 20,
+      "top": 1000,
+      "w": 360
+    },
+    "save_small": "YOUR GTA 6 WANTED GUIDE"
+  },
+  "topic_keys": [
+    "gta 6 wanted level",
+    "6 stars gta 6",
+    "gta 6 heat system"
+  ],
+  "verified": false,
+  "caption": "GTA 6 wanted level explained 🚨 GTA 6 goes up to 6 stars, and the stars change to show the state of the chase: Cops Responding, Suspect Unknown, In Pursuit, Visual Lost and Heat. Plus the red heat icons (face, outfit, car, weapon, partner, CCTV), how to clear them and what you lose when you get busted. What's the most stars you escaped? 👇 Save this!\n#gta6 #grandtheftauto6 #gta6tips #gtavi #gta6wanted",
+  "first_comment": "What's the most wanted stars you escaped in GTA 6? 👇",
+  "tiktok_title": "GTA 6 wanted level explained"
+}

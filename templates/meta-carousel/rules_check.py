@@ -4,7 +4,10 @@ usage: rules_check.py <renderer> <data.json>   -> exit 1 on any error"""
 import json, os, re, subprocess, sys
 R, D = sys.argv[1], sys.argv[2]
 d = json.load(open(D)); err = []
-if not d.get('wallpaper'): err.append('no official wallpaper block')
+GTA = R.startswith('gta')  # 18.12.2026: GTA renderers use official screenshot ambients instead of the MW4 wallpaper
+if GTA:
+    if not (d.get('cover') or {}).get('amb'): err.append('GTA cover without official ambient background (cover.amb)')
+elif not d.get('wallpaper'): err.append('no official wallpaper block')
 if not d.get('topic_keys'): err.append('no topic_keys')
 # build slides = anatomy design
 if R == 'build_render' or d.get('weapons'):
@@ -20,7 +23,9 @@ if c.get('chips'): err.append('CTA chips are not allowed (CTA v2)')
 if not cut.get('img'): err.append('CTA without operator cut-out')
 elif (cut.get('right'), cut.get('top'), cut.get('w')) != (20, 1000, 360):
     err.append(f"CTA cut-out must be right 20 / top 1000 / w 360 (is {cut.get('right')}/{cut.get('top')}/{cut.get('w')})")
-if cut.get('img') and not re.search(r'(skin|cx_|operator)', cut['img']):
+if cut.get('img') and GTA and not re.match(r'cut_[a-z_]+\.png$', cut['img']):
+    err.append(f"GTA CTA cut-out {cut['img']} must be an official character cut-out (_build/gta/cut_*.png)")
+if cut.get('img') and not GTA and not re.search(r'(skin|cx_|operator)', cut['img']):
     err.append(f"CTA cut-out {cut['img']} is not an official operator render (standing full body)")
 # caption lint
 cap = d.get('caption', '')
