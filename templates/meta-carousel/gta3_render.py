@@ -273,7 +273,7 @@ def cta(d):
     c = d['cta']
     cut = c.get('cutout')
     body = (f'<div class="sun" style="right:-160px;top:560px;width:640px;height:640px"></div>'
-            + (f'<img class="cut" src="/_build/gta/{cut["img"]}" style="right:{cut.get("right", -60)}px;top:{cut.get("top", 560)}px;height:{cut.get("h", 860)}px">' if cut else '')
+            + (f'<img class="cut" src="/_build/gta/{cut["img"]}" style="right:{cut.get("right", -60)}px;top:{cut.get("top", 560)}px;' + (f'width:{cut["w"]}px;height:auto' if cut.get('w') else f'height:{cut.get("h", 860)}px') + '">' if cut else '')
             + f'<div class="h fit" style="top:250px" data-size="150" data-max="960">{c["title"]}</div>'
             + f'<div class="neon fit" style="top:560px" data-size="96" data-max="560">{E(c["neon"])}</div>'
             + f'<div class="save" style="top:780px"><small>{E(c.get("save_small", "YOUR GTA 6 CHEAT SHEET"))}</small><strong>SAVE THIS</strong></div>'

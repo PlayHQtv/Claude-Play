@@ -327,6 +327,8 @@ def slide(s, d):
     if s.get('hero'):
         hw = s.get('hero_w', 885); hh, h = hero(s['hero'], 365, s.get('hero_max', 470), maxw=hw, left=(1080 - hw) // 2 if hw > 885 else 50)
         body = head + hh + f'<div class="stack" style="top:{365 + h + 22}px;gap:10px">{rules(s["rules"])}</div>'
+        if s.get('foot'):  # 18.12.2026: hero slides can carry a short footnote under the rules
+            body += f'<div class="s1ft" style="top:{s.get("foot_top", 1262)}px">{E(s["foot"])}</div>'
     else:
         inner = ''.join(card(c, len(s.get('cards', [])) >= 5) for c in s.get('cards', [])) + (rules(s['rules']) if s.get('rules') else '') + (settings(s['settings'], s.get('bars')) if s.get('settings') else '')
         body = head + f'<div class="stack" style="top:365px;gap:{10 if s.get("bars") else 16}px">{inner}</div>'
