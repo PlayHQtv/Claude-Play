@@ -33,7 +33,7 @@
   },
   "slides": [
     {
-      "sec": "MOVEMENT 1/11 · THE SYSTEM",
+      "sec": "MOVEMENT 1/13 · THE SYSTEM",
       "title": "HOW IT WORKS",
       "shot": "mm_basics.jpg",
       "rules": [
@@ -56,12 +56,12 @@
       ]
     },
     {
-      "sec": "MOVEMENT 2/11 · MULTIPLAYER",
+      "sec": "MOVEMENT 2/13 · MULTIPLAYER",
       "title": "TAC SPRINT IN MP",
       "shot": "mm_bloodrush.jpg",
       "rules": [
         [
-          "PERK",
+          "WHAT",
           "Only with Blood Rush (Perk 2)."
         ],
         [
@@ -69,23 +69,23 @@
           "Blood Rush unlocks at Player Level 4."
         ],
         [
-          "INPUT",
+          "HOW",
           "Sprint button starts it by default."
         ],
         [
-          "REFILL",
-          "Kills refill stamina, Stim refreshes it."
+          "TIP",
+          "Kills refill stamina, Stim refreshes."
         ]
       ]
     },
     {
-      "sec": "MOVEMENT 3/11 · WARZONE",
+      "sec": "MOVEMENT 3/13 · WARZONE",
       "title": "TAC SPRINT IN WZ",
       "shot": "mm_airbase.jpg",
       "rules": [
         [
-          "DEFAULT",
-          "Every Operator has it, no perk needed."
+          "WHAT",
+          "Every Operator has it, no perk."
         ],
         [
           "SPEED",
@@ -96,13 +96,36 @@
           "Up to 4 seconds at full stamina."
         ],
         [
-          "TRICK",
-          "Melee out: it never runs out."
+          "TIP",
+          "Rotate with melee out: never runs out."
         ]
       ]
     },
     {
-      "sec": "MOVEMENT 4/11 · SLIDES",
+      "sec": "MOVEMENT 4/13 · SLIDES",
+      "title": "SUPINE SLIDE",
+      "shot": "mm_shoothouse.jpg",
+      "rules": [
+        [
+          "WHAT",
+          "Longer, lower slide, ends on your back."
+        ],
+        [
+          "HOW",
+          "Double-tap crouch while sprinting."
+        ],
+        [
+          "WHEN",
+          "Tight spaces and odd angles."
+        ],
+        [
+          "TIP",
+          "Keep shooting while you are low."
+        ]
+      ]
+    },
+    {
+      "sec": "MOVEMENT 5/13 · SLIDES",
       "title": "SLIDE TYPES",
       "shot": "mm_slide.jpg",
       "rules": [
@@ -111,21 +134,21 @@
           "Crouch out of a sprint, as always."
         ],
         [
-          "SUPINE",
-          "Double-tap crouch: longer, lower, on your back."
-        ],
-        [
           "MANTLE",
           "Mantle into a slide over cover."
         ],
         [
           "CANCEL",
           "No patch has removed slide cancel."
+        ],
+        [
+          "ADS",
+          "Slide straight into aiming."
         ]
       ]
     },
     {
-      "sec": "MOVEMENT 5/11 · WARZONE SEASON 1",
+      "sec": "MOVEMENT 6/13 · WARZONE SEASON 1",
       "title": "FASTER SLIDES",
       "shot": "mm_imjin.jpg",
       "rules": [
@@ -143,12 +166,12 @@
         ],
         [
           "ADS",
-          "No slide distance penalty while aiming."
+          "No slide distance penalty aiming."
         ]
       ]
     },
     {
-      "sec": "MOVEMENT 6/11 · MANTLING",
+      "sec": "MOVEMENT 7/13 · MANTLING",
       "title": "MANTLE CONTROL",
       "shot": "mm_mantle.jpg",
       "rules": [
@@ -171,7 +194,7 @@
       ]
     },
     {
-      "sec": "MOVEMENT 7/11 · CLIMB + HANG",
+      "sec": "MOVEMENT 8/13 · CLIMB + HANG",
       "title": "VERTICAL MOVES",
       "shot": "mm_climb.jpg",
       "rules": [
@@ -194,7 +217,7 @@
       ]
     },
     {
-      "sec": "MOVEMENT 8/11 · DIVE + WARZONE PERKS",
+      "sec": "MOVEMENT 9/13 · DIVE + WARZONE PERKS",
       "title": "DIVE + PERKS",
       "shot": "mm_cheongun.jpg",
       "rules": [
@@ -217,19 +240,19 @@
       ]
     },
     {
-      "sec": "MOVEMENT 9/11 · SETTINGS 1/2",
+      "sec": "MOVEMENT 10/13 · SETTINGS 1/3",
       "title": "SET IT UP",
       "gap": 16,
       "blocks": [
         {
           "cols": 1,
-          "h": 250,
+          "h": 230,
           "nm": 28,
           "sb": 18,
           "tiles": [
             {
-              "img": "poi_river.jpg",
-              "name": "SETTINGS · MOVEMENT",
+              "img": "mm_river_s.jpg",
+              "name": "SETTINGS › CONTROLLER › MOVEMENT",
               "sub": "Intelligent Movement + Movement Behaviors"
             }
           ]
@@ -239,12 +262,12 @@
             [
               "SPRINT ASSIST",
               "OFF",
-              "You decide when to sprint"
+              "Adds a delay and slows your aim"
             ],
             [
               "MANTLE ASSIST",
               "OFF",
-              "No climbing by accident"
+              "No climbing by accident in a fight"
             ],
             [
               "SLIDE/DIVE BEHAVIOR",
@@ -252,9 +275,9 @@
               "Tap to slide, hold to dive"
             ],
             [
-              "SLIDE MAINTAINS SPRINT",
-              "ON",
-              "Keep sprinting after a slide"
+              "SLIDE/DIVE ACTIVATION DELAY",
+              "SHORT",
+              "Less hold time before you slide"
             ]
           ],
           "foot": "TEST EVERY CHANGE IN THE MOBILITY COURSE"
@@ -262,19 +285,19 @@
       ]
     },
     {
-      "sec": "MOVEMENT 10/11 · SETTINGS 2/2",
-      "title": "FINE-TUNE",
+      "sec": "MOVEMENT 11/13 · SETTINGS 2/3",
+      "title": "SLIDE + SPRINT",
       "gap": 16,
       "blocks": [
         {
           "cols": 1,
-          "h": 250,
+          "h": 230,
           "nm": 28,
           "sb": 18,
           "tiles": [
             {
-              "img": "poi_songdo.jpg",
-              "name": "SETTINGS · MOVEMENT",
+              "img": "mm_songdo_s.jpg",
+              "name": "SETTINGS › CONTROLLER › MOVEMENT",
               "sub": "Movement Behaviors + Advanced Movement"
             }
           ]
@@ -282,24 +305,24 @@
         {
           "settings": [
             [
-              "TACTICAL SPRINT ACTIVATION",
-              "SINGLE TAP SPRINT",
-              "You choose when to Tac Sprint"
-            ],
-            [
-              "SLIDE/DIVE ACTIVATION DELAY",
-              "SHORT",
-              "Less hold time before you slide"
-            ],
-            [
               "AUTOMATIC AIRBORNE MANTLE",
               "OFF",
               "No auto ledge grabs mid-jump"
             ],
             [
-              "GROUNDED MANTLE",
-              "OFF",
-              "You decide when to climb"
+              "SLIDE MAINTAINS SPRINT",
+              "ON",
+              "Keep sprinting after a slide"
+            ],
+            [
+              "SPRINT/TAC SPRINT BEHAVIOR",
+              "TOGGLE",
+              "No holding the stick down"
+            ],
+            [
+              "TACTICAL SPRINT ACTIVATION",
+              "SINGLE TAP SPRINT",
+              "You choose when to Tac Sprint"
             ]
           ],
           "foot": "MP: TAC SPRINT NEEDS BLOOD RUSH"
@@ -307,9 +330,48 @@
       ]
     },
     {
-      "sec": "MOVEMENT 11/11 · SUMMARY",
+      "sec": "MOVEMENT 12/13 · SETTINGS 3/3",
+      "title": "FINAL TOUCH",
+      "gap": 16,
+      "blocks": [
+        {
+          "cols": 1,
+          "h": 360,
+          "nm": 28,
+          "sb": 18,
+          "tiles": [
+            {
+              "img": "mm_reactor.jpg",
+              "name": "SETTINGS › CONTROLLER › MOVEMENT",
+              "sub": "Advanced Movement"
+            }
+          ]
+        },
+        {
+          "settings": [
+            [
+              "GROUNDED MANTLE",
+              "OFF",
+              "You decide when to climb"
+            ],
+            [
+              "AUTO MOVE FORWARD",
+              "OFF",
+              "No surprise running"
+            ],
+            [
+              "AUTO DOOR PEEK",
+              "OFF",
+              "Doors only open when you want"
+            ]
+          ],
+          "foot": "SUPINE SLIDE: DOUBLE-TAP CROUCH"
+        }
+      ]
+    },
+    {
+      "sec": "MOVEMENT 13/13 · SUMMARY",
       "title": "MP VS WARZONE",
-      "shot": "mm_settings.jpg",
       "rules": [
         [
           "TAC SPRINT",
@@ -327,7 +389,10 @@
           "THE REST",
           "Mantle, climb, hang: same in both."
         ]
-      ]
+      ],
+      "hero": "ka_s1_bp_wide.jpg",
+      "hero_w": 980,
+      "hero_max": 420
     }
   ],
   "cta": {
@@ -347,9 +412,9 @@
       "hide_br": 1
     }
   },
-  "source": "Tier 1: callofduty.com blog 'Modern Warfare 4 Multiplayer: Movement, Gunplay, Modes & Maps' (21.08.2026): Mantle Slide, Mantle Momentum, Mantle Steering (steer, ADS, abort), Supine Slide (double-tap crouch during sprint), Pipe Climb + Fast Pipe Slide (hold crouch), Hang Shimmy, Hang Lean (360°), Climbing Jump, chaining sprint/slide/mantle/climb/prone; Tactical Sprint 'movement now changes as stamina is depleted' (posture and stride). callofduty.com MW4 launch patch notes (Oct 2026): Tactical Sprint moved to Blood Rush (second perk tier), pressing sprint triggers it by default, single-tap/double-tap options in Movement Advanced Settings; launch perk list: Blood Rush kills refill stamina, Stim refreshes Tactical Sprint; Create-a-Class blog: Blood Rush unlocks at Player Level 4. Warzone Season 1 patch notes (Raven, 05.11.): Tactical Sprint default, ~0.5 m/s depending on weapon, up to four seconds at full stamina, no stamina use with Melee Weapon; Slide: cooldown -400 ms, slide-to-sprint delay removed, slide-to-jump -200 ms and -25% height penalty, ADS slide distance penalty removed; Dive-to-Fire improved; Perks: Mountaineer (faster climbing and mantling, combat roll), Drill Instructor (increases squad sprint speed). Tier 2: tourneytimenetwork/gameboost (no omnimovement; slide cancel not removed in any patch notes; dive forward), senseos (same moves in MP, DMZ, Warzone),  Images: official MW4 MP deep-dive screenshots (mv_004/010/011/012/016, cropped above logos), official Blood Rush perk art, official Hajin POI screenshots (Chang-San Air Base, Imjin, Cheongun), official PC Intel art (summary slide), Reece operator. Settings (16.12. user asked to add them): same verified sources as the 28.11. movement settings post: GameSpot 16.10. + IGN best settings (Sprint Assist Off, Mantle Assist Off, Tap to Slide, Slide Maintains Sprint On, Slide/Dive Activation Delay Short, Automatic Airborne Mantle Off, Grounded Mantle Off, Tactical Sprint Activation Single Tap Sprint). Tile images: official Hajin POI screenshots (river, Songdo).",
-  "notes": "Main chat 17.12. 00:03: CSI 'mw4 movement mechanics' 109.8K +1000%, 'call of duty warzone movement' 294.6K +869%. User: 'Mache den movement Post sehr detailliert, bebildert und logisch fertig'. Settings slide replaced by MP vs Warzone summary (movement settings already had their own post 28.11.). | verifier FAIL (NO OMNI dive wording, caption settings) -> fixed + nits applied. | Scheduled Sat 19.12. 18:03 (Metricool 472008321), 11 slides, QA 0/0, OCR OK, byte check 11/11, tmp cleaned. | 17.12. 20:32 user: add matching settings -> 2 settings slides added (now 13 slides). | v2 with settings: verifier PASS, Metricool post replaced (new id 473418510, uuid 3347754369440498138), still Sat 19.12. 18:03, 13 slides, byte check 13/13, tmp cleaned.",
-  "caption": "MW4 movement explained 🏃 Every mechanic in one guide: how Tactical Sprint works in Multiplayer (Blood Rush) vs Warzone (default, about +0.5 m/s for up to 4 seconds), all slide types, the faster Warzone slides, mantle control, climbing and hanging, dive, the movement perks and the best movement settings. Which move do you use most? 👇 Save this for your next match!\n#mw4 #warzone #mw4movement #mw4tips #warzonetips",
+  "source": "Tier 1: callofduty.com blog 'Modern Warfare 4 Multiplayer: Movement, Gunplay, Modes & Maps' (21.08.2026): Mantle Slide, Mantle Momentum, Mantle Steering (steer, ADS, abort), Supine Slide (double-tap crouch during sprint), Pipe Climb + Fast Pipe Slide (hold crouch), Hang Shimmy, Hang Lean (360°), Climbing Jump, chaining sprint/slide/mantle/climb/prone; Tactical Sprint 'movement now changes as stamina is depleted' (posture and stride). callofduty.com MW4 launch patch notes (Oct 2026): Tactical Sprint moved to Blood Rush (second perk tier), pressing sprint triggers it by default, single-tap/double-tap options in Movement Advanced Settings; launch perk list: Blood Rush kills refill stamina, Stim refreshes Tactical Sprint; Create-a-Class blog: Blood Rush unlocks at Player Level 4. Warzone Season 1 patch notes (Raven, 05.11.): Tactical Sprint default, ~0.5 m/s depending on weapon, up to four seconds at full stamina, no stamina use with Melee Weapon; Slide: cooldown -400 ms, slide-to-sprint delay removed, slide-to-jump -200 ms and -25% height penalty, ADS slide distance penalty removed; Dive-to-Fire improved; Perks: Mountaineer (faster climbing and mantling, combat roll), Drill Instructor (increases squad sprint speed). Tier 2: tourneytimenetwork/gameboost (no omnimovement; slide cancel not removed in any patch notes; dive forward), senseos (same moves in MP, DMZ, Warzone),  Images: official MW4 MP deep-dive screenshots (mv_004/010/011/012/016, cropped above logos), official Blood Rush perk art, official Hajin POI screenshots (Chang-San Air Base, Imjin, Cheongun), official PC Intel art (summary slide), Reece operator. Settings (16.12. user asked to add them): same verified sources as the 28.11. movement settings post: GameSpot 16.10. + IGN best settings (Sprint Assist Off, Mantle Assist Off, Tap to Slide, Slide Maintains Sprint On, Slide/Dive Activation Delay Short, Automatic Airborne Mantle Off, Grounded Mantle Off, Tactical Sprint Activation Single Tap Sprint). Tile images: official Hajin POI screenshots (river, Songdo). v3 (17.12. 23:14 user: more explanations + settings): Supine Slide 'opens new tactical possibilities in tight spaces, letting you stay in the fight from unconventional angles' (official blog); slide into ADS (gameboost preview coverage); Warzone melee rotation tip (tourneytimenetwork, from Raven notes); Sprint Assist Off 'adds a delay and slows your aim after a sprint' (ConquestCapped 26.10.); Mantle Assist Off prevents unwanted climbing in gunfights (Playhub); Toggle / Auto Move Forward Off / Auto Door Peek Off (GameSpot, IGN, Beebom); menu path Settings > Controller > Movement (playermanual / Dexerto). Images added: official Hajin POI shots (Dead Town, Reactor).",
+  "notes": "Main chat 17.12. 00:03: CSI 'mw4 movement mechanics' 109.8K +1000%, 'call of duty warzone movement' 294.6K +869%. User: 'Mache den movement Post sehr detailliert, bebildert und logisch fertig'. Settings slide replaced by MP vs Warzone summary (movement settings already had their own post 28.11.). | verifier FAIL (NO OMNI dive wording, caption settings) -> fixed + nits applied. | Scheduled Sat 19.12. 18:03 (Metricool 472008321), 11 slides, QA 0/0, OCR OK, byte check 11/11, tmp cleaned. | 17.12. 20:32 user: add matching settings -> 2 settings slides added (now 13 slides). | v2 with settings: verifier PASS, Metricool post replaced (new id 473418510, uuid 3347754369440498138), still Sat 19.12. 18:03, 13 slides, byte check 13/13, tmp cleaned. | v3 17.12. 23:14: user wants it more valuable: + Supine Slide slide (WHAT/HOW/WHEN/TIP), 3 settings slides with reasons (all 9 settings of 28.11. post), 13 content slides. | 18.12. audit after user complaint (DMZ post crops): cover recropped (head cut), summary image (face crops) -> hero ka_s1_bp_wide full frame, Supine slide aerial map -> MP map Shoot House ground view.",
+  "caption": "MW4 movement explained 🏃 The full guide: how Tactical Sprint works in Multiplayer (Blood Rush) vs Warzone (built in, about +0.5 m/s for up to 4 seconds), how and when to use the Supine Slide, mantle control, climbing and hanging, the faster Warzone slides, the movement perks and every movement setting with the reason why. Which move do you use most? 👇 Save this!\n#mw4 #warzone #mw4movement #mw4tips #warzonetips",
   "first_comment": "Supine Slide, Mantle Slide or Tac Sprint with a knife out: what's your go-to? 👇",
   "tiktok_title": "MW4 movement explained"
 }

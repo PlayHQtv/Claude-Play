@@ -53,42 +53,26 @@
     {
       "sec": "THE NEW MELEE SYSTEM",
       "title": "BLOCK VS PARRY",
-      "gap": 16,
-      "blocks": [
-        {
-          "cols": 1,
-          "h": 320,
-          "nm": 30,
-          "sb": 19,
-          "tiles": [
-            {
-              "img": "oic_makarov.png",
-              "pos": "50% 60%",
-              "name": "MAKAROV",
-              "sub": "The final fight uses the same melee rules"
-            }
-          ]
-        },
-        {
-          "rules": [
-            [
-              "BLOCK",
-              "Hold block to absorb a hit."
-            ],
-            [
-              "PARRY",
-              "Block just before the hit lands."
-            ],
-            [
-              "COUNTER",
-              "Attack right after a parry."
-            ],
-            [
-              "TAKEDOWN",
-              "Press the prompt to finish him."
-            ]
-          ]
-        }
+      "hero": "oic_makarov.png",
+      "hero_w": 980,
+      "hero_max": 430,
+      "rules": [
+        [
+          "BLOCK",
+          "Hold block to absorb a hit."
+        ],
+        [
+          "PARRY",
+          "Block just before the hit lands."
+        ],
+        [
+          "COUNTER",
+          "Attack right after a parry."
+        ],
+        [
+          "TAKEDOWN",
+          "Press the prompt to finish him."
+        ]
       ]
     },
     {
@@ -333,7 +317,7 @@
     }
   },
   "source": "Tier 1: callofduty.com/modernwarfare4/campaign ('close-quarters combat in New York'; 'operator-turned-outlaw Captain Price'); callofduty.com 'Ready for Launch: Multiplayer Maps and Modes' (21.10.2026): Rooftops 6v6 = snow-lined rooftops of New York's 'Hotel Times West' (greenhouse, HVAC, boiler room, patio...), NYC 2v2 Gunfight = wintry night downtown, large stage in the center. Official trophy/achievement texts (Steam list as reported by howtovideogame/IGN/Game8/CoD Wiki): Safety's On = 'Defeat all enemies in the kitchen of Out in the Cold without firing your gun on Hardened or harder' (Gold, 50 G); Can't Touch This = 'Defeat Makarov on Veteran difficulty or higher without getting hit in the alley' (Gold, 50 G). CoD Wiki 'Out in the Cold' (infobox + weapon loadout): mission 2, John Price, New York City, enemies Konni Group / Milena Romanova / Makarov / Nox Club bouncers, next Following Orders, weapons found: Krait P68, .50 GS, VEL 46; multiplayer maps tied to the level: NYC, Rooftops. Tier 2 (walkthroughs, all agree): Game8 (objectives Follow Milena / Locate Makarov / Chase Makarov / Fight Makarov; losing Milena or shooting civilians fails; chase has no gunfights; VEL 46 dropped in the hallway before the kitchen; bottles disarm), KeenGamer (mission 2 of 16, No More Rules calling card, each of the 16 missions has one reward, rewards carry into MP and DMZ), CODEX (melee: block, parry just before the hit, counter; doorway tip), QuestDuo/dotgg (route over the Hotel Times West roof; parry Makarov's knife; nothing missable, missions replayable), Hardcore Gamer (one hit fails Can't Touch This). Images: CoD Wiki file mirror originals: OutInTheCold SelectScreen MW4, Campaign Promo22 MW4 (cropped above the baked-in logos), SafetysOn / CantTouchThis Achievement Images + Trophy Icons, Makarov 2026 Infobox MW4, NoMoreRules CallingCard MW4, Price Reveal MW4 (key art, no logo); weapon renders weapons/mw4; mp_rooftops / mp_nyc official map images (cached); CTA cx_skin_price_default. Secrets (Tier 2, two independent outlets agree: fanboydestroy.com + css3clickchart.com 03.11.2026, vandal 27.10.2026): club guard does the Henry Cavill arm reload (Mission: Impossible - Fallout nod); TV in the apartment during the chase shows a GTA-6-like game screen. Collectibles: none in this mission (CODEX, AFK Times: collectibles only in Following Orders, Stranded, Escape). Secret trophies Hold the Line (finish on any difficulty) and Was It Worth It? (Realism) are hidden (allthings.how, AFK Times). Safety's On prep: 2 empty bottles from the lounge tables; switch difficulty via pause before the part; Can't Touch This = knife bout + two-phase fistfight (Hardcore Gamer). Sprint before jumps (CODEX), jump on roof slides (Game8). Slide 5 image: official Price Operator Default MW4 render (CoD Wiki).",
-  "notes": "Main chat 14.12.2026 (user: 'Mache mir den vollständigen und sehr ausführlichen Post mit vielen visuellen Elementen'), CSI 14.12.: 'out in the cold mw4' 267K +1000%. Explain post -> Tue 15.12. ~10:00 slot. No story spoilers (Milena's fate, the ending and Price's capture left out on purpose). | 14.12. 20:24 user: 'explained how to solve post mit den rewards und geheimen Missionen sowie die Trophäen' -> how-to-solve structure + SECRETS slide. No secret missions exist in this level (told the user). | Verifier 14.12. FAIL (secret trophies overstated, 'no secret mission' unsourced, same Price face on slides 5+9, kicker tight) -> fixed: slide 5 now official Price operator render. | Re-check PASS. Scheduled Tue 15.12. 10:03 Berlin (Metricool id 468396339, uuid -2993904860608574007), QA 0/0, OCR OK, byte check 11/11, playhq/tmp cleaned.",
+  "notes": "Main chat 14.12.2026 (user: 'Mache mir den vollständigen und sehr ausführlichen Post mit vielen visuellen Elementen'), CSI 14.12.: 'out in the cold mw4' 267K +1000%. Explain post -> Tue 15.12. ~10:00 slot. No story spoilers (Milena's fate, the ending and Price's capture left out on purpose). | 14.12. 20:24 user: 'explained how to solve post mit den rewards und geheimen Missionen sowie die Trophäen' -> how-to-solve structure + SECRETS slide. No secret missions exist in this level (told the user). | Verifier 14.12. FAIL (secret trophies overstated, 'no secret mission' unsourced, same Price face on slides 5+9, kicker tight) -> fixed: slide 5 now official Price operator render. | Re-check PASS. Scheduled Tue 15.12. 10:03 Berlin (Metricool id 468396339, uuid -2993904860608574007), QA 0/0, OCR OK, byte check 11/11, playhq/tmp cleaned. | 18.12. audit: slide 3 Makarov face was cropped in a tile -> full image as hero.",
   "caption": "How to solve Out in the Cold ❄️ Mission 2 of the Modern Warfare 4 campaign, step by step: the 4 objectives, block vs parry, every weapon you find, both Gold trophies (Safety's On and Can't Touch This), the 2 easter eggs and the No More Rules calling card. Which trophy was harder for you? 👇 Save this for your run!\n#mw4 #mw4campaign #modernwarfare4 #outinthecold #mw4tips",
   "first_comment": "Safety's On or Can't Touch This: which one took you longer? 👇",
   "tiktok_title": "Out in the Cold: how to solve it"
