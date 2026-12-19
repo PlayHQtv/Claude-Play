@@ -73,6 +73,8 @@ Every run that finds a useful new source adds it under "Candidates" with date + 
 - Status 13.12.: games.gg, Mobalytics, codmetahub, botlobbies stay at 2 uses (no new use this week). No clear factual error in any source this week -> nothing dropped.
 - 16.12.2026: cod-france.com patch-notes tracker – dated French recaps of every MW4 patch, Dec 14 values (JAK 12, Osprey, Han 86, Striga) matched the official notes (1 use, cross-check only).
 
+- 19.12.2026: dein-gamepuls.de – German MW4 news with timestamps into the official developer videos (Ranked Season 2 preview 18.12.: Hijack scoring, 2FA from Crimson, Top 250 review matched cod-france + the official post), 1 use, cross-check only.
+
 ## Never
 - Leak/datamine accounts, leak 'news' sites (e.g. u4n, fenixbazaar Reloaded 'leak' articles), boosting/currency vendor blogs (kingboost, epinpay, mmoexp – pointers only, never cite), reWASD/cheat sites, re-upload channels, boosting/blueprint shops with guides (e.g. unplayed.gg – sells weapon-leveling boosts; added 06.12.2026; u7buy and ggmarket.net – game-currency / boosting shops, added 13.12.2026: u7buy was cited as a Tier 2 cross-check in the Reece post 10.12. -> never again), AI-generated "news" sites, sources with watermarks we would show.
 
