@@ -19,5 +19,7 @@ python3 $R.py $D $O >/dev/null 2>&1
 python3 qa.py $O > $O.qa 2>/dev/null && rc=0 || rc=$?; grep -E "^QA|ERROR|contrast|unknown words" $O.qa; [ $rc = 0 ] || { echo "QA ERROR - stop"; exit 1; }
 # OCR read-back (Tesseract, 11.12.2026): every build code and every text line must be readable on the rendered slides
 python3 ocr_check.py $D $O > $O.ocr && rc=0 || rc=$?; cat $O.ocr; [ $rc = 0 ] || { echo "OCR ERROR - stop"; exit 1; }
+# faces/heads cut by an image crop + blurry upscales (weekly review 20.12.2026: 3 posts in one week - Makarov tile, movement cover, DMZ keep gear)
+python3 crop_check.py $O > $O.crop 2>/dev/null && rc=0 || rc=$?; grep -E "^(ERROR|WARN|NOTE|CROP)" $O.crop; [ $rc = 0 ] || { echo "CROP ERROR - stop"; exit 1; }
 i=0; for f in $(ls $O/*.jpg | sort); do i=$((i+1)); if [ -z "$S" ] || [[ " $S " == *" $i "* ]]; then cp $f $U/${T}_$(basename $f | cut -c1-2).jpg; fi; done
 echo "to sign:"; ls $U | sed "s#^#__BRx08__/tmp/#; s#\.jpg##"

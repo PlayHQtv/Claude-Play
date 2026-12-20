@@ -16,3 +16,8 @@ description = "Image CDN URL with a real cloud name"
 regex = '''res\.cloudinary\.com/[a-z0-9_-]{3,}/'''
 [rules.allowlist]
 regexes = ['''res\.cloudinary\.com/(demo|<cloud>|\$\{?[A-Z_]+\}?)/''']
+
+[[rules]]
+id = "post-id"
+description = "Scheduler post id / uuid in notes (weekly run 20.12.2026: 15 files had them). Write <id> instead."
+regex = '''(?i)\b(uuid|id|metricool)[ :=]+-?[0-9]{9,}\b'''
