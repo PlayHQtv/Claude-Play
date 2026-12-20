@@ -142,6 +142,24 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .toc{position:absolute;left:60px;right:60px;display:flex;flex-wrap:wrap;gap:10px}
 .toc span{font-family:AN;font-size:25px;color:#fff;background:rgba(255,255,255,.10);border:2px solid rgba(255,255,255,.22);padding:4px 14px;transform:skewX(-12deg)}
 .toc span b{color:#ffe14a;margin-right:8px}
+/* --- v5: logo, effects, poster images with overlapping sticker cards --- */
+.fnlogo{height:58px;width:auto;display:block;filter:drop-shadow(3px 4px 0 #6b2bff) drop-shadow(0 0 18px rgba(160,90,255,.8));margin-right:16px;transform:rotate(-3deg)}
+.hdr .chip:not(.c2){display:none}
+.fx{position:absolute;inset:0;pointer-events:none}
+.fx i{position:absolute;border-radius:50%;background:#fff}
+.fx b{position:absolute;color:#ffe14a;font-family:AN;text-shadow:0 0 16px rgba(255,225,74,.9);font-weight:400}
+.beam{position:absolute;left:-200px;top:120px;width:1500px;height:220px;transform:rotate(-12deg);
+ background:linear-gradient(90deg,transparent,rgba(130,180,255,.12) 30%,rgba(255,255,255,.16) 50%,rgba(200,120,255,.12) 70%,transparent);filter:blur(18px)}
+.plate{position:absolute;left:52px;width:976px;border-radius:26px;transform:rotate(2.2deg);
+ background:linear-gradient(120deg,#ffe14a,#ff5ccf 55%,#7a4bff);box-shadow:0 0 50px rgba(255,92,207,.45)}
+.panel{border:6px solid #fff!important;box-shadow:0 20px 50px rgba(0,0,0,.55)!important;transform:rotate(-1.4deg)!important}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(255,255,255,.18),transparent 30%,transparent 70%,rgba(20,10,70,.35));pointer-events:none}
+.rows{counter-reset:c}
+.row::after{counter-increment:c;content:counter(c,decimal-leading-zero)!important;inset:auto!important;right:22px!important;top:10px!important;background:none!important;font-family:AN;font-size:64px;line-height:1;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.28);transform:skewX(-10deg)}
+.row{background:linear-gradient(150deg,color-mix(in srgb,var(--r) 42%,#1d1660) 0%,#1a1453 40%,#100c3a 100%)!important}
+.tile{box-shadow:0 0 0 4px rgba(255,255,255,.9),0 16px 30px rgba(0,0,0,.5)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,rgba(255,255,255,.28),transparent 28%);pointer-events:none}
+.info,.wcard{box-shadow:inset 0 0 0 3px rgba(255,255,255,.14)}
 """
 
 
@@ -164,10 +182,21 @@ def prog(i, n):
     return '<div class="prog">' + ''.join(f'<i class="{"on" if k == i else ""}"></i>' for k in range(n)) + '</div>'
 
 
+def fx_html(i):
+    import random
+    r = random.Random(i * 7 + 3); out = '<div class="beam"></div><div class="fx">'
+    for _ in range(46):
+        z = r.choice([4, 5, 6, 8, 10, 14]); bl = 0 if z < 9 else 2
+        out += f'<i style="left:{r.randint(0, 1070)}px;top:{r.randint(0, 1430)}px;width:{z}px;height:{z}px;opacity:{r.uniform(.25, .8):.2f};filter:blur({bl}px)"></i>'
+    for x, y, z in [(r.randint(880, 1020), r.randint(200, 330), 46), (r.randint(30, 90), r.randint(1240, 1330), 34), (r.randint(700, 860), r.randint(170, 240), 26)]:
+        out += f'<b style="left:{x}px;top:{y}px;font-size:{z}px">✦</b>'
+    return out + '</div>'
+
+
 def page(body, d, i, n, speed=False):
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
-            + '<div class="bgimg"></div><div class="dots"></div><div class="speed"></div><div class="storm"></div>'
-            + f'<div class="hdr"><div class="chip">FORTNITE</div><div class="chip c2">{E(d["hdr"])}</div></div>'
+            + '<div class="bgimg"></div><div class="dots"></div><div class="speed"></div><div class="storm"></div>' + fx_html(i)
+            + f'<div class="hdr"><img class="fnlogo" src="/{IMG_DIR}/fn_logo.svg"><div class="chip">FORTNITE</div><div class="chip c2">{E(d["hdr"])}</div></div>'
             + '<img class="logo" src="/assets/logo.png">' + body + prog(i, n)
             + '<script>document.fonts.ready.then(()=>{const im=[...document.images];Promise.all(im.map(x=>x.complete?1:new Promise(r=>{x.onload=x.onerror=r})))'
               '.then(()=>document.body.setAttribute("data-ready",1))})</script></body></html>')
@@ -180,7 +209,7 @@ def rows_html(rows, top, big=False):
 
 def cover(d, n):
     c = d['cover']
-    b = (f'<div class="panel" style="top:200px;height:560px;">{img_html(c.get("img"), c.get("img_label"))}</div>'
+    b = (f'<div class="plate" style="top:206px;height:560px"></div><div class="panel" style="top:200px;height:560px;">{img_html(c.get("img"), c.get("img_label"))}</div>'
          + (burst(c['burst'], 760, 176, 0) if c.get('burst') else '')
          + f'<div class="kick" style="position:absolute;left:60px;top:790px">{E(c["kicker"])}</div>'
          + f'<div class="title out" style="position:absolute;left:56px;top:842px;font-size:{c.get("size", 136)}px">{c["big"]}</div>'
@@ -203,9 +232,10 @@ def slide(s, d, i, n):
                     + rows_html(s['rows'], s.get('rows_top', t_end + 150), big=True), d, i, n)
     b = (f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
          f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
+         f'<div class="plate" style="top:{top + 6}px;height:{h}px"></div>'
          f'<div class="panel" style="top:{top}px;height:{h}px;">{img_html(s.get("img"), s.get("img_label"))}</div>'
          + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', top - 26), 0, 1) if s.get('burst') else '')
-         + rows_html(s['rows'], s.get('rows_top', top + h + 46))
+         + rows_html(s['rows'], s.get('rows_top', top + h - 40))
          + (f'<div class="src">{E(s["src"])}</div>' if s.get('src') else ''))
     return page(b, d, i, n)
 
