@@ -57,6 +57,7 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .row .k s{text-decoration:none;font-family:AN;font-size:32px;letter-spacing:1px;color:var(--k);background:var(--r);padding:6px 18px;transform:skewX(-12deg);display:inline-block}
 .row .v{flex:1;color:#fff;font-family:IT;font-weight:600;font-size:29px;line-height:1.25;padding:20px 26px 20px 6px;display:flex;align-items:center}
 .row .v span{display:block}
+.rows.big{gap:34px}.rows.big .row .k{flex-basis:320px}.rows.big .row .v{font-size:36px;padding:44px 30px 44px 6px}.rows.big .row .k s{font-size:40px}
 .row .v b{font-weight:800;color:var(--y)}
 .bubble{position:absolute;background:#fff;color:var(--k);border-radius:28px;padding:22px 34px;font-family:IT;font-weight:800;font-size:32px;line-height:1.25;
  box-shadow:0 18px 40px rgba(5,4,40,.4)}
@@ -93,8 +94,8 @@ def page(body, d, i, n, speed=False):
               '.then(()=>document.body.setAttribute("data-ready",1))})</script></body></html>')
 
 
-def rows_html(rows, top):
-    return f'<div class="rows" style="top:{top}px">' + ''.join(
+def rows_html(rows, top, big=False):
+    return f'<div class="rows{" big" if big else ""}" style="top:{top}px">' + ''.join(
         f'<div class="row"><div class="k"><s>{E(k)}</s></div><div class="v"><span>{v}</span></div></div>' for k, v in rows) + '</div>'
 
 
@@ -113,6 +114,11 @@ def slide(s, d, i, n):
     two = '<br>' in s['title']; size = s.get('size', 104)
     t_end = 248 + int(size * .98 * (2 if two else 1))
     top = s.get('img_top', t_end + 34); h = s.get('img_h', 840 - top)
+    if not s.get('img') and not s.get('img_label'):
+        return page(f'<div class="kick" style="position:absolute;left:60px;top:196px">{E(s["sec"])}</div>'
+                    f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
+                    + (burst(s['burst'], 790, 250, 0, 1) if s.get('burst') else '')
+                    + rows_html(s['rows'], s.get('rows_top', t_end + 150), big=True), d, i, n)
     b = (f'<div class="kick" style="position:absolute;left:60px;top:196px">{E(s["sec"])}</div>'
          f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
          f'<div class="panel" style="top:{top}px;height:{h}px;">{img_html(s.get("img"), s.get("img_label"))}</div>'
@@ -124,10 +130,12 @@ def slide(s, d, i, n):
 
 def cta(d, n):
     c = d['cta']
-    b = (f'<div class="title out" style="position:absolute;left:56px;top:230px;font-size:{c.get("size", 128)}px">{c["title"]}</div>'
-         f'<div class="bubble" style="left:56px;top:640px;width:680px">{c["bubble"]}</div>'
-         f'<div class="panel" style="top:820px;height:400px;">{img_html(c.get("img"), c.get("img_label"))}</div>'
-         + burst('SAVE THIS', 780, 540, 0, 1)
+    y0 = c.get('top', 230 if c.get('img') else 400)
+    b = (f'<div class="title out" style="position:absolute;left:56px;top:{y0}px;font-size:{c.get("size", 128)}px">{c["title"]}</div>'
+         f'<div class="bubble" style="left:56px;top:{y0 + 410}px;width:680px">{c["bubble"]}</div>'
+         + (f'<div class="panel" style="top:820px;height:400px;">{img_html(c.get("img"), c.get("img_label"))}</div>' if c.get('img') else '')
+         + (f'<img src="/{IMG_DIR}/{E(c["cut"])}" style="position:absolute;left:{(1080 - c.get("cut_w", 960)) // 2}px;top:{c.get("cut_top", 700)}px;width:{c.get("cut_w", 960)}px;filter:drop-shadow(0 24px 40px rgba(5,4,40,.55))">' if c.get('cut') else '')
+         + burst('SAVE THIS', 780, y0 + 310, 0, 1)
          + f'<div class="src" style="bottom:150px;opacity:.95;font-size:26px">{E(c["follow"])}</div>'
          + f'<div class="src">{E(d["source"])}</div>')
     return page(b, d, n - 1, n, speed=True)
