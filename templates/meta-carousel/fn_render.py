@@ -120,7 +120,33 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .info .wd{font-family:IT;font-weight:600;font-size:27px;line-height:1.28;color:#e9e6ff}
 .info .wd b{color:#ffe14a;font-weight:800}
 .info .sp{position:absolute;left:26px;right:26px;bottom:20px;font-family:IT;font-weight:800;font-size:17px;letter-spacing:1px;color:var(--c4);text-transform:uppercase}
+
+/* --- v4: clear card grid, playful tilts --- */
+.rows{display:grid!important;grid-template-columns:1fr 1fr;gap:24px 20px!important;filter:drop-shadow(0 16px 22px rgba(0,0,0,.5))}
+.rows .row:last-child:nth-child(odd){grid-column:span 2}
+.row{flex-direction:column!important;align-items:flex-start!important;padding:16px 22px 20px 26px;min-height:0;
+ clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,18px 100%,0 calc(100% - 18px))!important;
+ background:linear-gradient(150deg,color-mix(in srgb,var(--r) 38%,#1a1352) 0%,#16114a 42%,#0d0a32 100%)!important}
+.row::before{width:100%!important;height:6px!important;top:0!important;bottom:auto!important;box-shadow:0 0 18px var(--r)!important}
+.rows .row:nth-child(4n+1){transform:rotate(-1.4deg)}.rows .row:nth-child(4n+2){transform:rotate(1.1deg) translateY(6px)}
+.rows .row:nth-child(4n+3){transform:rotate(.9deg)}.rows .row:nth-child(4n+4){transform:rotate(-1deg) translateY(6px)}
+.row .k{flex:none!important;padding:0!important;margin:4px 0 8px -4px}
+.row .k s{font-size:26px!important;padding:3px 14px!important}
+.row .v{padding:0!important;font-size:27px!important;line-height:1.22!important;font-weight:600}
+.rows .row:last-child:nth-child(odd){transform:rotate(-.6deg)}
+.panel{transform:rotate(-.8deg)}
+.grid .tile:nth-child(3n+1){transform:rotate(-1.3deg)}.grid .tile:nth-child(3n+2){transform:rotate(.9deg) translateY(8px)}.grid .tile:nth-child(3n+3){transform:rotate(-.5deg)}
+.grid .info:nth-child(odd){transform:rotate(-1.1deg)}.grid .info:nth-child(even){transform:rotate(1deg) translateY(10px)}
+.wcard:nth-child(1){transform:rotate(-.9deg)}.wcard:nth-child(2){transform:rotate(.8deg)}
+.cnum{display:inline-block;font-family:AN;font-size:30px;color:#0b0a26;background:#fff;padding:0 12px;margin-right:14px;transform:skewX(8deg);letter-spacing:1px}
+.toc{position:absolute;left:60px;right:60px;display:flex;flex-wrap:wrap;gap:10px}
+.toc span{font-family:AN;font-size:25px;color:#fff;background:rgba(255,255,255,.10);border:2px solid rgba(255,255,255,.22);padding:4px 14px;transform:skewX(-12deg)}
+.toc span b{color:#ffe14a;margin-right:8px}
 """
+
+
+def sec_html(s):
+    return (f'<span class="cnum">{E(s["chap"])}</span>' if s.get('chap') else '') + E(s['sec'])
 
 
 def img_html(name, label):
@@ -159,6 +185,7 @@ def cover(d, n):
          + f'<div class="kick" style="position:absolute;left:60px;top:790px">{E(c["kicker"])}</div>'
          + f'<div class="title out" style="position:absolute;left:56px;top:842px;font-size:{c.get("size", 136)}px">{c["big"]}</div>'
          + rows_html(c['rows'], c.get('rows_top', 1130))
+         + (f'<div class="toc" style="top:{c.get("toc_top", 1290)}px">' + ''.join(f'<span><b>{i + 1:02d}</b>{E(t)}</span>' for i, t in enumerate(c['toc'])) + '</div>' if c.get('toc') else '')
          + f'<div class="swipe out">{E(c.get("swipe", "SWIPE ›"))}</div>')
     return page(b, d, 0, n, speed=True)
 
@@ -170,11 +197,11 @@ def slide(s, d, i, n):
     t_end = 248 + int(size * .98 * (2 if two else 1))
     top = s.get('img_top', t_end + 34); h = s.get('img_h', 840 - top)
     if not s.get('img') and not s.get('img_label'):
-        return page(f'<div class="kick" style="position:absolute;left:60px;top:196px">{E(s["sec"])}</div>'
+        return page(f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
                     f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
                     + (burst(s['burst'], 790, 250, 0, 1) if s.get('burst') else '')
                     + rows_html(s['rows'], s.get('rows_top', t_end + 150), big=True), d, i, n)
-    b = (f'<div class="kick" style="position:absolute;left:60px;top:196px">{E(s["sec"])}</div>'
+    b = (f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
          f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
          f'<div class="panel" style="top:{top}px;height:{h}px;">{img_html(s.get("img"), s.get("img_label"))}</div>'
          + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', top - 26), 0, 1) if s.get('burst') else '')
@@ -192,7 +219,7 @@ def tile_html(t, h):
 
 
 def head_html(s, size):
-    return (f'<div class="kick" style="position:absolute;left:60px;top:196px">{E(s["sec"])}</div>'
+    return (f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
             f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
             + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', 250), 0, 1) if s.get('burst') else ''))
 
