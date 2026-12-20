@@ -223,7 +223,7 @@ def tip(s, d, i, total):
         facts = '<div class="facts{1}" style="top:{0}px">'.format(y + (385 if d.get('style', 'v4') == 'v4' else 370), ' f3' if len(s['facts']) == 3 else '') + ''.join(f'<div><small>{E(a)}</small><strong>{E(b)}</strong><p>{E(c)}</p></div>' for a, b, c in s['facts']) + '</div>'
     ix = 'right:40px' if s.get('idx_right') else ''
     v4 = d.get('style', 'v4') == 'v4'  # v4 = standard since 11.11.2026 (user: "Neuer Standard"); "style": "v3" for the old look
-    loc = s.get('loc') or LOC.get(s['shot'].replace('.jpg', ''))
+    loc = s['loc'] if 'loc' in s else LOC.get(s['shot'].replace('.jpg', ''))  # 20.12.2026: "loc": "" hides the chip (chip must not contradict the slide's location)
     body = (f'<div class="shot" style="top:{top}px;height:{h}px;background-image:url(/_build/gta/{s["shot"]})"></div>'
             + (f'<div class="card" style="top:{y + 140}px"></div><div class="cardline"></div>' if v4 else '')
             + (f'<div class="loc" style="top:{top + 34}px"><i></i>{E(loc)}</div>' if v4 and loc else '')
