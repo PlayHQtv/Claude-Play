@@ -91,6 +91,7 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .tile img.full{inset:0;left:0;top:0;transform:none;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
 .tile .band{position:absolute;left:0;right:0;bottom:0;padding:12px 16px 12px;background:linear-gradient(180deg,rgba(6,5,24,.0),rgba(6,5,24,.92) 35%)}
 .tile .nm{font-family:AN;font-size:30px;line-height:1.02;color:#fff;text-transform:uppercase}
+.g4 .tile .nm{font-size:25px}.g4 .tile .ty{font-size:14px;letter-spacing:1px}.g4 .tile .band{padding:10px 12px}
 .tile .ty{font-family:IT;font-weight:800;font-size:17px;letter-spacing:2px;color:var(--c4);text-transform:uppercase;margin-top:3px}
 .tile .tag{position:absolute;right:14px;top:30px;font-family:AN;font-size:24px;color:#0b0a26;background:#ffe14a;padding:3px 12px;transform:skewX(-12deg)}
 .tile .bar{position:absolute;left:0;right:0;bottom:0;height:7px;background:var(--c4)}
@@ -189,7 +190,7 @@ def fx_html(i):
         z = r.choice([4, 5, 6, 8, 10, 14]); bl = 0 if z < 9 else 2; x, y = r.randint(0, 1070), r.randint(0, 1430)
         if 170 < y < 380 and x < 930: continue  # keep the title band clean
         out += f'<i style="left:{x}px;top:{y}px;width:{z}px;height:{z}px;opacity:{r.uniform(.25, .8):.2f};filter:blur({bl}px)"></i>'
-    for x, y, z in [(r.randint(950, 1000), r.randint(250, 320), 44), (r.randint(30, 90), r.randint(1240, 1300), 34)]:
+    for x, y, z in [(r.randint(950, 1000), r.randint(250, 320), 44), (r.randint(30, 90), r.randint(1325, 1350), 34)]:
         out += f'<u class="spk" style="left:{x}px;top:{y}px;width:{z}px;height:{z}px"></u>'
     return out + '</div>'
 
@@ -265,7 +266,7 @@ def special(s, d, i, n):
     b = head_html(s, size)
     if s['type'] == 'tiles':
         cols = s.get('cols', 3); h = s.get('tile_h', 300)
-        b += (f'<div class="grid" style="top:{top}px;grid-template-columns:repeat({cols},1fr)">'
+        b += (f'<div class="grid{" g4" if cols == 4 else ""}" style="top:{top}px;grid-template-columns:repeat({cols},1fr)">'
               + ''.join(tile_html(t, t.get('h', h)) for t in s['tiles']) + '</div>')
         if s.get('foot'):
             b += f'<div class="src" style="bottom:128px;opacity:.95;font-size:23px">{s["foot"]}</div>'
@@ -289,6 +290,8 @@ def special(s, d, i, n):
             b += (f'<div class="info r-{w["rarity"]}" style="height:{h}px"><div class="wn">{E(w["name"])}</div><div class="wk">{E(w["kind"])}</div>'
                   f'<div class="wd">{w["desc"]}</div>' + (f'<div class="sp">{E(w["spawn"])}</div>' if w.get('spawn') else '') + '</div>')
         b += '</div>'
+        if s.get('rows'):
+            b += rows_html(s['rows'], s.get('rows_top', top + 2 * h + 60))
         if s.get('foot'):
             b += f'<div class="src" style="bottom:128px;opacity:.95;font-size:21px">{s["foot"]}</div>'
     elif s['type'] == 'duo':
@@ -306,6 +309,7 @@ def cta(d, n):
          f'<div class="bubble" style="left:70px;top:{y0 + 410}px;width:680px">{c["bubble"]}</div>'
          + (f'<div class="panel" style="top:820px;height:400px;">{img_html(c.get("img"), c.get("img_label"))}</div>' if c.get('img') else '')
          + (f'<img src="/{IMG_DIR}/{E(c["cut"])}" style="position:absolute;left:{(1080 - c.get("cut_w", 960)) // 2}px;top:{c.get("cut_top", 700)}px;width:{c.get("cut_w", 960)}px;filter:drop-shadow(0 24px 40px rgba(5,4,40,.55))">' if c.get('cut') else '')
+         + (rows_html(c['rows'], c.get('rows_top', 800)) if c.get('rows') else '')
          + burst('SAVE THIS', 780, y0 + 310, 0, 1)
          + f'<div class="src" style="bottom:172px;opacity:.95;font-size:26px">{E(c["follow"])}</div>'
          + f'<div class="src">{E(d["source"])}</div>')

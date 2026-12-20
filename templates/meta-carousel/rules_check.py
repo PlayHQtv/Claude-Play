@@ -24,7 +24,8 @@ c = d.get('cta') or {}; cut = c.get('cutout') or {}
 if c.get('no_comment_card'): err.append('CTA comment button disabled (CTA v2 is standard)')
 if c.get('chips'): err.append('CTA chips are not allowed (CTA v2)')
 if FN:
-    if not re.match(r'fn_[a-z0-9_]+\.png$', c.get('cut', '')): err.append('Fortnite CTA without official outfit render (cta.cut = _build/fn/fn_*.png)')
+    if not (re.match(r'fn_[a-z0-9_]+\.png$', c.get('cut', '')) or re.match(r'fn_[a-z0-9_]+\.(jpg|png)$', c.get('img', '')) or c.get('rows')):
+        err.append('Fortnite CTA without official outfit render (cta.cut) or official image (cta.img) from _build/fn or a recap block (cta.rows)')
 elif not cut.get('img'): err.append('CTA without operator cut-out')
 elif (cut.get('right'), cut.get('top'), cut.get('w')) != (20, 1000, 360):
     err.append(f"CTA cut-out must be right 20 / top 1000 / w 360 (is {cut.get('right')}/{cut.get('top')}/{cut.get('w')})")
