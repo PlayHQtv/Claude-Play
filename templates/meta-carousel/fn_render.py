@@ -74,6 +74,52 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .prog i{display:block;width:36px;height:8px;background:rgba(255,255,255,.22);transform:skewX(-20deg)}
 .prog i.on{background:var(--y);width:60px}
 .swipe{position:absolute;right:60px;bottom:26px;font-family:AN;font-size:34px;letter-spacing:2px;color:var(--k);background:var(--y);padding:6px 22px;transform:skewX(-12deg)}
+
+/* --- v3 cards: Fortnite item-shop tiles --- */
+.row{clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,22px 100%,0 calc(100% - 22px));border-radius:0!important;
+ background:linear-gradient(100deg,color-mix(in srgb,var(--r) 30%,#14104a) 0%,#120e40 38%,#0c0a30 100%)!important;
+ box-shadow:none!important}
+.row::after{content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(180deg,rgba(255,255,255,.10),transparent 40%),repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px)}
+.row::before{width:10px!important;box-shadow:0 0 24px var(--r)}
+.rows{filter:drop-shadow(0 14px 22px rgba(0,0,0,.45))}
+.grid{position:absolute;left:60px;width:960px;display:grid;gap:18px}
+.tile{position:relative;overflow:hidden;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);
+ background:radial-gradient(120% 90% at 50% 30%,var(--c1) 0%,var(--c2) 55%,var(--c3) 100%)}
+.tile::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.07) 0 3px,transparent 3px 22px)}
+.tile img{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);max-width:80%;max-height:66%;min-height:52%;object-fit:contain;filter:drop-shadow(0 12px 18px rgba(0,0,0,.45))}
+.tile img.full{inset:0;left:0;top:0;transform:none;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.tile .band{position:absolute;left:0;right:0;bottom:0;padding:12px 16px 12px;background:linear-gradient(180deg,rgba(6,5,24,.0),rgba(6,5,24,.92) 35%)}
+.tile .nm{font-family:AN;font-size:30px;line-height:1.02;color:#fff;text-transform:uppercase}
+.tile .ty{font-family:IT;font-weight:800;font-size:17px;letter-spacing:2px;color:var(--c4);text-transform:uppercase;margin-top:3px}
+.tile .tag{position:absolute;right:14px;top:30px;font-family:AN;font-size:24px;color:#0b0a26;background:#ffe14a;padding:3px 12px;transform:skewX(-12deg)}
+.tile .bar{position:absolute;left:0;right:0;bottom:0;height:7px;background:var(--c4)}
+.r-uncommon{--c1:#8bea4e;--c2:#3a9a24;--c3:#17460f;--c4:#9cff5c}
+.r-rare{--c1:#58c8ff;--c2:#1f6fd0;--c3:#0d2a66;--c4:#6fd3ff}
+.r-epic{--c1:#d27cff;--c2:#7a2bd0;--c3:#2e0d66;--c4:#e09bff}
+.r-legendary{--c1:#ffc46b;--c2:#d8701f;--c3:#5a2008;--c4:#ffbe5c}
+.r-track{--c1:#ff7ad1;--c2:#b0237f;--c3:#3c0a35;--c4:#ff9ee0}
+.wcard{position:relative;clip-path:polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,26px 100%,0 calc(100% - 26px));
+ background:linear-gradient(110deg,color-mix(in srgb,var(--c2) 70%,#120e40) 0%,#141048 45%,#0b0930 100%);padding:28px 34px}
+.wcard::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 2px,transparent 2px 16px)}
+.wcard .wt{display:flex;align-items:baseline;gap:16px}
+.wcard .wn{font-family:AN;font-size:58px;line-height:1;color:#fff;text-transform:uppercase}
+.wcard .wk{font-family:AN;font-size:24px;color:#0b0a26;background:var(--c4);padding:3px 12px;transform:skewX(-12deg)}
+.wcard .wd{font-family:IT;font-weight:600;font-size:26px;line-height:1.3;color:#e9e6ff;margin:12px 0 16px}
+.wcard .wd b{color:#ffe14a;font-weight:800}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.chips div{background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.12);padding:8px 12px}
+.chips i{display:block;font-style:normal;font-family:IT;font-weight:800;font-size:15px;letter-spacing:2px;color:var(--c4)}
+.chips b{display:block;font-family:AN;font-size:38px;line-height:1.05;color:#fff}
+.rar{display:flex;gap:6px;margin-top:14px}
+.rar span{flex:1;text-align:center;font-family:AN;font-size:24px;color:#0b0a26;padding:4px 0;transform:skewX(-12deg)}
+.info{position:relative;clip-path:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,0 100%);
+ background:linear-gradient(160deg,color-mix(in srgb,var(--c2) 75%,#120e40) 0%,#141048 55%,#0b0930 100%);padding:24px 26px}
+.info .wn{font-family:AN;font-size:42px;line-height:1;color:#fff;text-transform:uppercase}
+.info .wk{display:inline-block;margin:8px 0 10px;font-family:AN;font-size:21px;color:#0b0a26;background:var(--c4);padding:2px 10px;transform:skewX(-12deg)}
+.info .wd{font-family:IT;font-weight:600;font-size:27px;line-height:1.28;color:#e9e6ff}
+.info .wd b{color:#ffe14a;font-weight:800}
+.info .sp{position:absolute;left:26px;right:26px;bottom:20px;font-family:IT;font-weight:800;font-size:17px;letter-spacing:1px;color:var(--c4);text-transform:uppercase}
 """
 
 
@@ -118,6 +164,8 @@ def cover(d, n):
 
 
 def slide(s, d, i, n):
+    if s.get('type'):
+        return special(s, d, i, n)
     two = '<br>' in s['title']; size = s.get('size', 104)
     t_end = 248 + int(size * .98 * (2 if two else 1))
     top = s.get('img_top', t_end + 34); h = s.get('img_h', 840 - top)
@@ -130,8 +178,66 @@ def slide(s, d, i, n):
          f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
          f'<div class="panel" style="top:{top}px;height:{h}px;">{img_html(s.get("img"), s.get("img_label"))}</div>'
          + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', top - 26), 0, 1) if s.get('burst') else '')
-         + rows_html(s['rows'], s.get('rows_top', 892))
+         + rows_html(s['rows'], s.get('rows_top', top + h + 46))
          + (f'<div class="src">{E(s["src"])}</div>' if s.get('src') else ''))
+    return page(b, d, i, n)
+
+
+def tile_html(t, h):
+    im = t.get('img'); full = ' class="full"' if t.get('full') else ''
+    img = f'<img{full} src="/{IMG_DIR}/{E(im)}">' if im else ''
+    return (f'<div class="tile r-{t.get("rarity", "rare")}" style="height:{h}px">{img}'
+            + (f'<div class="tag">{E(t["tag"])}</div>' if t.get('tag') else '')
+            + f'<div class="band"><div class="nm">{E(t["name"])}</div><div class="ty">{E(t["type"])}</div></div><div class="bar"></div></div>')
+
+
+def head_html(s, size):
+    return (f'<div class="kick" style="position:absolute;left:60px;top:196px">{E(s["sec"])}</div>'
+            f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
+            + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', 250), 0, 1) if s.get('burst') else ''))
+
+
+RCOL = {'common': '#c9cbd6', 'uncommon': '#9cff5c', 'rare': '#6fd3ff', 'epic': '#e09bff', 'legendary': '#ffbe5c', 'infinite': '#ff7ad1'}
+
+
+def special(s, d, i, n):
+    size = s.get('size', 104); two = '<br>' in s['title']
+    t_end = 248 + int(size * .98 * (2 if two else 1))
+    top = s.get('top', t_end + 40)
+    b = head_html(s, size)
+    if s['type'] == 'tiles':
+        cols = s.get('cols', 3); h = s.get('tile_h', 300)
+        b += (f'<div class="grid" style="top:{top}px;grid-template-columns:repeat({cols},1fr)">'
+              + ''.join(tile_html(t, t.get('h', h)) for t in s['tiles']) + '</div>')
+        if s.get('foot'):
+            b += f'<div class="src" style="bottom:86px;opacity:.95;font-size:23px">{s["foot"]}</div>'
+    elif s['type'] == 'weapons':
+        b += f'<div style="position:absolute;left:60px;width:960px;top:{top}px;display:flex;flex-direction:column;gap:26px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))">'
+        for w in s['weapons']:
+            rar = ''.join(f'<span style="background:{RCOL[k]}">{E(v)}</span>' for k, v in w.get('rar', []))
+            b += (f'<div class="wcard r-{w["rarity"]}"><div class="wt"><div class="wn">{E(w["name"])}</div><div class="wk">{E(w["kind"])}</div></div>'
+                  f'<div class="wd">{w["desc"]}</div><div class="chips">'
+                  + ''.join(f'<div><i>{E(k)}</i><b>{E(v)}</b></div>' for k, v in w['stats']) + '</div>'
+                  + (f'<div class="rar">{rar}</div>' if rar else '') + '</div>')
+        b += '</div>'
+        if s.get('rows'):
+            b += rows_html(s['rows'], s.get('rows_top', 1110))
+        if s.get('foot'):
+            b += f'<div class="src" style="bottom:86px;opacity:.95;font-size:21px">{s["foot"]}</div>'
+    elif s['type'] == 'info':
+        h = s.get('tile_h', 420)
+        b += f'<div class="grid" style="top:{top}px;grid-template-columns:repeat(2,1fr);filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))">'
+        for w in s['items']:
+            b += (f'<div class="info r-{w["rarity"]}" style="height:{h}px"><div class="wn">{E(w["name"])}</div><div class="wk">{E(w["kind"])}</div>'
+                  f'<div class="wd">{w["desc"]}</div>' + (f'<div class="sp">{E(w["spawn"])}</div>' if w.get('spawn') else '') + '</div>')
+        b += '</div>'
+        if s.get('foot'):
+            b += f'<div class="src" style="bottom:86px;opacity:.95;font-size:21px">{s["foot"]}</div>'
+    elif s['type'] == 'duo':
+        h = s.get('tile_h', 470)
+        b += (f'<div class="grid" style="top:{top}px;grid-template-columns:repeat(2,1fr)">'
+              + ''.join(tile_html(t, h) for t in s['tiles']) + '</div>')
+        b += rows_html(s['rows'], top + h + 36)
     return page(b, d, i, n)
 
 
