@@ -17,23 +17,30 @@ CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--y:#ffe14a;--leg:#ff9d2b;--epic:#b14cff;--rare:#2fa8ff;--unc:#5ad13b;--k:#070b2a}
 html,body{width:1080px;height:1440px;overflow:hidden}
-body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialiased;
- background:linear-gradient(170deg,#19c4ff 0%,#1b74ff 30%,#3a3fe0 58%,#3a1a9e 82%,#1d0b5c 100%)}
+body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialiased;background:#07061c}
+.bgimg{position:absolute;inset:0;background:url(/_build/fn/fn_bg.jpg) center/cover}
 .dots{position:absolute;inset:0;background:
- radial-gradient(520px 240px at 18% 8%,rgba(255,255,255,.28),transparent 70%),
- radial-gradient(420px 200px at 88% 22%,rgba(255,255,255,.16),transparent 70%),
- radial-gradient(900px 500px at 50% 110%,rgba(255,61,190,.35),transparent 70%)}
-.dots::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.12) 1.6px,transparent 2.2px) 0 0/18px 18px;
- -webkit-mask-image:linear-gradient(180deg,transparent 40%,#000 100%)}
-.speed{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.07) 0 2px,transparent 2px 70px);
- -webkit-mask-image:linear-gradient(180deg,#000,transparent 60%)}
+ linear-gradient(180deg,rgba(9,8,38,.30) 0%,rgba(14,10,52,.18) 28%,rgba(22,10,66,.70) 58%,rgba(8,5,30,.96) 100%),
+ radial-gradient(700px 460px at 95% 4%,rgba(170,70,255,.60),transparent 70%),
+ radial-gradient(640px 460px at 0% 70%,rgba(40,160,255,.40),transparent 70%),
+ radial-gradient(1000px 420px at 50% 108%,rgba(255,60,200,.40),transparent 70%)}
+.dots::before{content:"";position:absolute;inset:0;
+ background:linear-gradient(rgba(190,140,255,.10) 2px,transparent 2px) 0 0/72px 72px,linear-gradient(90deg,rgba(190,140,255,.10) 2px,transparent 2px) 0 0/72px 72px;
+ transform:perspective(900px) rotateX(58deg) scale(2.2);transform-origin:50% 100%;
+ -webkit-mask-image:linear-gradient(180deg,transparent 45%,#000 100%)}
+.dots::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.10) 1.5px,transparent 2px) 0 0/16px 16px;
+ -webkit-mask-image:linear-gradient(160deg,#000 0%,transparent 35%)}
+.speed{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 3px,transparent 3px 46px);
+ -webkit-mask-image:linear-gradient(200deg,#000 0%,transparent 40%)}
+.storm{position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,#7b2dff,#c04bff,#3fd0ff,#7b2dff)}
 .hdr{position:absolute;left:60px;top:100px;display:flex;align-items:center;gap:10px}
 .chip{font-family:AN;font-size:30px;letter-spacing:2px;color:var(--k);background:var(--y);padding:6px 22px;transform:skewX(-12deg);
  box-shadow:0 6px 18px rgba(0,0,0,.25)}
-.chip.c2{background:rgba(255,255,255,.95)}
+.chip.c2{background:#fff}
+.chip.c3{background:linear-gradient(90deg,#8a2cff,#c04bff);color:#fff}
 .logo{position:absolute;right:60px;top:84px;width:88px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}
-.panel{position:absolute;left:60px;width:960px;border-radius:26px;overflow:hidden;background:#123;
- box-shadow:0 0 0 4px rgba(255,255,255,.9),0 26px 50px rgba(10,6,60,.55)}
+.panel{position:absolute;left:60px;width:960px;border-radius:22px;overflow:hidden;background:#123;
+ box-shadow:0 0 0 3px rgba(255,255,255,.85),0 0 0 9px rgba(140,70,255,.35),0 30px 60px rgba(0,0,0,.6)}
 .panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(7,11,42,.45));pointer-events:none}
 .panel img{width:100%;height:100%;object-fit:cover;display:block}
 .ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
@@ -47,10 +54,10 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .kick{font-family:AN;font-size:34px;letter-spacing:4px;color:var(--y);transform:skewX(-8deg);transform-origin:left}
 .title{font-family:AN;color:#fff;line-height:.98;letter-spacing:1px;text-transform:uppercase;transform:skewX(-8deg);transform-origin:left}
 .title em{font-style:normal;color:var(--y)}
-.out{text-shadow:0 6px 0 rgba(7,11,42,.55),0 18px 40px rgba(7,11,42,.45)}
+.out{text-shadow:0 6px 0 rgba(60,20,140,.9),0 0 40px rgba(150,80,255,.45),0 18px 40px rgba(0,0,0,.6)}
 .rows{position:absolute;left:60px;width:960px;display:flex;flex-direction:column;gap:14px}
-.row{position:relative;display:flex;align-items:stretch;border-radius:18px;overflow:hidden;background:rgba(9,14,58,.72);
- box-shadow:inset 0 0 0 2px rgba(255,255,255,.16),0 12px 26px rgba(5,4,40,.35);backdrop-filter:blur(8px)}
+.row{position:relative;display:flex;align-items:stretch;border-radius:16px;overflow:hidden;background:linear-gradient(90deg,rgba(24,18,74,.92),rgba(12,10,44,.88));
+ box-shadow:inset 0 0 0 2px rgba(255,255,255,.10),inset 0 2px 0 rgba(255,255,255,.12),0 14px 30px rgba(0,0,0,.45)}
 .row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--r)}
 .row:nth-child(4n+1){--r:var(--leg)}.row:nth-child(4n+2){--r:var(--epic)}.row:nth-child(4n+3){--r:var(--rare)}.row:nth-child(4n+4){--r:var(--unc)}
 .row .k{flex:0 0 250px;display:flex;align-items:center;padding:0 0 0 28px}
@@ -64,7 +71,7 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .bubble::after{content:"";position:absolute;left:80px;bottom:-26px;border:14px solid transparent;border-top:16px solid #fff;border-left:18px solid #fff}
 .src{position:absolute;left:60px;right:60px;bottom:78px;font-family:IT;font-weight:600;font-size:19px;letter-spacing:.5px;color:#fff;opacity:.75;text-align:center}
 .prog{position:absolute;left:0;right:0;bottom:40px;display:flex;justify-content:center;gap:8px}
-.prog i{display:block;width:36px;height:8px;background:rgba(255,255,255,.3);transform:skewX(-20deg)}
+.prog i{display:block;width:36px;height:8px;background:rgba(255,255,255,.22);transform:skewX(-20deg)}
 .prog i.on{background:var(--y);width:60px}
 .swipe{position:absolute;right:60px;bottom:26px;font-family:AN;font-size:34px;letter-spacing:2px;color:var(--k);background:var(--y);padding:6px 22px;transform:skewX(-12deg)}
 """
@@ -87,7 +94,7 @@ def prog(i, n):
 
 def page(body, d, i, n, speed=False):
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
-            + ('<div class="speed"></div>') + '<div class="dots"></div>'
+            + '<div class="bgimg"></div><div class="dots"></div><div class="speed"></div><div class="storm"></div>'
             + f'<div class="hdr"><div class="chip">FORTNITE</div><div class="chip c2">{E(d["hdr"])}</div></div>'
             + '<img class="logo" src="/assets/logo.png">' + body + prog(i, n)
             + '<script>document.fonts.ready.then(()=>{const im=[...document.images];Promise.all(im.map(x=>x.complete?1:new Promise(r=>{x.onload=x.onerror=r})))'
