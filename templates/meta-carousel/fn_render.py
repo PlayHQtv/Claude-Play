@@ -9,55 +9,63 @@ import render as R
 E = R.E
 IMG_DIR = '_build/fn'
 CSS = """
+@font-face{font-family:AN;src:url(/assets/fonts/Anton-Regular.ttf)}
 @font-face{font-family:LG;src:url(/assets/fonts/LuckiestGuy.woff2)}
-@font-face{font-family:BG;src:url(/assets/fonts/Bangers.woff2)}
+@font-face{font-family:IT;src:url(/assets/fonts/InterTight-600.woff2);font-weight:600}
 @font-face{font-family:IT;src:url(/assets/fonts/InterTight-700.woff2);font-weight:700}
 @font-face{font-family:IT;src:url(/assets/fonts/InterTight-800.woff2);font-weight:800}
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--y:#ffe34d;--b:#1f6bff;--c:#35e0ff;--p:#8a2cff;--pk:#ff3fa4;--k:#0b0b14}
+:root{--y:#ffe14a;--leg:#ff9d2b;--epic:#b14cff;--rare:#2fa8ff;--unc:#5ad13b;--k:#070b2a}
 html,body{width:1080px;height:1440px;overflow:hidden}
 body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialiased;
- background:radial-gradient(1200px 900px at 50% 0%,#3d8bff 0%,#2248d8 38%,#3a1aa8 72%,#22086b 100%)}
-.dots{position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.16) 2.6px,transparent 3.2px) 0 0/24px 24px;
- -webkit-mask-image:linear-gradient(160deg,#000 0%,transparent 45%,transparent 60%,#000 100%)}
-.speed{position:absolute;inset:-200px;background:repeating-conic-gradient(from 0deg at 50% 38%,rgba(255,255,255,.10) 0deg 3deg,transparent 3deg 9deg);
- -webkit-mask-image:radial-gradient(circle at 50% 38%,transparent 260px,#000 700px)}
-.out{text-shadow:-5px -5px 0 var(--k),5px -5px 0 var(--k),-5px 5px 0 var(--k),5px 5px 0 var(--k),0 -6px 0 var(--k),0 6px 0 var(--k),-6px 0 0 var(--k),6px 0 0 var(--k),10px 12px 0 var(--k)}
-.hdr{position:absolute;left:56px;top:96px;display:flex;align-items:center;gap:14px}
-.chip{font-family:BG;font-size:40px;letter-spacing:2px;color:var(--k);background:var(--y);padding:4px 18px 0;border:5px solid var(--k);
- box-shadow:6px 6px 0 var(--k);transform:rotate(-2deg)}
-.chip.c2{background:#fff;transform:rotate(1.5deg)}
-.logo{position:absolute;right:56px;top:84px;width:92px;filter:drop-shadow(5px 5px 0 var(--k))}
-.panel{position:absolute;left:56px;width:968px;border:7px solid var(--k);box-shadow:14px 14px 0 var(--k);background:#123;overflow:hidden}
+ background:linear-gradient(170deg,#19c4ff 0%,#1b74ff 30%,#3a3fe0 58%,#3a1a9e 82%,#1d0b5c 100%)}
+.dots{position:absolute;inset:0;background:
+ radial-gradient(520px 240px at 18% 8%,rgba(255,255,255,.28),transparent 70%),
+ radial-gradient(420px 200px at 88% 22%,rgba(255,255,255,.16),transparent 70%),
+ radial-gradient(900px 500px at 50% 110%,rgba(255,61,190,.35),transparent 70%)}
+.dots::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.12) 1.6px,transparent 2.2px) 0 0/18px 18px;
+ -webkit-mask-image:linear-gradient(180deg,transparent 40%,#000 100%)}
+.speed{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.07) 0 2px,transparent 2px 70px);
+ -webkit-mask-image:linear-gradient(180deg,#000,transparent 60%)}
+.hdr{position:absolute;left:60px;top:100px;display:flex;align-items:center;gap:10px}
+.chip{font-family:AN;font-size:30px;letter-spacing:2px;color:var(--k);background:var(--y);padding:6px 22px;transform:skewX(-12deg);
+ box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.chip.c2{background:rgba(255,255,255,.95)}
+.logo{position:absolute;right:60px;top:84px;width:88px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.35))}
+.panel{position:absolute;left:60px;width:960px;border-radius:26px;overflow:hidden;background:#123;
+ box-shadow:0 0 0 4px rgba(255,255,255,.9),0 26px 50px rgba(10,6,60,.55)}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(7,11,42,.45));pointer-events:none}
 .panel img{width:100%;height:100%;object-fit:cover;display:block}
-.ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;
- background:repeating-linear-gradient(45deg,#2b2f6e 0 26px,#252960 26px 52px)}
-.ph b{font-family:BG;font-size:44px;letter-spacing:3px;color:var(--y)}
-.ph span{font-family:IT;font-weight:800;font-size:24px;letter-spacing:3px;color:#fff;opacity:.85;text-transform:uppercase}
-.burst{position:absolute;width:230px;height:230px;display:flex;align-items:center;justify-content:center;text-align:center;
- background:var(--pk);color:#fff;font-family:LG;font-size:44px;line-height:.95;padding:30px;
- clip-path:polygon(50% 0,61% 18%,82% 8%,80% 30%,100% 36%,85% 52%,99% 70%,77% 72%,77% 94%,59% 82%,45% 100%,38% 79%,15% 90%,19% 68%,0 60%,16% 46%,4% 26%,26% 25%,25% 3%,41% 17%)}
-.burst i{font-style:normal;text-shadow:3px 3px 0 var(--k)}
-.bwrap{position:absolute;filter:drop-shadow(7px 7px 0 var(--k))}
-.kick{font-family:BG;font-size:46px;letter-spacing:3px;color:var(--c)}
-.title{font-family:LG;color:var(--y);line-height:.92;letter-spacing:1px}
-.rows{position:absolute;left:56px;width:968px;display:flex;flex-direction:column;gap:18px}
-.row{display:flex;align-items:stretch;border:6px solid var(--k);box-shadow:9px 9px 0 var(--k);background:#fff}
-.row:nth-child(odd){transform:rotate(-.6deg)}.row:nth-child(even){transform:rotate(.5deg)}
-.row .k{flex:0 0 280px;background:var(--y);color:var(--k);font-family:LG;font-size:36px;line-height:1;padding:18px 18px 12px;
- border-right:6px solid var(--k);display:flex;align-items:center}
-.row .v{flex:1;color:var(--k);font-family:IT;font-weight:700;font-size:29px;line-height:1.22;padding:14px 22px;display:flex;align-items:center}
+.ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;
+ background:linear-gradient(135deg,rgba(177,76,255,.55),rgba(47,168,255,.45)),repeating-linear-gradient(-55deg,#1c2370 0 22px,#18205f 22px 44px)}
+.ph b{font-family:AN;font-size:46px;letter-spacing:3px;color:#fff;transform:skewX(-10deg)}
+.ph span{font-family:IT;font-weight:700;font-size:22px;letter-spacing:4px;color:#fff;opacity:.85;text-transform:uppercase}
+.bwrap{position:absolute}
+.burst{background:var(--y);color:var(--k);font-family:AN;font-size:40px;line-height:1;padding:12px 26px;transform:skewX(-12deg);
+ box-shadow:0 10px 24px rgba(0,0,0,.35);text-align:center;white-space:nowrap}
+.burst i{font-style:normal;display:block;transform:skewX(12deg)}
+.kick{font-family:AN;font-size:34px;letter-spacing:4px;color:var(--y);transform:skewX(-8deg);transform-origin:left}
+.title{font-family:AN;color:#fff;line-height:.98;letter-spacing:1px;text-transform:uppercase;transform:skewX(-8deg);transform-origin:left}
+.title em{font-style:normal;color:var(--y)}
+.out{text-shadow:0 6px 0 rgba(7,11,42,.55),0 18px 40px rgba(7,11,42,.45)}
+.rows{position:absolute;left:60px;width:960px;display:flex;flex-direction:column;gap:14px}
+.row{position:relative;display:flex;align-items:stretch;border-radius:18px;overflow:hidden;background:rgba(9,14,58,.72);
+ box-shadow:inset 0 0 0 2px rgba(255,255,255,.16),0 12px 26px rgba(5,4,40,.35);backdrop-filter:blur(8px)}
+.row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--r)}
+.row:nth-child(4n+1){--r:var(--leg)}.row:nth-child(4n+2){--r:var(--epic)}.row:nth-child(4n+3){--r:var(--rare)}.row:nth-child(4n+4){--r:var(--unc)}
+.row .k{flex:0 0 250px;display:flex;align-items:center;padding:0 0 0 28px}
+.row .k s{text-decoration:none;font-family:AN;font-size:32px;letter-spacing:1px;color:var(--k);background:var(--r);padding:6px 18px;transform:skewX(-12deg);display:inline-block}
+.row .v{flex:1;color:#fff;font-family:IT;font-weight:600;font-size:29px;line-height:1.25;padding:20px 26px 20px 6px;display:flex;align-items:center}
 .row .v span{display:block}
-.row .v b{font-weight:800;background:linear-gradient(transparent 58%,rgba(53,224,255,.55) 58%)}
-.bubble{position:absolute;background:#fff;color:var(--k);border:6px solid var(--k);border-radius:46px;padding:20px 34px;
- font-family:IT;font-weight:800;font-size:30px;line-height:1.25;box-shadow:9px 9px 0 var(--k)}
-.bubble::after{content:"";position:absolute;left:90px;bottom:-40px;width:46px;height:40px;background:#fff;border:6px solid var(--k);
- border-top:none;border-left:none;clip-path:polygon(0 0,100% 0,0 100%);transform:skewX(-8deg)}
-.src{position:absolute;left:56px;right:56px;bottom:74px;font-family:IT;font-weight:700;font-size:19px;letter-spacing:1px;color:#fff;opacity:.75;text-align:center}
-.prog{position:absolute;left:0;right:0;bottom:36px;display:flex;justify-content:center;gap:10px}
-.prog i{display:block;width:34px;height:10px;border:3px solid var(--k);background:rgba(255,255,255,.35);transform:skewX(-20deg)}
-.prog i.on{background:var(--y)}
-.swipe{position:absolute;right:56px;bottom:22px;font-family:LG;font-size:40px;color:var(--y);transform:rotate(-3deg)}
+.row .v b{font-weight:800;color:var(--y)}
+.bubble{position:absolute;background:#fff;color:var(--k);border-radius:28px;padding:22px 34px;font-family:IT;font-weight:800;font-size:32px;line-height:1.25;
+ box-shadow:0 18px 40px rgba(5,4,40,.4)}
+.bubble::after{content:"";position:absolute;left:80px;bottom:-26px;border:14px solid transparent;border-top:16px solid #fff;border-left:18px solid #fff}
+.src{position:absolute;left:60px;right:60px;bottom:78px;font-family:IT;font-weight:600;font-size:19px;letter-spacing:.5px;color:#fff;opacity:.75;text-align:center}
+.prog{position:absolute;left:0;right:0;bottom:40px;display:flex;justify-content:center;gap:8px}
+.prog i{display:block;width:36px;height:8px;background:rgba(255,255,255,.3);transform:skewX(-20deg)}
+.prog i.on{background:var(--y);width:60px}
+.swipe{position:absolute;right:60px;bottom:26px;font-family:AN;font-size:34px;letter-spacing:2px;color:var(--k);background:var(--y);padding:6px 22px;transform:skewX(-12deg)}
 """
 
 
@@ -68,7 +76,7 @@ def img_html(name, label):
 
 
 def burst(txt, left, top, rot=-8, scale=1.0):
-    return (f'<div class="bwrap" style="left:{left}px;top:{top}px;transform:rotate({rot}deg) scale({scale})">'
+    return (f'<div class="bwrap" style="left:{left}px;top:{top}px;transform:scale({scale})">'
             f'<div class="burst"><i>{txt}</i></div></div>')
 
 
@@ -78,7 +86,7 @@ def prog(i, n):
 
 def page(body, d, i, n, speed=False):
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
-            + ('<div class="speed"></div>' if speed else '') + '<div class="dots"></div>'
+            + ('<div class="speed"></div>') + '<div class="dots"></div>'
             + f'<div class="hdr"><div class="chip">FORTNITE</div><div class="chip c2">{E(d["hdr"])}</div></div>'
             + '<img class="logo" src="/assets/logo.png">' + body + prog(i, n)
             + '<script>document.fonts.ready.then(()=>{const im=[...document.images];Promise.all(im.map(x=>x.complete?1:new Promise(r=>{x.onload=x.onerror=r})))'
@@ -87,15 +95,15 @@ def page(body, d, i, n, speed=False):
 
 def rows_html(rows, top):
     return f'<div class="rows" style="top:{top}px">' + ''.join(
-        f'<div class="row"><div class="k">{E(k)}</div><div class="v"><span>{v}</span></div></div>' for k, v in rows) + '</div>'
+        f'<div class="row"><div class="k"><s>{E(k)}</s></div><div class="v"><span>{v}</span></div></div>' for k, v in rows) + '</div>'
 
 
 def cover(d, n):
     c = d['cover']
-    b = (f'<div class="panel" style="top:200px;height:560px;transform:rotate(-1.5deg)">{img_html(c.get("img"), c.get("img_label"))}</div>'
-         + (burst(c['burst'], 800, 150, 10) if c.get('burst') else '')
-         + f'<div class="kick" style="position:absolute;left:60px;top:800px">{E(c["kicker"])}</div>'
-         + f'<div class="title out" style="position:absolute;left:56px;top:858px;font-size:{c.get("size", 150)}px">{c["big"]}</div>'
+    b = (f'<div class="panel" style="top:200px;height:560px;">{img_html(c.get("img"), c.get("img_label"))}</div>'
+         + (burst(c['burst'], 760, 176, 0) if c.get('burst') else '')
+         + f'<div class="kick" style="position:absolute;left:60px;top:790px">{E(c["kicker"])}</div>'
+         + f'<div class="title out" style="position:absolute;left:56px;top:842px;font-size:{c.get("size", 136)}px">{c["big"]}</div>'
          + rows_html(c['rows'], c.get('rows_top', 1130))
          + f'<div class="swipe out">{E(c.get("swipe", "SWIPE ›"))}</div>')
     return page(b, d, 0, n, speed=True)
@@ -103,12 +111,12 @@ def cover(d, n):
 
 def slide(s, d, i, n):
     two = '<br>' in s['title']; size = s.get('size', 104)
-    t_end = 248 + int(size * .92 * (2 if two else 1))
+    t_end = 248 + int(size * .98 * (2 if two else 1))
     top = s.get('img_top', t_end + 34); h = s.get('img_h', 840 - top)
     b = (f'<div class="kick" style="position:absolute;left:60px;top:196px">{E(s["sec"])}</div>'
          f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
-         f'<div class="panel" style="top:{top}px;height:{h}px;transform:rotate({s.get("rot", 1)}deg)">{img_html(s.get("img"), s.get("img_label"))}</div>'
-         + (burst(s['burst'], s.get('burst_left', 820), s.get('burst_top', top - 70), 8, .85) if s.get('burst') else '')
+         f'<div class="panel" style="top:{top}px;height:{h}px;">{img_html(s.get("img"), s.get("img_label"))}</div>'
+         + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', top - 26), 0, 1) if s.get('burst') else '')
          + rows_html(s['rows'], s.get('rows_top', 892))
          + (f'<div class="src">{E(s["src"])}</div>' if s.get('src') else ''))
     return page(b, d, i, n)
@@ -117,9 +125,9 @@ def slide(s, d, i, n):
 def cta(d, n):
     c = d['cta']
     b = (f'<div class="title out" style="position:absolute;left:56px;top:230px;font-size:{c.get("size", 128)}px">{c["title"]}</div>'
-         f'<div class="bubble" style="left:56px;top:620px;width:720px">{c["bubble"]}</div>'
-         f'<div class="panel" style="top:820px;height:400px;transform:rotate(-1deg)">{img_html(c.get("img"), c.get("img_label"))}</div>'
-         + burst('SAVE<br>THIS!', 800, 560, 12, .9)
+         f'<div class="bubble" style="left:56px;top:640px;width:680px">{c["bubble"]}</div>'
+         f'<div class="panel" style="top:820px;height:400px;">{img_html(c.get("img"), c.get("img_label"))}</div>'
+         + burst('SAVE THIS', 780, 540, 0, 1)
          + f'<div class="src" style="bottom:150px;opacity:.95;font-size:26px">{E(c["follow"])}</div>'
          + f'<div class="src">{E(d["source"])}</div>')
     return page(b, d, n - 1, n, speed=True)
