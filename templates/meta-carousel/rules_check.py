@@ -5,7 +5,10 @@ import json, os, re, subprocess, sys
 R, D = sys.argv[1], sys.argv[2]
 d = json.load(open(D)); err = []
 GTA = R.startswith('gta')  # 18.12.2026: GTA renderers use official screenshot ambients instead of the MW4 wallpaper
-if GTA:
+FN = R.startswith('fn')  # 20.12.2026: Fortnite renderer - official Epic key art cover + official outfit render on the CTA
+if FN:
+    if not (d.get('cover') or {}).get('img'): err.append('Fortnite cover without official key art (cover.img)')
+elif GTA:
     if not (d.get('cover') or {}).get('amb'): err.append('GTA cover without official ambient background (cover.amb)')
 elif not d.get('wallpaper'): err.append('no official wallpaper block')
 if not d.get('topic_keys'): err.append('no topic_keys')
@@ -20,12 +23,14 @@ for a in d.get('anatomy', []):
 c = d.get('cta') or {}; cut = c.get('cutout') or {}
 if c.get('no_comment_card'): err.append('CTA comment button disabled (CTA v2 is standard)')
 if c.get('chips'): err.append('CTA chips are not allowed (CTA v2)')
-if not cut.get('img'): err.append('CTA without operator cut-out')
+if FN:
+    if not re.match(r'fn_[a-z0-9_]+\.png$', c.get('cut', '')): err.append('Fortnite CTA without official outfit render (cta.cut = _build/fn/fn_*.png)')
+elif not cut.get('img'): err.append('CTA without operator cut-out')
 elif (cut.get('right'), cut.get('top'), cut.get('w')) != (20, 1000, 360):
     err.append(f"CTA cut-out must be right 20 / top 1000 / w 360 (is {cut.get('right')}/{cut.get('top')}/{cut.get('w')})")
 if cut.get('img') and GTA and not re.match(r'cut_[a-z_]+\.png$', cut['img']):
     err.append(f"GTA CTA cut-out {cut['img']} must be an official character cut-out (_build/gta/cut_*.png)")
-if cut.get('img') and not GTA and not re.search(r'(skin|cx_|operator)', cut['img']):
+if cut.get('img') and not GTA and not FN and not re.search(r'(skin|cx_|operator)', cut['img']):
     err.append(f"CTA cut-out {cut['img']} is not an official operator render (standing full body)")
 # caption lint
 cap = d.get('caption', '')

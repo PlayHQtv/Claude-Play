@@ -15,7 +15,7 @@ import json, os, sys
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOTS = ['_build/s1', 'weapons', 'weapons/mw4', 'assets']
+ROOTS = ['_build/s1', '_build/fn', 'weapons', 'weapons/mw4', 'assets']
 
 
 def find(p):

@@ -33,7 +33,7 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .speed{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 3px,transparent 3px 46px);
  -webkit-mask-image:linear-gradient(200deg,#000 0%,transparent 40%)}
 .storm{position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,#7b2dff,#c04bff,#3fd0ff,#7b2dff)}
-.hdr{position:absolute;left:60px;top:100px;display:flex;align-items:center;gap:10px}
+.hdr{position:absolute;left:60px;top:124px;display:flex;align-items:center;gap:10px}
 .chip{font-family:AN;font-size:30px;letter-spacing:2px;color:var(--k);background:var(--y);padding:6px 22px;transform:skewX(-12deg);
  box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .chip.c2{background:#fff}
@@ -69,7 +69,7 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .bubble{position:absolute;background:#fff;color:var(--k);border-radius:28px;padding:22px 34px;font-family:IT;font-weight:800;font-size:32px;line-height:1.25;
  box-shadow:0 18px 40px rgba(5,4,40,.4)}
 .bubble::after{content:"";position:absolute;left:80px;bottom:-26px;border:14px solid transparent;border-top:16px solid #fff;border-left:18px solid #fff}
-.src{position:absolute;left:60px;right:60px;bottom:78px;font-family:IT;font-weight:600;font-size:19px;letter-spacing:.5px;color:#fff;opacity:.75;text-align:center}
+.src{position:absolute;left:60px;right:60px;bottom:128px;font-family:IT;font-weight:600;font-size:19px;letter-spacing:.5px;color:#fff;opacity:.75;text-align:center}
 .prog{position:absolute;left:0;right:0;bottom:40px;display:flex;justify-content:center;gap:8px}
 .prog i{display:block;width:36px;height:8px;background:rgba(255,255,255,.22);transform:skewX(-20deg)}
 .prog i.on{background:var(--y);width:60px}
@@ -104,7 +104,7 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .wcard::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 2px,transparent 2px 16px)}
 .wcard .wt{display:flex;align-items:baseline;gap:16px}
 .wcard .wn{font-family:AN;font-size:58px;line-height:1;color:#fff;text-transform:uppercase}
-.wcard .wk{font-family:AN;font-size:24px;color:#0b0a26;background:var(--c4);padding:3px 12px;transform:skewX(-12deg)}
+.wcard .wk{font-family:AN;font-size:30px;letter-spacing:1px;color:#0b0a26;background:var(--c4);padding:3px 14px}
 .wcard .wd{font-family:IT;font-weight:600;font-size:26px;line-height:1.3;color:#e9e6ff;margin:12px 0 16px}
 .wcard .wd b{color:#ffe14a;font-weight:800}
 .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
@@ -147,7 +147,7 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .hdr .chip:not(.c2){display:none}
 .fx{position:absolute;inset:0;pointer-events:none}
 .fx i{position:absolute;border-radius:50%;background:#fff}
-.fx b{position:absolute;color:#ffe14a;font-family:AN;text-shadow:0 0 16px rgba(255,225,74,.9);font-weight:400}
+.fx .spk{position:absolute;background:#ffe14a;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);filter:drop-shadow(0 0 10px rgba(255,225,74,.9))}
 .beam{position:absolute;left:-200px;top:120px;width:1500px;height:220px;transform:rotate(-12deg);
  background:linear-gradient(90deg,transparent,rgba(130,180,255,.12) 30%,rgba(255,255,255,.16) 50%,rgba(200,120,255,.12) 70%,transparent);filter:blur(18px)}
 .plate{position:absolute;left:52px;width:976px;border-radius:26px;transform:rotate(2.2deg);
@@ -186,17 +186,18 @@ def fx_html(i):
     import random
     r = random.Random(i * 7 + 3); out = '<div class="beam"></div><div class="fx">'
     for _ in range(46):
-        z = r.choice([4, 5, 6, 8, 10, 14]); bl = 0 if z < 9 else 2
-        out += f'<i style="left:{r.randint(0, 1070)}px;top:{r.randint(0, 1430)}px;width:{z}px;height:{z}px;opacity:{r.uniform(.25, .8):.2f};filter:blur({bl}px)"></i>'
-    for x, y, z in [(r.randint(880, 1020), r.randint(200, 330), 46), (r.randint(30, 90), r.randint(1240, 1330), 34), (r.randint(700, 860), r.randint(170, 240), 26)]:
-        out += f'<b style="left:{x}px;top:{y}px;font-size:{z}px">✦</b>'
+        z = r.choice([4, 5, 6, 8, 10, 14]); bl = 0 if z < 9 else 2; x, y = r.randint(0, 1070), r.randint(0, 1430)
+        if 170 < y < 380 and x < 930: continue  # keep the title band clean
+        out += f'<i style="left:{x}px;top:{y}px;width:{z}px;height:{z}px;opacity:{r.uniform(.25, .8):.2f};filter:blur({bl}px)"></i>'
+    for x, y, z in [(r.randint(950, 1000), r.randint(250, 320), 44), (r.randint(30, 90), r.randint(1240, 1300), 34)]:
+        out += f'<u class="spk" style="left:{x}px;top:{y}px;width:{z}px;height:{z}px"></u>'
     return out + '</div>'
 
 
 def page(body, d, i, n, speed=False):
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
             + '<div class="bgimg"></div><div class="dots"></div><div class="speed"></div><div class="storm"></div>' + fx_html(i)
-            + f'<div class="hdr"><img class="fnlogo" src="/{IMG_DIR}/fn_logo.svg"><div class="chip">FORTNITE</div><div class="chip c2">{E(d["hdr"])}</div></div>'
+            + f'<div class="hdr"><img class="fnlogo" src="/{IMG_DIR}/fn_logo.png"><div class="chip">FORTNITE</div><div class="chip c2">{E(d["hdr"])}</div></div>'
             + '<img class="logo" src="/assets/logo.png">' + body + prog(i, n)
             + '<script>document.fonts.ready.then(()=>{const im=[...document.images];Promise.all(im.map(x=>x.complete?1:new Promise(r=>{x.onload=x.onerror=r})))'
               '.then(()=>document.body.setAttribute("data-ready",1))})</script></body></html>')
@@ -210,12 +211,12 @@ def rows_html(rows, top, big=False):
 def cover(d, n):
     c = d['cover']
     b = (f'<div class="plate" style="top:206px;height:560px"></div><div class="panel" style="top:200px;height:560px;">{img_html(c.get("img"), c.get("img_label"))}</div>'
-         + (burst(c['burst'], 760, 176, 0) if c.get('burst') else '')
+         + (burst(c['burst'], 600, 176, 0) if c.get('burst') else '')
          + f'<div class="kick" style="position:absolute;left:60px;top:790px">{E(c["kicker"])}</div>'
-         + f'<div class="title out" style="position:absolute;left:56px;top:842px;font-size:{c.get("size", 136)}px">{c["big"]}</div>'
+         + f'<div class="title out" style="position:absolute;left:70px;top:842px;font-size:{c.get("size", 136)}px">{c["big"]}</div>'
          + rows_html(c['rows'], c.get('rows_top', 1130))
          + (f'<div class="toc" style="top:{c.get("toc_top", 1290)}px">' + ''.join(f'<span><b>{i + 1:02d}</b>{E(t)}</span>' for i, t in enumerate(c['toc'])) + '</div>' if c.get('toc') else '')
-         + f'<div class="swipe out">{E(c.get("swipe", "SWIPE ›"))}</div>')
+         )
     return page(b, d, 0, n, speed=True)
 
 
@@ -227,11 +228,11 @@ def slide(s, d, i, n):
     top = s.get('img_top', t_end + 34); h = s.get('img_h', 840 - top)
     if not s.get('img') and not s.get('img_label'):
         return page(f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
-                    f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
+                    f'<div class="title out" style="position:absolute;left:70px;top:248px;font-size:{size}px">{s["title"]}</div>'
                     + (burst(s['burst'], 790, 250, 0, 1) if s.get('burst') else '')
                     + rows_html(s['rows'], s.get('rows_top', t_end + 150), big=True), d, i, n)
     b = (f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
-         f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
+         f'<div class="title out" style="position:absolute;left:70px;top:248px;font-size:{size}px">{s["title"]}</div>'
          f'<div class="plate" style="top:{top + 6}px;height:{h}px"></div>'
          f'<div class="panel" style="top:{top}px;height:{h}px;">{img_html(s.get("img"), s.get("img_label"))}</div>'
          + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', top - 26), 0, 1) if s.get('burst') else '')
@@ -250,7 +251,7 @@ def tile_html(t, h):
 
 def head_html(s, size):
     return (f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
-            f'<div class="title out" style="position:absolute;left:56px;top:248px;font-size:{size}px">{s["title"]}</div>'
+            f'<div class="title out" style="position:absolute;left:70px;top:248px;font-size:{size}px">{s["title"]}</div>'
             + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', 250), 0, 1) if s.get('burst') else ''))
 
 
@@ -267,7 +268,7 @@ def special(s, d, i, n):
         b += (f'<div class="grid" style="top:{top}px;grid-template-columns:repeat({cols},1fr)">'
               + ''.join(tile_html(t, t.get('h', h)) for t in s['tiles']) + '</div>')
         if s.get('foot'):
-            b += f'<div class="src" style="bottom:86px;opacity:.95;font-size:23px">{s["foot"]}</div>'
+            b += f'<div class="src" style="bottom:128px;opacity:.95;font-size:23px">{s["foot"]}</div>'
     elif s['type'] == 'weapons':
         b += f'<div style="position:absolute;left:60px;width:960px;top:{top}px;display:flex;flex-direction:column;gap:26px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))">'
         for w in s['weapons']:
@@ -280,7 +281,7 @@ def special(s, d, i, n):
         if s.get('rows'):
             b += rows_html(s['rows'], s.get('rows_top', 1110))
         if s.get('foot'):
-            b += f'<div class="src" style="bottom:86px;opacity:.95;font-size:21px">{s["foot"]}</div>'
+            b += f'<div class="src" style="bottom:128px;opacity:.95;font-size:21px">{s["foot"]}</div>'
     elif s['type'] == 'info':
         h = s.get('tile_h', 420)
         b += f'<div class="grid" style="top:{top}px;grid-template-columns:repeat(2,1fr);filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))">'
@@ -289,7 +290,7 @@ def special(s, d, i, n):
                   f'<div class="wd">{w["desc"]}</div>' + (f'<div class="sp">{E(w["spawn"])}</div>' if w.get('spawn') else '') + '</div>')
         b += '</div>'
         if s.get('foot'):
-            b += f'<div class="src" style="bottom:86px;opacity:.95;font-size:21px">{s["foot"]}</div>'
+            b += f'<div class="src" style="bottom:128px;opacity:.95;font-size:21px">{s["foot"]}</div>'
     elif s['type'] == 'duo':
         h = s.get('tile_h', 470)
         b += (f'<div class="grid" style="top:{top}px;grid-template-columns:repeat(2,1fr)">'
@@ -301,12 +302,12 @@ def special(s, d, i, n):
 def cta(d, n):
     c = d['cta']
     y0 = c.get('top', 230 if c.get('img') else 400)
-    b = (f'<div class="title out" style="position:absolute;left:56px;top:{y0}px;font-size:{c.get("size", 128)}px">{c["title"]}</div>'
-         f'<div class="bubble" style="left:56px;top:{y0 + 410}px;width:680px">{c["bubble"]}</div>'
+    b = (f'<div class="title out" style="position:absolute;left:70px;top:{y0}px;font-size:{c.get("size", 128)}px">{c["title"]}</div>'
+         f'<div class="bubble" style="left:70px;top:{y0 + 410}px;width:680px">{c["bubble"]}</div>'
          + (f'<div class="panel" style="top:820px;height:400px;">{img_html(c.get("img"), c.get("img_label"))}</div>' if c.get('img') else '')
          + (f'<img src="/{IMG_DIR}/{E(c["cut"])}" style="position:absolute;left:{(1080 - c.get("cut_w", 960)) // 2}px;top:{c.get("cut_top", 700)}px;width:{c.get("cut_w", 960)}px;filter:drop-shadow(0 24px 40px rgba(5,4,40,.55))">' if c.get('cut') else '')
          + burst('SAVE THIS', 780, y0 + 310, 0, 1)
-         + f'<div class="src" style="bottom:150px;opacity:.95;font-size:26px">{E(c["follow"])}</div>'
+         + f'<div class="src" style="bottom:172px;opacity:.95;font-size:26px">{E(c["follow"])}</div>'
          + f'<div class="src">{E(d["source"])}</div>')
     return page(b, d, n - 1, n, speed=True)
 
@@ -323,8 +324,8 @@ def main(data_path, out_dir):
     with sync_playwright() as p:
         b = p.chromium.launch(); pg = b.new_page(viewport={'width': 1080, 'height': 1440}, device_scale_factor=2)
         for nm, h in pages:
-            open(os.path.join(tmp, 'fn_' + nm + '.html'), 'w').write(h)
-            pg.goto(f'http://127.0.0.1:{srv.server_address[1]}/_build/fn_{nm}.html')
+            open(os.path.join(tmp, nm + '.html'), 'w').write(h)
+            pg.goto(f'http://127.0.0.1:{srv.server_address[1]}/_build/{nm}.html')
             pg.wait_for_selector('body[data-ready]'); pg.wait_for_timeout(400)
             over = pg.evaluate("(()=>{const r=[...document.querySelectorAll('.rows,.src,.title,.bubble')].map(e=>e.getBoundingClientRect());"
                                "return r.filter(x=>x.right>1050||x.bottom>1415).length})()")
