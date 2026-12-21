@@ -161,6 +161,35 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .tile{box-shadow:0 0 0 4px rgba(255,255,255,.9),0 16px 30px rgba(0,0,0,.5)}
 .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,rgba(255,255,255,.28),transparent 28%);pointer-events:none}
 .info,.wcard{box-shadow:inset 0 0 0 3px rgba(255,255,255,.14)}
+
+/* --- v6: polished gloss + bigger type --- */
+.title{text-shadow:0 7px 0 #2a1470,0 12px 26px rgba(0,0,0,.55),0 0 40px rgba(150,90,255,.45)!important}
+.title em{text-shadow:0 7px 0 #9a5a00,0 12px 26px rgba(0,0,0,.55),0 0 34px rgba(255,210,60,.45)}
+.kick{font-size:36px;text-shadow:0 3px 0 rgba(0,0,0,.45)}
+.cnum{box-shadow:0 3px 0 rgba(0,0,0,.35)}
+.row{padding:20px 24px 24px 28px!important;box-shadow:inset 0 0 0 2px rgba(255,255,255,.16),inset 0 2px 0 rgba(255,255,255,.35)}
+.row::after{background:linear-gradient(180deg,rgba(255,255,255,.17),rgba(255,255,255,.04) 38%,transparent 55%)!important}
+.row .k s{font-size:29px!important;padding:4px 16px!important;box-shadow:0 4px 0 rgba(0,0,0,.35)}
+.row .v{font-size:31px!important;line-height:1.22!important;text-shadow:0 2px 6px rgba(0,0,0,.45)}
+.tile .nm{text-shadow:0 3px 0 rgba(0,0,0,.6)}
+.g4 .tile .nm{font-size:26px}.g4 .tile .ty{font-size:18px;letter-spacing:1.5px}
+.tile .ty{font-size:19px}
+.tile::after{background:linear-gradient(160deg,rgba(255,255,255,.34),rgba(255,255,255,.06) 30%,transparent 45%)!important}
+.info{box-shadow:inset 0 0 0 2px rgba(255,255,255,.18),inset 0 2px 0 rgba(255,255,255,.4)!important}
+.info::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(170deg,rgba(255,255,255,.14),transparent 40%)}
+.info .wn{font-size:48px;text-shadow:0 4px 0 rgba(0,0,0,.45)}
+.info .wk{font-size:23px}
+.info .wd{font-size:var(--wd,34px);line-height:1.22}
+.info .sp{font-size:21px}
+.wcard{box-shadow:inset 0 0 0 2px rgba(255,255,255,.18),inset 0 2px 0 rgba(255,255,255,.4)!important}
+.wcard::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(170deg,rgba(255,255,255,.12),transparent 38%)}
+.wcard .wn{text-shadow:0 5px 0 rgba(0,0,0,.45)}
+.wcard .wd{font-size:29px}
+.chips i{font-size:17px}.chips b{font-size:42px}
+.panel{box-shadow:0 0 0 2px rgba(0,0,0,.25),0 24px 60px rgba(0,0,0,.6),0 0 60px rgba(160,90,255,.35)!important}
+.panel::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.16) 45%,transparent 55%)}
+.bubble{font-size:34px;box-shadow:0 8px 0 rgba(0,0,0,.25)}
+.src{font-size:20px;opacity:.82}
 """
 
 
@@ -268,6 +297,9 @@ def special(s, d, i, n):
         cols = s.get('cols', 3); h = s.get('tile_h', 300)
         b += (f'<div class="grid{" g4" if cols == 4 else ""}" style="top:{top}px;grid-template-columns:repeat({cols},1fr)">'
               + ''.join(tile_html(t, t.get('h', h)) for t in s['tiles']) + '</div>')
+        if s.get('rows'):
+            nr = -(-len(s['tiles']) // cols)
+            b += rows_html(s['rows'], s.get('rows_top', top + nr * h + (nr - 1) * 18 + 34))
         if s.get('foot'):
             b += f'<div class="src" style="bottom:128px;opacity:.95;font-size:23px">{s["foot"]}</div>'
     elif s['type'] == 'weapons':
@@ -285,7 +317,7 @@ def special(s, d, i, n):
             b += f'<div class="src" style="bottom:128px;opacity:.95;font-size:21px">{s["foot"]}</div>'
     elif s['type'] == 'info':
         h = s.get('tile_h', 420)
-        b += f'<div class="grid" style="top:{top}px;grid-template-columns:repeat(2,1fr);filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))">'
+        b += f'<div class="grid" style="top:{top}px;grid-template-columns:repeat(2,1fr);filter:drop-shadow(0 16px 24px rgba(0,0,0,.5));--wd:{s.get("wd", 34)}px">'
         for w in s['items']:
             b += (f'<div class="info r-{w["rarity"]}" style="height:{h}px"><div class="wn">{E(w["name"])}</div><div class="wk">{E(w["kind"])}</div>'
                   f'<div class="wd">{w["desc"]}</div>' + (f'<div class="sp">{E(w["spawn"])}</div>' if w.get('spawn') else '') + '</div>')
@@ -306,7 +338,7 @@ def cta(d, n):
     c = d['cta']
     y0 = c.get('top', 230 if c.get('img') else 400)
     b = (f'<div class="title out" style="position:absolute;left:70px;top:{y0}px;font-size:{c.get("size", 128)}px">{c["title"]}</div>'
-         f'<div class="bubble" style="left:70px;top:{y0 + 410}px;width:680px">{c["bubble"]}</div>'
+         f'<div class="bubble" style="left:70px;top:{y0 + 410}px;width:{c.get("bubble_w", 680)}px">{c["bubble"]}</div>'
          + (f'<div class="panel" style="top:820px;height:400px;">{img_html(c.get("img"), c.get("img_label"))}</div>' if c.get('img') else '')
          + (f'<img src="/{IMG_DIR}/{E(c["cut"])}" style="position:absolute;left:{(1080 - c.get("cut_w", 960)) // 2}px;top:{c.get("cut_top", 700)}px;width:{c.get("cut_w", 960)}px;filter:drop-shadow(0 24px 40px rgba(5,4,40,.55))">' if c.get('cut') else '')
          + (rows_html(c['rows'], c.get('rows_top', 800)) if c.get('rows') else '')
