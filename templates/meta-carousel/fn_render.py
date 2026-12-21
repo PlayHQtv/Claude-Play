@@ -33,7 +33,7 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .speed{position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 3px,transparent 3px 46px);
  -webkit-mask-image:linear-gradient(200deg,#000 0%,transparent 40%)}
 .storm{position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,#7b2dff,#c04bff,#3fd0ff,#7b2dff)}
-.hdr{position:absolute;left:60px;top:124px;display:flex;align-items:center;gap:10px}
+.hdr{position:absolute;left:60px;top:118px;display:flex;align-items:center;gap:10px}
 .chip{font-family:AN;font-size:30px;letter-spacing:2px;color:var(--k);background:var(--y);padding:6px 22px;transform:skewX(-12deg);
  box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .chip.c2{background:#fff}
@@ -162,6 +162,8 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,rgba(255,255,255,.28),transparent 28%);pointer-events:none}
 .info,.wcard{box-shadow:inset 0 0 0 3px rgba(255,255,255,.14)}
 
+/* --- v7: header band --- */
+.hline{position:absolute;left:60px;right:60px;top:214px;height:3px;border-radius:2px;background:linear-gradient(90deg,#ffe14a,#ff5ccf 40%,#7a4bff 70%,rgba(122,75,255,0));box-shadow:0 0 14px rgba(255,92,207,.55)}
 /* --- v6: polished gloss + bigger type --- */
 .title{text-shadow:0 7px 0 #2a1470,0 12px 26px rgba(0,0,0,.55),0 0 40px rgba(150,90,255,.45)!important}
 .title em{text-shadow:0 7px 0 #9a5a00,0 12px 26px rgba(0,0,0,.55),0 0 34px rgba(255,210,60,.45)}
@@ -227,7 +229,7 @@ def fx_html(i):
 def page(body, d, i, n, speed=False):
     return (f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>'
             + '<div class="bgimg"></div><div class="dots"></div><div class="speed"></div><div class="storm"></div>' + fx_html(i)
-            + f'<div class="hdr"><img class="fnlogo" src="/{IMG_DIR}/fn_logo.png"><div class="chip">FORTNITE</div><div class="chip c2">{E(d["hdr"])}</div></div>'
+            + '<div class="hline"></div>' + f'<div class="hdr"><img class="fnlogo" src="/{IMG_DIR}/fn_logo.png"><div class="chip">FORTNITE</div><div class="chip c2">{E(d["hdr"])}</div></div>'
             + '<img class="logo" src="/assets/logo.png">' + body + prog(i, n)
             + '<script>document.fonts.ready.then(()=>{const im=[...document.images];Promise.all(im.map(x=>x.complete?1:new Promise(r=>{x.onload=x.onerror=r})))'
               '.then(()=>document.body.setAttribute("data-ready",1))})</script></body></html>')
@@ -240,8 +242,8 @@ def rows_html(rows, top, big=False):
 
 def cover(d, n):
     c = d['cover']
-    b = (f'<div class="plate" style="top:206px;height:560px"></div><div class="panel" style="top:200px;height:560px;">{img_html(c.get("img"), c.get("img_label"))}</div>'
-         + (burst(c['burst'], 600, 176, 0) if c.get('burst') else '')
+    b = (f'<div class="plate" style="top:246px;height:540px"></div><div class="panel" style="top:240px;height:540px;">{img_html(c.get("img"), c.get("img_label"))}</div>'
+         + (burst(c['burst'], 600, 228, 0) if c.get('burst') else '')
          + f'<div class="kick" style="position:absolute;left:60px;top:790px">{E(c["kicker"])}</div>'
          + f'<div class="title out" style="position:absolute;left:70px;top:842px;font-size:{c.get("size", 136)}px">{c["big"]}</div>'
          + rows_html(c['rows'], c.get('rows_top', 1130))
@@ -254,15 +256,15 @@ def slide(s, d, i, n):
     if s.get('type'):
         return special(s, d, i, n)
     two = '<br>' in s['title']; size = s.get('size', 104)
-    t_end = 248 + int(size * .98 * (2 if two else 1))
+    t_end = 290 + int(size * .98 * (2 if two else 1))
     top = s.get('img_top', t_end + 34); h = s.get('img_h', 840 - top)
     if not s.get('img') and not s.get('img_label'):
-        return page(f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
-                    f'<div class="title out" style="position:absolute;left:70px;top:248px;font-size:{size}px">{s["title"]}</div>'
-                    + (burst(s['burst'], 790, 250, 0, 1) if s.get('burst') else '')
+        return page(f'<div class="kick" style="position:absolute;left:60px;top:240px">{sec_html(s)}</div>'
+                    f'<div class="title out" style="position:absolute;left:70px;top:290px;font-size:{size}px">{s["title"]}</div>'
+                    + (burst(s['burst'], 790, 290, 0, 1) if s.get('burst') else '')
                     + rows_html(s['rows'], s.get('rows_top', t_end + 150), big=True), d, i, n)
-    b = (f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
-         f'<div class="title out" style="position:absolute;left:70px;top:248px;font-size:{size}px">{s["title"]}</div>'
+    b = (f'<div class="kick" style="position:absolute;left:60px;top:240px">{sec_html(s)}</div>'
+         f'<div class="title out" style="position:absolute;left:70px;top:290px;font-size:{size}px">{s["title"]}</div>'
          f'<div class="plate" style="top:{top + 6}px;height:{h}px"></div>'
          f'<div class="panel" style="top:{top}px;height:{h}px;">{img_html(s.get("img"), s.get("img_label"))}</div>'
          + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', top - 26), 0, 1) if s.get('burst') else '')
@@ -280,9 +282,9 @@ def tile_html(t, h):
 
 
 def head_html(s, size):
-    return (f'<div class="kick" style="position:absolute;left:60px;top:196px">{sec_html(s)}</div>'
-            f'<div class="title out" style="position:absolute;left:70px;top:248px;font-size:{size}px">{s["title"]}</div>'
-            + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', 250), 0, 1) if s.get('burst') else ''))
+    return (f'<div class="kick" style="position:absolute;left:60px;top:240px">{sec_html(s)}</div>'
+            f'<div class="title out" style="position:absolute;left:70px;top:290px;font-size:{size}px">{s["title"]}</div>'
+            + (burst(s['burst'], s.get('burst_left', 790), s.get('burst_top', 290), 0, 1) if s.get('burst') else ''))
 
 
 RCOL = {'common': '#c9cbd6', 'uncommon': '#9cff5c', 'rare': '#6fd3ff', 'epic': '#e09bff', 'legendary': '#ffbe5c', 'infinite': '#ff7ad1'}
@@ -290,7 +292,7 @@ RCOL = {'common': '#c9cbd6', 'uncommon': '#9cff5c', 'rare': '#6fd3ff', 'epic': '
 
 def special(s, d, i, n):
     size = s.get('size', 104); two = '<br>' in s['title']
-    t_end = 248 + int(size * .98 * (2 if two else 1))
+    t_end = 290 + int(size * .98 * (2 if two else 1))
     top = s.get('top', t_end + 40)
     b = head_html(s, size)
     if s['type'] == 'tiles':
@@ -303,7 +305,7 @@ def special(s, d, i, n):
         if s.get('foot'):
             b += f'<div class="src" style="bottom:128px;opacity:.95;font-size:23px">{s["foot"]}</div>'
     elif s['type'] == 'weapons':
-        b += f'<div style="position:absolute;left:60px;width:960px;top:{top}px;display:flex;flex-direction:column;gap:26px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))">'
+        b += f'<div style="position:absolute;left:60px;width:960px;top:{top}px;display:flex;flex-direction:column;gap:18px;filter:drop-shadow(0 16px 24px rgba(0,0,0,.5))">'
         for w in s['weapons']:
             rar = ''.join(f'<span style="background:{RCOL[k]}">{E(v)}</span>' for k, v in w.get('rar', []))
             b += (f'<div class="wcard r-{w["rarity"]}"><div class="wt"><div class="wn">{E(w["name"])}</div><div class="wk">{E(w["kind"])}</div></div>'
@@ -336,7 +338,7 @@ def special(s, d, i, n):
 
 def cta(d, n):
     c = d['cta']
-    y0 = c.get('top', 230 if c.get('img') else 400)
+    y0 = c.get('top', 230 if c.get('img') else 400) + 30
     b = (f'<div class="title out" style="position:absolute;left:70px;top:{y0}px;font-size:{c.get("size", 128)}px">{c["title"]}</div>'
          f'<div class="bubble" style="left:70px;top:{y0 + 410}px;width:{c.get("bubble_w", 680)}px">{c["bubble"]}</div>'
          + (f'<div class="panel" style="top:820px;height:400px;">{img_html(c.get("img"), c.get("img_label"))}</div>' if c.get('img') else '')
