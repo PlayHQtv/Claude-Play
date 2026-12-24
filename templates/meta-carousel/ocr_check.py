@@ -9,7 +9,7 @@ import json, os, re, subprocess, sys, difflib
 from concurrent.futures import ThreadPoolExecutor
 
 SKIP_KEYS = {'overlap_ok', 'source', 'caption', 'first_comment', 'tiktok_title', 'hashtags', 'topic_keys', 'tag_cls', 'renderer',
-             'wallpaper', 'cutout', 'img', 'image', 'icon', 'bg', 'hero', 'src', 'file', 'audit', 'notes', 'sources'}
+             'wallpaper', 'cutout', 'img', 'image', 'icon', 'bg', 'hero', 'src', 'file', 'audit', 'notes', 'sources', 'scheduled', 'metricool_id', 'verified'}
 CODE = re.compile(r'\b[A-Z]\d{2}-[A-Z0-9]{4,6}(?:-[A-Z0-9]{2,6}){1,3}\b')
 # glyphs the condensed display font makes look alike (OCR confuses them, the slide is still right)
 STOP = {'THE', 'AND', 'FOR', 'YOU', 'YOUR', 'WITH', 'ARE', 'ITS', 'THIS', 'THAT', 'FROM', 'ONE', 'ALL', 'NOT', 'BUT', 'CAN', 'HAS', 'HOW', 'OUT', 'GET', 'NOW'}
