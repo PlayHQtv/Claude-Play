@@ -4,6 +4,7 @@
 #   pack                after changing private files: re-encrypt the core vault if (and only if) its content changed
 #   pack-archive        one-time: encrypt the static archive (old renders/media)
 #   status              show what is private and whether the vault is current
+#   keycheck            both key copies (draft releases grab-private + keys-backup) present and valid
 # Key: random 32 bytes in .vault/key (local, gitignored). In git only as vault/key.enc (RSA-OAEP with fx/pubkey.pem);
 # the matching private key is an asset of the draft release (not public).
 set -e
@@ -61,6 +62,15 @@ case "$1" in
     git update-index -q --refresh >/dev/null || true
     n=$(git diff --name-only | wc -l); [ "$n" = 0 ] || { echo "VAULT WARNING: $n tracked files differ after unlock"; git diff --name-only | head -5; }
     echo "VAULT: unlocked" ;;
+  keycheck)   # both key copies exist, match fx/pubkey.pem and open vault/key.enc
+    want=$(openssl pkey -pubin -in fx/pubkey.pem -outform DER | sha256sum | cut -c1-64); ok=0
+    for rel in grab-private keys-backup; do d=$(mktemp -d); chmod 700 $d
+      id=$(gh api "repos/$R_GH/releases" -q "[.[]|select(.name==\"$rel\")|.assets[]|select(.name==\"fx_key_v2.pem\")][0].id")
+      if [ -n "$id" ] && [ "$id" != null ]; then gh api "repos/$R_GH/releases/assets/$id" -H 'Accept: application/octet-stream' > $d/k.pem
+        got=$(openssl pkey -in $d/k.pem -pubout -outform DER 2>/dev/null | sha256sum | cut -c1-64)
+        if [ "$got" = "$want" ] && openssl pkeyutl -decrypt -inkey $d/k.pem -pkeyopt rsa_padding_mode:oaep -in vault/key.enc -out $d/v 2>/dev/null; then echo "KEY OK: $rel"; ok=$((ok+1)); else echo "KEY BAD: $rel"; fi
+      else echo "KEY MISSING: $rel"; fi; shred -u $d/* 2>/dev/null; rm -rf $d; done
+    [ $ok = 2 ] && echo "KEYCHECK OK (2 copies)" || { echo "KEYCHECK WARNING: only $ok copy/copies - push keybackup/request.txt to restore the backup copy"; exit 1; } ;;
   status)
     t=$(mktemp); getkey; tarc $t "${CORE[@]}"
     [ "$(mac $t)" = "$(cat vault/core.mac 2>/dev/null)" ] && echo "VAULT: core current" || echo "VAULT: core CHANGED -> run: bin/vault.sh pack"

@@ -1,0 +1,28 @@
+name: key-backup
+# Keeps a second copy of the encryption key in the separate draft release "keys-backup" (never touched by cleanup).
+# Trigger: push of keybackup/request.txt. The key is verified against fx/pubkey.pem; its content is never printed.
+on:
+  push:
+    branches: [brand-assets]
+    paths: [keybackup/request.txt]
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    if: ${{ !github.event.forced }}
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy + verify key
+        run: |
+          set -e; umask 077; d=$(mktemp -d)
+          gh release download grab-private -p fx_key_v2.pem -D $d
+          want=$(openssl pkey -pubin -in fx/pubkey.pem -outform DER | sha256sum | cut -c1-64)
+          got=$(openssl pkey -in $d/fx_key_v2.pem -pubout -outform DER | sha256sum | cut -c1-64)
+          [ "$want" = "$got" ] || { echo "KEY MISMATCH - abort"; exit 1; }
+          gh release view keys-backup >/dev/null 2>&1 || gh release create keys-backup --draft --title keys-backup --notes "Key backup - never delete"
+          gh release upload keys-backup $d/fx_key_v2.pem --clobber
+          mkdir $d/chk && gh release download keys-backup -p fx_key_v2.pem -D $d/chk
+          cmp -s $d/fx_key_v2.pem $d/chk/fx_key_v2.pem && echo "KEY BACKUP OK" || { echo "KEY BACKUP VERIFY FAILED"; exit 1; }
+          rm -rf $d
