@@ -546,3 +546,7 @@ elfina
 fawna
 stewie
 snaffle
+thermite
+hoc
+rsl
+ytsq
