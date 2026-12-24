@@ -100,6 +100,8 @@ body{position:relative;color:#fff;font-family:IT;-webkit-font-smoothing:antialia
 .r-epic{--c1:#d27cff;--c2:#7a2bd0;--c3:#2e0d66;--c4:#e09bff}
 .r-legendary{--c1:#ffc46b;--c2:#d8701f;--c3:#5a2008;--c4:#ffbe5c}
 .r-track{--c1:#ff7ad1;--c2:#b0237f;--c3:#3c0a35;--c4:#ff9ee0}
+.r-new{--c1:#ff6b5c;--c2:#c0202a;--c3:#4a0710;--c4:#ff8a7a}
+.r-vault{--c1:#46e0a0;--c2:#13865a;--c3:#05301f;--c4:#5cf2b4}
 .wcard{position:relative;clip-path:polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,26px 100%,0 calc(100% - 26px));
  background:linear-gradient(110deg,color-mix(in srgb,var(--c2) 70%,#120e40) 0%,#141048 45%,#0b0930 100%);padding:28px 34px}
 .wcard::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 2px,transparent 2px 16px)}
