@@ -16,8 +16,13 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           if [ -d bundle/cache ]; then
-            for a in $(gh release view grab-private --json assets -q '.assets[].name' | grep -E '^cache_part[0-9]+$|^cache_key.enc$|^cache.tar$'); do gh release delete-asset grab-private "$a" -y; done
+            set -e
+            # upload FIRST, verify every part, only then remove old parts that are no longer part of the new set
             gh release upload grab-private bundle/cache/* --clobber
+            d=$(mktemp -d); for f in bundle/cache/*; do n=$(basename $f); gh release download grab-private -p "$n" -D $d --clobber
+              cmp -s "$f" "$d/$n" || { echo "CACHE VERIFY FAILED: $n"; exit 1; }; done; rm -rf $d; echo "CACHE VERIFY OK"
+            for a in $(gh release view grab-private --json assets -q '.assets[].name' | grep -E '^cache_part[0-9]+$|^cache.tar$'); do
+              [ -f "bundle/cache/$a" ] || gh release delete-asset grab-private "$a" -y; done
           else
             gh release upload grab-private bundle/cache.tar --clobber
           fi

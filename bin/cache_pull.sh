@@ -1,5 +1,5 @@
 #!/bin/bash
-R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$(git -C "$(dirname "$0")/.." remote get-url github | sed -E 's|.*github\.com/||; s|\.git$||')
+R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$( (git -C "$(dirname "$0")/.." remote get-url github 2>/dev/null || git -C "$(dirname "$0")/.." remote get-url origin) | sed -E 's|.*github\.com/||; s|\.git$||')
 # Restores the private image folders from the encrypted cache (after a fresh checkout / environment reset).
 # New format: cache_key.enc + cache_part00.. (split, see cache_push.sh); old format cache.tar as fallback.
 set -e
@@ -16,4 +16,4 @@ else
 fi
 openssl pkeyutl -decrypt -inkey $W/fx_key_v2.pem -pkeyopt rsa_padding_mode:oaep -in $W/key.enc -out $W/k
 openssl enc -d -aes-256-cbc -pbkdf2 -pass file:$W/k -in $W/data.enc | tar -C $M -x
-rm -rf $W; echo "cache restored: $(ls $M/_build/s1 | wc -l) s1 + $(ls $M/_build/gta | wc -l) gta files"
+rm -rf $W; echo "cache restored: $(cd $M/_build && for d in */; do printf "%s%s " "$(ls $d | wc -l)" " ${d%/}"; done)"

@@ -1,5 +1,5 @@
 #!/bin/bash
-R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$(git -C "$(dirname "$0")/.." remote get-url github | sed -E 's|.*github\.com/||; s|\.git$||')
+R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$( (git -C "$(dirname "$0")/.." remote get-url github 2>/dev/null || git -C "$(dirname "$0")/.." remote get-url origin) | sed -E 's|.*github\.com/||; s|\.git$||')
 # bundle.sh <dir with signed.json + files named basename(public_id).jpg> -> encrypted upload via a NEW temporary branch,
 # the workflow uploads to Cloudinary, prints the log (public_id, version, bytes) and deletes the branch itself.
 set -e

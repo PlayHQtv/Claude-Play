@@ -1,5 +1,5 @@
 #!/bin/bash
-R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$(git -C "$(dirname "$0")/.." remote get-url github | sed -E 's|.*github\.com/||; s|\.git$||')
+R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$( (git -C "$(dirname "$0")/.." remote get-url github 2>/dev/null || git -C "$(dirname "$0")/.." remote get-url origin) | sed -E 's|.*github\.com/||; s|\.git$||')
 # Installs the external tools (pinned, never committed) into ${__BRx09___EXT:-/tmp/ext}:
 #   real-sfx     Clipwing/skills (MIT)  - real sound effects on the exact frame, connected to assets/sfx (CC0 library)
 #   find-skills  vercel-labs/skills (MIT) - how to search the skills ecosystem (npx skills find; skills.sh may be blocked here)

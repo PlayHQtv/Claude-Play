@@ -4,7 +4,8 @@
 # failed to upload once it grew past that limit, 13.11.2026). demo_* (rejected layouts) stay out.
 set -e
 cd "$(dirname "$0")/.."; M=templates/meta-carousel; W=$(mktemp -d)
-tar -C $M --exclude="_build/gta/demo_*" -cf $W/data.tar _build/s1 $( [ -d $M/_build/w ] && echo _build/w ) $( [ -d $M/_build/gta ] && echo _build/gta )
+D=$(cd $M && ls -d _build/*/ | sed 's#/$##'); [ -n "$D" ] || { echo "CACHE: no image folders"; exit 1; }
+tar -C $M --exclude="_build/gta/demo_*" -cf $W/data.tar $D   # every image folder (s1, gta, fn, w, future ones)
 openssl rand -hex 32 | tr -d '\n' > $W/k
 openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:$W/k -in $W/data.tar -out $W/data.enc
 openssl pkeyutl -encrypt -pubin -inkey fx/pubkey.pem -pkeyopt rsa_padding_mode:oaep -in $W/k -out $W/key.enc
