@@ -15,4 +15,5 @@ for i in $(seq 1 60); do
   s=$(gh run list -R "$R_GH" -w upload-bundle -L 5 --json status,databaseId,headSha -q ".[]|select(.headSha==\"$H\")|\"\(.status) \(.databaseId)\"" 2>/dev/null || true)
   case "$s" in completed*) break;; esac; sleep 5
 done
-gh run view ${s#completed } -R "$R_GH" --log | grep -o '{"public_id".*}' | sort -u
+L=$(mktemp); gh api "repos/$R_GH/actions/runs/${s#completed }/logs" > $L 2>/dev/null || true   # REST logs (works under the old repo name too)
+python3 -c "import zipfile,sys,re;z=zipfile.ZipFile(sys.argv[1]);print('\n'.join(sorted({m for n in z.namelist() for m in re.findall(r'\{\"public_id\".*\}',z.read(n).decode('utf-8','replace'))})))" $L; rm -f $L
