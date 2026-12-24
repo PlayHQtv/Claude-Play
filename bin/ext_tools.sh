@@ -1,4 +1,5 @@
 #!/bin/bash
+R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$(git -C "$(dirname "$0")/.." remote get-url github | sed -E 's|.*github\.com/||; s|\.git$||')
 # Installs the external tools (pinned, never committed) into ${__BRx09___EXT:-/tmp/ext}:
 #   real-sfx     Clipwing/skills (MIT)  - real sound effects on the exact frame, connected to assets/sfx (CC0 library)
 #   find-skills  vercel-labs/skills (MIT) - how to search the skills ecosystem (npx skills find; skills.sh may be blocked here)
@@ -13,7 +14,7 @@ pin vercel-labs/skills vercel b716f9dc2ba3
 S=$E/clipwing/skills/real-sfx
 (cd "$S" && python3 scripts/setup.py check >/dev/null 2>&1; grep -q '"__BRx08__"' config.json 2>/dev/null || python3 scripts/setup.py add-library __BRx08__ "$ROOT/assets/sfx" --tier main --index >/dev/null)
 if [ ! -x "$E/bin/photocraft-cli" ]; then
-  R=repos/__BRx01__/Claude-Play; rid=$(gh api "$R/releases" -q '.[]|select(.name=="grab-private")|.id' | head -1)
+  R=repos/$R_GH; rid=$(gh api "$R/releases" -q '.[]|select(.name=="grab-private")|.id' | head -1)
   for pg in 1 2 3 4; do id=$(gh api "$R/releases/$rid/assets?per_page=100&page=$pg" -q '.[]|select(.name=="photocraft-cli")|.id'); [ -n "$id" ] && break; done
   gh api -H "Accept: application/octet-stream" "$R/releases/assets/$id" > "$E/bin/photocraft-cli" && chmod +x "$E/bin/photocraft-cli"
 fi

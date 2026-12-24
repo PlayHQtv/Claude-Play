@@ -1,4 +1,5 @@
 #!/bin/bash
+R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$(git -C "$(dirname "$0")/.." remote get-url github | sed -E 's|.*github\.com/||; s|\.git$||')
 # bundle.sh <dir with signed.json + files named basename(public_id).jpg> -> encrypted upload via a NEW temporary branch,
 # the workflow uploads to Cloudinary, prints the log (public_id, version, bytes) and deletes the branch itself.
 set -e
@@ -11,7 +12,7 @@ git checkout -q -b $B && mkdir -p bundle && cp $W/key.enc $W/data.enc bundle/ &&
 git -c user.name=Claude -c user.email=noreply@anthropic.com commit -q -m "bundle" && git push -q $RM $B 2>&1 | grep -iE "error|reject" || true
 H=$(git rev-parse HEAD); git checkout -q $CUR && git branch -D -q $B; rm -f $W/k $W/signed.json $W/data.enc $W/key.enc
 for i in $(seq 1 60); do
-  s=$(gh run list -R __BRx01__/Claude-Play -w upload-bundle -L 5 --json status,databaseId,headSha -q ".[]|select(.headSha==\"$H\")|\"\(.status) \(.databaseId)\"" 2>/dev/null || true)
+  s=$(gh run list -R "$R_GH" -w upload-bundle -L 5 --json status,databaseId,headSha -q ".[]|select(.headSha==\"$H\")|\"\(.status) \(.databaseId)\"" 2>/dev/null || true)
   case "$s" in completed*) break;; esac; sleep 5
 done
-gh run view ${s#completed } -R __BRx01__/Claude-Play --log | grep -o '{"public_id".*}' | sort -u
+gh run view ${s#completed } -R "$R_GH" --log | grep -o '{"public_id".*}' | sort -u

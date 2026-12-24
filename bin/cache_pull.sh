@@ -1,8 +1,9 @@
 #!/bin/bash
+R_GH=${__BRx09___REPO:-}; [ -n "$R_GH" ] || R_GH=$(git -C "$(dirname "$0")/.." remote get-url github | sed -E 's|.*github\.com/||; s|\.git$||')
 # Restores the private image folders from the encrypted cache (after a fresh checkout / environment reset).
 # New format: cache_key.enc + cache_part00.. (split, see cache_push.sh); old format cache.tar as fallback.
 set -e
-cd "$(dirname "$0")/.."; M=templates/meta-carousel; W=$(mktemp -d); R=repos/__BRx01__/Claude-Play
+cd "$(dirname "$0")/.."; M=templates/meta-carousel; W=$(mktemp -d); R=repos/$R_GH
 rid=$(gh api "$R/releases" -q '.[]|select(.name=="grab-private")|.id' | while read r; do n=$(for pg in 1 2 3 4; do gh api "$R/releases/$r/assets?per_page=100&page=$pg" -q 'length'; done | paste -sd+ | bc); echo "$n $r"; done | sort -rn | head -1 | cut -d' ' -f2)
 for pg in 1 2 3 4; do gh api "$R/releases/$rid/assets?per_page=100&page=$pg" -q '.[]|(.id|tostring)+" "+.name'; done > $W/list
 get(){ id=$(awk -v n="$1" '$2==n{print $1}' $W/list | head -1); [ -n "$id" ] && gh api -H "Accept: application/octet-stream" "$R/releases/assets/$id" > "$W/$1"; }
