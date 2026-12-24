@@ -15,6 +15,13 @@ jobs:
     env: {GH_TOKEN: "${{ github.token }}"}
     steps:
       - uses: actions/checkout@v4
+      - name: LOCKED - never replace the existing key
+        run: |
+          # The key pair exists since 30.10.2026 and protects the vault, the image cache and all encrypted links.
+          # A new key would make that data unreadable. This workflow therefore refuses to run while any key exists.
+          if gh release view grab-private --json assets -q '.assets[].name' 2>/dev/null | grep -qx fx_key_v2.pem || \
+             gh release view keys-backup --json assets -q '.assets[].name' 2>/dev/null | grep -qx fx_key_v2.pem || [ -s fx/pubkey.pem ]; then
+            echo "KEY EXISTS - fx-keys is locked, nothing changed"; exit 1; fi
       - run: |
           set -x
           mkdir -p fx
