@@ -1,2 +1,0 @@
-asset fn_*
-asset fx_private.pem
