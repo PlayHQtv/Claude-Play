@@ -54,8 +54,12 @@ case "$1" in
     if [ "$2" = --archive ] && [ -f vault/archive.tar.enc ]; then
       dec vault/archive.tar.enc $t; [ "$(mac $t)" = "$(cat vault/archive.mac)" ] || { echo "VAULT ERROR: archive MAC"; exit 1; }
       tar -xf $t; rm -f $t; fi
-    filter_on; rm -f .git/index; git checkout -q HEAD -- . 2>/dev/null || git reset -q
-    git status --short | grep -v '^??' | head -3
+    filter_on
+    # apply the names to the checked-out files in place (no index tricks), then refresh the index
+    git ls-files -z | xargs -0 git check-attr filter -- | awk -F': ' '$3=="brand"{print $1}' | while IFS= read -r f; do
+      [ -f "$f" ] || continue; python3 bin/brandfilter.py smudge < "$f" > "$f.vtmp" && cat "$f.vtmp" > "$f" && rm -f "$f.vtmp"; done
+    git update-index -q --refresh >/dev/null || true
+    n=$(git diff --name-only | wc -l); [ "$n" = 0 ] || { echo "VAULT WARNING: $n tracked files differ after unlock"; git diff --name-only | head -5; }
     echo "VAULT: unlocked" ;;
   status)
     t=$(mktemp); getkey; tarc $t "${CORE[@]}"
