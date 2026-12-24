@@ -1,1 +1,2 @@
-2026-12-11T14:20:56Z history rewrite + cleanup
+asset fn_*
+asset fx_private.pem

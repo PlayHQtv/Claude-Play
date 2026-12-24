@@ -13,17 +13,31 @@ jobs:
     runs-on: ubuntu-latest
     env: {GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}"}
     steps:
+      - uses: actions/checkout@v4
       - name: Temporary branches
+        if: ${{ !contains(github.event.head_commit.message, 'targeted') }}
         run: |
           for b in $(gh api "repos/$R/branches?per_page=100" -q '.[].name' | grep -E '^(tmp-upload-|tmp-cache-|tmp-slides-|ccr-)' || true); do
             gh api -X DELETE "repos/$R/git/refs/heads/$b" && echo "deleted branch"; done
+      - name: Targeted asset delete (request lines "asset <glob>"; nothing else runs then)
+        if: ${{ hashFiles('cleanup/request.txt') != '' }}
+        run: |
+          set -f; grep -q '^asset ' cleanup/request.txt || exit 0
+          for rid in $(gh api "repos/$R/releases?per_page=100" -q '.[]|select(.name=="grab-private")|.id'); do
+            for p in 1 2 3 4; do gh api "repos/$R/releases/$rid/assets?per_page=100&page=$p" -q '.[]|"\(.id) \(.name)"'; done |
+            while read id n; do [ "$n" = fx_key_v2.pem ] && continue; case "$n" in cache_*) continue;; esac
+              for g in $(sed -n 's/^asset //p' cleanup/request.txt); do case "$n" in $g) gh api -X DELETE "repos/$R/releases/assets/$id" >/dev/null && echo "deleted $n"; break;; esac; done
+            done
+          done
       - name: Release assets (keep keys)
+        if: ${{ !contains(github.event.head_commit.message, 'targeted') }}
         run: |
           for rid in $(gh api "repos/$R/releases?per_page=100" -q '.[]|select(.name=="grab-private")|.id'); do
             for p in 1 2 3 4; do gh api "repos/$R/releases/$rid/assets?per_page=100&page=$p" -q '.[]|"\(.id) \(.name)"'; done |
             while read id n; do case "$n" in *.pem|*key*|cache_part*) ;; *) gh api -X DELETE "repos/$R/releases/assets/$id" >/dev/null && echo "deleted asset";; esac; done
           done
       - name: Old workflow runs + logs
+        if: ${{ !contains(github.event.head_commit.message, 'targeted') }}
         run: |
           for p in 1 2 3; do gh api "repos/$R/actions/runs?per_page=100&page=$p" -q ".workflow_runs[]|select(.id != ${{ github.run_id }})|.id"; done |
           while read id; do gh api -X DELETE "repos/$R/actions/runs/$id" >/dev/null 2>&1 && echo "deleted run"; done
