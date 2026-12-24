@@ -2,3 +2,14 @@ templates/meta-carousel/models/
 templates/meta-carousel/_build/
 __pycache__/
 templates/meta-carousel/out/video/
+# private: only encrypted in vault/ (bin/vault.sh)
+.vault/
+/templates/meta-carousel/data/
+/templates/tip-carousel/data/
+/docs/
+/TOOLS.md
+/brand/
+/templates/meta-carousel/assets/logo.png
+/templates/meta-carousel/out/
+/media/
+/templates/video-frame/out/

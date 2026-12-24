@@ -30,6 +30,15 @@ else
   "$G" git . -c $C --no-banner --redact -l warn --pre-commit --staged || bad=1
   ids=$(git log github/brand-assets..HEAD --format='%ae%n%ce' 2>/dev/null; git config user.email)
 fi
+# brand names + private paths: the repo may only hold neutral tokens (bin/brandfilter.py) and the encrypted vault/
+if [ -f .vault/brand.json ]; then
+  BR=$(python3 -c "import json;print('|'.join(sorted({p[0] for p in json.load(open('.vault/brand.json'))['pairs']},key=len,reverse=True)))")
+  if [ "$1" = --history ]; then hb=$( (git log --all -p; git log --all --format=%B; git log --all --name-only --format=) | grep -cE "$BR" || true)
+  else hb=$( (git diff --cached -U0 | grep '^+'; git diff --cached --name-only --diff-filter=AMR; git log github/brand-assets..HEAD --format=%B 2>/dev/null) | grep -cE "$BR" || true); fi
+  [ "$hb" = 0 ] || { echo "LEAKSCAN ERROR: $hb brand-name hits (filter off? run bin/vault.sh unlock)"; bad=1; }
+else echo "LEAKSCAN NOTE: .vault/brand.json missing - brand rule skipped (run bin/vault.sh unlock)"; fi
+pp=$(git diff --cached --name-only --diff-filter=AM | grep -cE '^(templates/meta-carousel/data/|templates/tip-carousel/data/|docs/|TOOLS\.md|brand/|templates/meta-carousel/assets/logo\.png|templates/meta-carousel/out/|media/|templates/video-frame/out/|\.vault/)' || true)
+[ "$pp" = 0 ] || { echo "LEAKSCAN ERROR: $pp private files staged in plain text (use bin/vault.sh pack)"; bad=1; }
 # commit identity: only the neutral identities may ever appear (gitleaks does not look at author/committer)
 n=$(echo "$ids" | grep -v '^$' | grep -cvE '^(noreply@anthropic\.com|41898282\+github-actions\[bot\]@users\.noreply\.github\.com)$' || true)
 [ "$n" = 0 ] || { echo "LEAKSCAN ERROR: $n commit identity entries are not neutral"; bad=1; }

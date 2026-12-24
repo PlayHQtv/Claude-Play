@@ -3,6 +3,7 @@
 # Then: sign the printed public_ids, run bin/signed.py, bin/bundle.sh /tmp/up_<tag>
 set -e
 cd "$(dirname "$0")/../templates/meta-carousel"; R=$1; D=$2; T=$3; S=${4:-}
+grep -q "__BRx" render.py && { echo "NAME FILTER OFF (tokens in working copy) - run: bash bin/vault.sh unlock"; exit 1; }
 O=/tmp/out_$T; U=/tmp/up_$T; rm -rf $O $U; mkdir -p $U
 python3 -c "import spellchecker, cv2" 2>/dev/null || pip install -q --break-system-packages pyspellchecker opencv-python-headless >/dev/null 2>&1
 # images with baked-in logos/watermarks never go on a slide (incident 28.11.; list in img_blocklist.txt)

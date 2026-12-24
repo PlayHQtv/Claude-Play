@@ -1,0 +1,15 @@
+# names are stored as neutral tokens (bin/brandfilter.py, mapping only in the encrypted vault)
+*.py filter=brand
+*.sh filter=brand
+*.html filter=brand
+*.tsx filter=brand
+*.ts filter=brand
+*.js filter=brand
+*.json filter=brand
+*.yml filter=brand
+*.yaml filter=brand
+*.md filter=brand
+*.txt filter=brand
+*.toml filter=brand
+*.css filter=brand
+.gitignore filter=brand

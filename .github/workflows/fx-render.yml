@@ -17,6 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 2}
+      - name: Unlock private files (encrypted vault + names)
+        run: bash bin/vault.sh unlock
       - name: Setup
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq >/dev/null
