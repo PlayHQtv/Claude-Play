@@ -71,6 +71,7 @@ body{position:relative;background:var(--ink);color:#fff;font-family:IT;-webkit-f
 .crow b.code{flex:none;margin:0;gap:5px}
 .crow b.code i.ak{width:36px;height:36px;border-radius:9px}
 .crow b.code svg{width:23px;height:23px}
+b.code.val{flex:none;min-width:120px;justify-content:center;padding:6px 20px;border-radius:16px;font-family:IT;font-weight:800;font-size:38px;line-height:1;color:#ffc06a;background:linear-gradient(160deg,rgba(255,177,92,.22),rgba(255,79,139,.16));border:1.5px solid rgba(255,177,92,.65);box-shadow:0 0 14px rgba(255,79,139,.25)}
 .ctag{position:absolute;left:62px;font-family:IT;font-weight:800;font-size:21px;letter-spacing:4px;color:rgba(255,255,255,.75)}
 b.code{display:flex;gap:8px;align-items:center;margin:6px 0 12px}
 b.code i.ak{display:inline-flex;width:52px;height:52px;align-items:center;justify-content:center;border-radius:12px;background:linear-gradient(160deg,rgba(255,177,92,.22),rgba(255,79,139,.16));border:1.5px solid rgba(255,177,92,.65);box-shadow:0 0 14px rgba(255,79,139,.25)}
@@ -158,7 +159,11 @@ def arrow_codes(html):
     def tile(ch):
         return (f'<i class="ak"><svg width="34" height="34" viewBox="0 0 40 40" style="transform:rotate({_ARROW_DEG[ch]}deg)">'
                 '<path d="M20 3 L36 21 H26 V37 H14 V21 H4 Z" fill="#ffc06a"/></svg></i>')
-    return re.sub(r'<b class="code">(.*?)</b>', lambda m: '<b class="code">' + ''.join(tile(c) for c in m.group(1) if c in _ARROW_DEG) + '</b>', html)
+    def conv(m):
+        if not any(c in _ARROW_DEG for c in m.group(1)):  # 25.12.2026: non-cheat values (speed stat, chapter) as one pill
+            return '<b class="code val">' + m.group(1) + '</b>'
+        return '<b class="code">' + ''.join(tile(c) for c in m.group(1) if c in _ARROW_DEG) + '</b>'
+    return re.sub(r'<b class="code">(.*?)</b>', conv, html)
 
 def base(body, d, amb=None, cover=False, idx=None, total=None):
     body = arrow_codes(body)
